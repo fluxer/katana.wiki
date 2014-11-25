@@ -1,0 +1,15 @@
+# What exactly is Katana project?
+Katana, is a fork of [KDE](https://www.kde.org/) [Desktop environment](http://en.wikipedia.org/wiki/Desktop_environment) with emphasis on speed.
+
+# Why the fork?
+Since most of the focus is towards KDE Frameworks (KDE5) now and there is little going on on the KDE4 side we decided that that would be a good time to start cleaning up the project, cut the fat and make it more usable on not so powerful systems. Having said that there is a lot of changes done so far which cut as little functionality as possibly for the benefit of better overall performance.
+
+# So what exactly has changed?
+Good question. Here is the list of changes done so far.
+
+# Can I contribute to the project?
+Yes, you can. there are various task you can help with but since the project is in early stages there isn't a good infrastructe for doing this so at the moment your options, for an example, for translating the sub-projects are limited and you will have to work directory with the source files. 
+
+# Who is working on the project?
+
+See the contributors page.
