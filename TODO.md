@@ -1,4 +1,4 @@
-Short list of trivial taks to be done that:
+Short list of trivial taks to be done:
 
 # General
  - fix rare segmentation fault in ark part
