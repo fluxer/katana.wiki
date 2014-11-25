@@ -12,4 +12,4 @@ Yes, you can. there are various task you can help with but since the project is 
 
 # Who is working on the project?
 
-See the contributors page.
+See the [contributors](https://github.com/fluxer/katana/wiki/Contributors) page.
