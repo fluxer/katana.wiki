@@ -1,7 +1,6 @@
 Short list of trivial taks to be done that:
 
  - fix rare segmentation fault in ark part
- - add 600x400 default ksplash background
  - change default search engine for Konqueror? (replace defaultSearchEngine in kde-baseapps)
  - improve pages transaltion menu from Konqueror, add auto to ???
  - make KDE4_AUTH_HELPER_BACKEND_NAME conditional again ?
