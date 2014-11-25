@@ -39,6 +39,7 @@
     - undeprecated KFileMetaDataConfigurationWidget as it is an alternative to Nepomuk2::FileMetaDataConfigurationWidget
     - KActivities does not support it too
     - gwenview does not support it too
+    - KGet does not support it too
 - removed Qt3 support
 - removed KdepimLibs and Boost requirements
     - events are not longer displayed in Plasma calendar applet
