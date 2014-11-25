@@ -7,7 +7,6 @@ Short list of trivial taks to be done:
  - make KDE4_AUTH_HELPER_BACKEND_NAME conditional again ?
  - revise drkonqi pages, translations must be updated
  - make kauth dbus backend verify that the caller is acually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
- - unhardcode bug reports url from kdelibs/kdeui/widgets/khelpmenu.cpp, possibly usable by distributions and not just DE specifiec
 
 # Deprecated API in use
 - KUrlRequester::setPath to KUrlRequester::setUrl(KUrl(path)),
