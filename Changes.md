@@ -1,0 +1,63 @@
+* changed default wallpaper for air theme to Ariya
+* changed bash scripts shebangs to #!/bin/bash to avoid requirement for /usr/bin/env
+* changed default theme for KDM to ariya
+* changed fallback cursor theme from Oxygen_Black to Oxygen_White
+* changed default home directory to .katana
+* changed default home page of Konqueror to blank, used to be introduction
+* changed default settings for Konqueror to make use of tabs
+* changed minimum KDE/Katana versions requirements to 4.14.3
+* updated dbus interfaces (requires Qt 4.8.2 or newer)
+* updated Ark to use new Libarchive API usage making it ready for 4.0
+* updated Solid UPower backend for versions >= 0.99.0 (backport)
+* updated sources to not use deprecated APIs where possible (incomplete)
+    -- KNewMenu
+* replaced about logo in help dialog with custom one
+* renamed default ksplash theme to Elarun and replcaed the default one with Ariya
+* removed old declarations in KActivities cmake file
+* find smbd via KStandardDirs::findExe() instead of hardcoding check for /usr/sbin/smbd in KIO
++ fixed QString and char* concentration in partitionmanager
++ extend KDM old directories support in genkdmconf
++ DBus backend for KAuth removing Polkit/PolicyKit requirement
++ merged kactivities and kwebkitpart into kdelibs
++ merged kde-base-artowork, kde-runtime, kio-mtp and kwalletmanager into kde-workspace
++ merged konsole, kate and dolphin-plugins into kde-baseapps
++ updated/introduced Bulgarian transations here and there
+    - about-distro service (.desktop) file
+- removed mostly useless configure script in kdelibs
+- removed Konqueror introduction and about pages support
+- removed Konqueror dev profile (KDE specifiec)
+- removed handbook entry from help menu UI widget (handbook removed)
+- removed deprecated animator driver for Plasma
+- removed HAL backends for Solid and Powerdevil
+- removed Plasma notebook shell
+- removed Plasma support for components installation via PacakgeGit
+- removed all configuration update tools and configs
+- removed aspell support (old and mostly not maintained)
+- removed old API usage in dolphin (kdelibs 4.6.0 specifiec)
+- removed Nepomuk/Soprano support
+    - undeprecated KFileMetadataInfo as it is alternative to Nepomuk2::FileMetadata
+    - undeprecated KFileMetaDataConfigurationWidget as it is an alternative to Nepomuk2::FileMetaDataConfigurationWidget
+    - KActivities does not support it too
+    - gwenview does not support it too
+- removed Qt3 support
+- removed KdepimLibs and Boost requirements
+    - events are not longer displayed in Plasma calendar applet
+    - drkonqi no longer sends bugs reports but they can still be saved to file, was KDE spesific anyway
+- removed support for Akonadi
+- dropped static build support (used on Windows)
+- removed KHTML, KJS and KJSEmbed
+    - khelpcenter, man kioslave and classic Systemsettings view are gone
+    - handbook entry from help menu UI widget is gone
+    - documentation/handbook is gone
+    - removed Okular CHM generator
+    - removed Okular JS scriptor
+    - removed JS support for kross
+    - moved html defaults defines to global settings header (kglobalsettings.h) for some sort of compatibility
+- removed KHTML support from Ark
+- removed Samba/LDAP support for KUser
+- removed Windows, Mac (Apple) and BSD family platforms support
+    - incomplete Q_OS_FREEBSD/Q_OS_OPENBSD/Q_OS_DARWIN/Q_OS_MAC/Q_WS_MACX
+    - incomplete _win.*/_mac.*
+    - incomplete _WIN32 || defined _WIN64)
+- removed old KWin client decorators (kwin3)
+- removed simple ksplash theme
