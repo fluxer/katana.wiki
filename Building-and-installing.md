@@ -127,7 +127,8 @@ cmake ../kdelibs \
         -DSYSCONF_INSTALL_DIR=/etc \
         -DHTML_INSTALL_DIR=/share/doc/kde/html \
         -DWITH_FAM=OFF
-    make
+make
+cd ..
 ```
 
 **Notes**
@@ -144,7 +145,8 @@ cmake ../kde-baseapps \
         -DKDE4_BUILD_TESTS=OFF \
         -DCMAKE_SKIP_RPATH=ON \
         -DCMAKE_INSTALL_PREFIX=/usr
-    make
+make
+cd ..
 ```
 
 ***
@@ -158,7 +160,8 @@ cmake ../kde-workspace \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DSYSCONF_INSTALL_DIR=/etc \
         -DWITH_Xmms=OFF
-    make
+make
+cd ..
 ```
 
 
@@ -171,7 +174,8 @@ cmake ../kde-extraapps \
         -DKDE4_BUILD_TESTS=OFF \
         -DCMAKE_SKIP_RPATH=ON \
         -DCMAKE_INSTALL_PREFIX=/usr
-    make
+make
+cd ..
 ```
 
 # Installing
