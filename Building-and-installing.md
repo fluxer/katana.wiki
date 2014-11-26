@@ -62,11 +62,13 @@ udev (systemd, eudev, etc.) >= ???
 
 udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alternative without dependency on Polkit/PolicyKit)
 
-[Qalculate](http://qalculate.sourceforge.net/)  >= ???
+[HTML Tidy](http://tidy.sourceforge.net/) >= ???
 
-[libraw1394](https://ieee1394.wiki.kernel.org/index.php/Main_Page)  >= ???
+[Qalculate](http://qalculate.sourceforge.net/) >= ???
 
-[libusb-compat](http://libusb.info/)  >= ???
+[libraw1394](https://ieee1394.wiki.kernel.org/index.php/Main_Page) >= ???
+
+[libusb-compat](http://libusb.info/) >= ???
 
 [libxklavier](http://www.freedesktop.org/wiki/Software/LibXklavier/) >= ???
 
