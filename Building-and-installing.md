@@ -109,7 +109,7 @@ cmake ../kdelibs \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DSYSCONF_INSTALL_DIR=/etc \
         -DHTML_INSTALL_DIR=/share/doc/kde/html \
-        -DWIT```H_FAM=OFF
+        -DWITH_FAM=OFF
     make
 ```
 
