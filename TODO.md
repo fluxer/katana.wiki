@@ -36,4 +36,3 @@ Short list of trivial taks to be done:
 - Phonon::MediaSource::MediaSource
 - KCategoryDrawer::KCategoryDrawer
 - avpicture_deinterlace
-    - https://patches.libav.org/patch/45449/
