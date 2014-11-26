@@ -19,6 +19,10 @@ Katana and KDE are not 100% compatible and installing Katana on top of system wi
 
 X.Org
  - X11 >= ???
+ - Xcomposite >= ???
+ - Xdamage >= ???
+ - Xinerama >= ???
+ - XRes >= ???
 
 [Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
 
@@ -49,6 +53,12 @@ udev (systemd, eudev, etc.) >= ???
 
 udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alternative without dependency on Polkit/PolicyKit)
 
+[Qalculate](http://qalculate.sourceforge.net/)  >= ???
+
+[libraw1394](https://ieee1394.wiki.kernel.org/index.php/Main_Page)  >= ???
+
+[libusb-compat](http://libusb.info/)  >= ???
+
 [jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
 
 [Kerberos](http://web.mit.edu/kerberos/) >= ???
@@ -60,6 +70,7 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 [Poppler](http://poppler.freedesktop.org/) >= ???
 
 [TagLib](http://taglib.github.io/) >= ???
+
 
 # Building components
 ```
