@@ -19,7 +19,6 @@ Katana and KDE are not 100% compatible and installing Katana on top of system wi
 
 X.Org
  - X11 >= ???
- - XKB >= ???
 
 [Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
 
