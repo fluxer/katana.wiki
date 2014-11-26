@@ -53,8 +53,6 @@ X.Org
 ## Optional
 [ACL]() >= ???
 
-[grantlee]() >= ???
-
 [Ruby](https://www.ruby-lang.org/en/) >= ???
 
 [Hspell](http://hspell.ivrix.org.il/) >= ???
