@@ -12,7 +12,7 @@
 * updated sources to not use deprecated APIs where possible (incomplete)
     - KNewMenu -> KNewFileMenu
     - ...
-* replaced about logo in help dialog with custom one to avoid copyright issues
+* replaced about logo in help dialog with custom one to avoid copyright issues and make the project destinguishable
 * renamed default ksplash theme to Elarun and replcaed the default one with Ariya
 * removed old declarations in KActivities cmake file
 * find smbd via KStandardDirs::findExe() instead of hardcoding check for /usr/sbin/smbd in KIO
