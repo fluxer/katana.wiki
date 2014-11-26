@@ -9,6 +9,7 @@ Short list of trivial taks to be done:
  - fix warnings about unused variables in tests, there are lots of them
  - bundle libkscreen and kscreen with kde-extraapps
  - move KFileMetaData to kde-baseapps as it is required there
+ - change URL of about dialog to BUG_REPORT_URL
 
 # Deprecated API in use
 - KUrlRequester::setPath to KUrlRequester::setUrl(KUrl(path)),
