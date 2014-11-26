@@ -40,6 +40,8 @@ X.Org
 [phonon](https://community.kde.org/Phonon) >= ???
 
 ## Optional
+[Ruby](https://www.ruby-lang.org/en/) >= ???
+
 [Hspell](http://hspell.ivrix.org.il/) >= ???
 
 [media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
