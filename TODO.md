@@ -1,7 +1,6 @@
 Short list of trivial taks to be done:
 
 # General
- - fix rare segmentation fault in ark part
  - change default search engine for Konqueror? (replace defaultSearchEngine in kde-baseapps)
  - improve pages transaltion menu from Konqueror, add auto to ???
  - make KDE4_AUTH_HELPER_BACKEND_NAME conditional again ?
