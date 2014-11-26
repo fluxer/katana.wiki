@@ -6,7 +6,7 @@ Short list of trivial taks to be done:
  - make KDE4_AUTH_HELPER_BACKEND_NAME conditional again ?
  - revise drkonqi pages, translations must be updated
  - make kauth dbus backend verify that the caller is acually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
-- fix warnings about unused variables in tests, there are lots of them
+ - fix warnings about unused variables in tests, there are lots of them
 
 # Deprecated API in use
 - KUrlRequester::setPath to KUrlRequester::setUrl(KUrl(path)),
