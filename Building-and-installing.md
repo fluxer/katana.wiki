@@ -101,7 +101,7 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 # Building components
 ```
 git clone --depth=1 https://github.com/fluxer/kdelibs
-mkdir kdelibs-build && cd kdelibs-build`
+mkdir kdelibs-build && cd kdelibs-build
 cmake ../kdelibs \
         -DCMAKE_BUILD_TYPE=Release \
         -DKDE4_BUILD_TESTS=OFF \
@@ -121,7 +121,7 @@ cmake ../kdelibs \
 ***
 ```
 git clone --depth=1 https://github.com/fluxer/kde-baseapps
-mkdir baseapps-build && cd baseapps-build`
+mkdir baseapps-build && cd baseapps-build
 cmake ../kde-baseapps \
         -DCMAKE_BUILD_TYPE=Release \
         -DKDE4_BUILD_TESTS=OFF \
@@ -133,7 +133,7 @@ cmake ../kde-baseapps \
 ***
 ```
 git clone --depth=1 https://github.com/fluxer/kde-workspace
-mkdir workspace-build && cd workspace-build`
+mkdir workspace-build && cd workspace-build
 cmake ../kde-workspace \
         -DCMAKE_BUILD_TYPE=Release \
         -DKDE4_BUILD_TESTS=OFF \
@@ -148,7 +148,7 @@ cmake ../kde-workspace \
 ***
 ```
 git clone --depth=1 https://github.com/fluxer/kde-extraapps
-mkdir extraapps-build && cd extraapps-build`
+mkdir extraapps-build && cd extraapps-build
 cmake ../kde-extraapps \
         -DCMAKE_BUILD_TYPE=Release \
         -DKDE4_BUILD_TESTS=OFF \
