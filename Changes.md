@@ -10,12 +10,17 @@
 * updated Ark to use new Libarchive API usage making it ready for 4.0
 * updated Solid UPower backend for versions >= 0.99.0 (backport)
 * updated sources to not use deprecated APIs where possible (incomplete)
-    -- KNewMenu
+    - KNewMenu -> KNewFileMenu
+    - ...
 * replaced about logo in help dialog with custom one
 * renamed default ksplash theme to Elarun and replcaed the default one with Ariya
 * removed old declarations in KActivities cmake file
 * find smbd via KStandardDirs::findExe() instead of hardcoding check for /usr/sbin/smbd in KIO
+* removed unused variables (incomplete)
+    - remove unused variable in kcodecs
++ making use of xkb and avoid use of deprecated API for keysyms when possible
 + fixed QString and char* concentration in partitionmanager
++ fixed z-order warnings in metalink creator dialog
 + extend KDM old directories support in genkdmconf
 + DBus backend for KAuth removing Polkit/PolicyKit requirement
 + merged kactivities and kwebkitpart into kdelibs
