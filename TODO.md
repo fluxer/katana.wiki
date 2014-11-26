@@ -7,6 +7,7 @@ Short list of trivial taks to be done:
  - revise drkonqi pages, translations must be updated
  - make kauth dbus backend verify that the caller is acually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
  - fix warnings about unused variables in tests, there are lots of them
+ - bundle libkscreen and kscreen with kde-extraapps
 
 # Deprecated API in use
 - KUrlRequester::setPath to KUrlRequester::setUrl(KUrl(path)),
