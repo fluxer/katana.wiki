@@ -5,11 +5,20 @@ Katana and KDE are not 100% compatible and installing Katana on top of system wi
 ## Build-time
 [CMake](http://www.cmake.org/) >= ???
 
+bison
+
+flex
 
 ## Runtime
 [Qt4](http://qt-project.org/) >= 4.8.2
 
 [QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
+
+[bzip2]() >= ???
+
+[libarchive]() >= ???
+
+[libxml2]() >= ???
 
 [attica]() >= ???
 
