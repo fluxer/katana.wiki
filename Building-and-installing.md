@@ -112,7 +112,7 @@ cmake ../kde-workspace \
 ```
 git clone --depth=1 https://github.com/fluxer/kde-extraapps
 mkdir extraapps-build && cd extraapps-build`
-cmake ../kde-workspace \
+cmake ../kde-extraapps \
         -DCMAKE_BUILD_TYPE=Release \
         -DKDE4_BUILD_TESTS=OFF \
         -DCMAKE_SKIP_RPATH=ON \
@@ -121,3 +121,10 @@ cmake ../kde-workspace \
 ```
 
 # Installing
+
+```
+sudo make -C kdelibs-build install
+sudo make -C baseapps-build install
+sudo make -C workspace-build install
+sudo make -C extraapps-build install
+```
