@@ -61,6 +61,16 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 [libxklavier](http://www.freedesktop.org/wiki/Software/LibXklavier/) >= ???
 
+[Lm_sensors](http://www.lm-sensors.org/) >= ???
+
+[PCI Utilities](http://www.lm-sensors.org/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
+
+[qimageblitz](http://download.kde.org/stable/qimageblitz/)  >= ???
+
+...
+
+[NetworkManager](https://wiki.gnome.org/Projects/NetworkManager) >= ???
+
 [jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
 
 [Kerberos](http://web.mit.edu/kerberos/) >= ???
@@ -72,7 +82,6 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 [Poppler](http://poppler.freedesktop.org/) >= ???
 
 [TagLib](http://taglib.github.io/) >= ???
-
 
 # Building components
 ```
