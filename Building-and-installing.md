@@ -22,9 +22,9 @@ X.Org
 
 [Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
 
-udisks
+[udisks](http://www.freedesktop.org/wiki/Software/udisks/)
 
-phonon
+[phonon](https://community.kde.org/Phonon) >= ???
 
 ## Optional
 [Hspell](http://hspell.ivrix.org.il/) >= ???
