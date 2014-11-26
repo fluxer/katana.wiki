@@ -59,6 +59,8 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 [libusb-compat](http://libusb.info/)  >= ???
 
+[libxklavier](http://www.freedesktop.org/wiki/Software/LibXklavier/) >= ???
+
 [jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
 
 [Kerberos](http://web.mit.edu/kerberos/) >= ???
