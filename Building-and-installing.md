@@ -3,12 +3,10 @@ Katana and KDE are not 100% compatible and installing Katana on top of system wi
 
 # Requirements
 ## Build-time
-### kdelibs
 [CMake](http://www.cmake.org/) >= ???
 
 
 ## Runtime
-### kdelibs
 [Qt4](http://qt-project.org/) >= 4.8.2
 
 [QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
@@ -29,7 +27,6 @@ udisks
 phonon
 
 ## Optional
-### kdelibs
 [Hspell](http://hspell.ivrix.org.il/) >= ???
 
 [media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
@@ -56,7 +53,6 @@ jasper
 
 krb5
 
-### kde-extraapps
 ebook-tools
 
 ffmpeg
@@ -66,5 +62,62 @@ poppler
 taglib
 
 # Building components
+```
+git clone --depth=1 https://github.com/fluxer/kdelibs
+mkdir kdelibs-build && cd kdelibs-build`
+cmake ../kdelibs \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DKDE4_BUILD_TESTS=OFF \
+        -DCMAKE_SKIP_RPATH=ON \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DSYSCONF_INSTALL_DIR=/etc \
+        -DHTML_INSTALL_DIR=/share/doc/kde/html \
+        -DWIT```H_FAM=OFF
+    make
+```
+
+**Notes**
+- Use -DBUG_REPORT_URL="\<url\>" to sepcify web page to be visited when "Report bug" is clicked from help menu
+- Use -DWITH_SOLID_UDISKS2=ON to build with udisks2 instead of udisks support
+- Use -KDE_DEFAULT_HOME="\<dir\>" to specify used to store configs in, e.g. ".blah" (default is ".katana")
+
+***
+```
+git clone --depth=1 https://github.com/fluxer/kde-baseapps
+mkdir baseapps-build && cd baseapps-build`
+cmake ../kde-baseapps \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DKDE4_BUILD_TESTS=OFF \
+        -DCMAKE_SKIP_RPATH=ON \
+        -DCMAKE_INSTALL_PREFIX=/usr
+    make
+```
+
+***
+```
+git clone --depth=1 https://github.com/fluxer/kde-workspace
+mkdir workspace-build && cd workspace-build`
+cmake ../kde-workspace \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DKDE4_BUILD_TESTS=OFF \
+        -DCMAKE_SKIP_RPATH=ON \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DSYSCONF_INSTALL_DIR=/etc \
+        -DWITH_Xmms=OFF
+    make
+```
+
+
+***
+```
+git clone --depth=1 https://github.com/fluxer/kde-extraapps
+mkdir extraapps-build && cd extraapps-build`
+cmake ../kde-workspace \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DKDE4_BUILD_TESTS=OFF \
+        -DCMAKE_SKIP_RPATH=ON \
+        -DCMAKE_INSTALL_PREFIX=/usr
+    make
+```
 
 # Installing
