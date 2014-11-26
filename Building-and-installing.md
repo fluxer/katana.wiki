@@ -105,6 +105,28 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 [Kerberos](http://web.mit.edu/kerberos/) >= ???
 
+[Alsa]() >= ???
+
+[Pulseaudio]() >= ???
+
+[LibSSH]() >= ???
+
+[Mtp]() >= ???
+
+[Exiv2]() >= ???
+
+[Gpgme]() >= ???
+
+[libgps]() >= ???
+
+[prison]() >= ???
+
+[PAM]() >= ???
+
+[Wayland]() >= ???
+
+[OpenGLES]() >= ???
+
 [ebook-tools](http://sourceforge.net/projects/ebook-tools/) >= ???
 
 [FFmpeg](https://www.ffmpeg.org/) >= ???
