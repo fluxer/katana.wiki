@@ -3,10 +3,12 @@ Katana and KDE are not 100% compatible and installing Katana on top of system wi
 
 # Requirements
 ## Build-time
+### kdelibs
 [CMake](http://www.cmake.org/) >= ???
 
 
 ## Runtime
+### kdelibs
 [Qt4](http://qt-project.org/) >= 4.8.2
 
 [QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
@@ -22,7 +24,12 @@ X.Org
 
 [Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
 
+udisks
+
+phonon
+
 ## Optional
+### kdelibs
 [Hspell](http://hspell.ivrix.org.il/) >= ???
 
 [media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
@@ -38,6 +45,25 @@ X.Org
 [grantlee](https://www.gitorious.org/grantlee/pages/Home) >= ???
 
 [strigi](https://projects.kde.org/projects/kdesupport/strigi) >= ???
+
+udev (sysytemd, eudev, etc.)
+
+upower
+
+udisks2 (alternative to udisks)
+
+jasper
+
+krb5
+
+### kde-extraapps
+ebook-tools
+
+ffmpeg
+
+poppler
+
+taglib
 
 # Building components
 
