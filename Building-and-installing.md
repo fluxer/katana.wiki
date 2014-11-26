@@ -18,8 +18,6 @@ flex
 
 [bzip2]() >= ???
 
-[QJSON]() >= ???
-
 [libarchive]() >= ???
 
 [libxml2]() >= ???
@@ -53,6 +51,8 @@ X.Org
 [phonon](https://community.kde.org/Phonon) >= ???
 
 ## Optional
+[QJSON]() >= ???
+
 [ACL]() >= ???
 
 [Ruby](https://www.ruby-lang.org/en/) >= ???
