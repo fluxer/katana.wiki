@@ -23,6 +23,15 @@ X.Org
  - Xdamage >= ???
  - Xinerama >= ???
  - XRes >= ???
+ - xcb-util-image >= ???
+ - xcb-util-keysyms >= ???
+ - xcb-util-renderutil >= ???
+ - xcb-util-wm >= ???
+ - xmessage >= ???
+ - xprop >= ???
+ - xrandr >= ???
+ - xrdb >= ???
+ - xsetroot >= ???
 
 [Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
 
@@ -66,8 +75,6 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 [PCI Utilities](http://www.lm-sensors.org/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
 
 [qimageblitz](http://download.kde.org/stable/qimageblitz/)  >= ???
-
-...
 
 [NetworkManager](https://wiki.gnome.org/Projects/NetworkManager) >= ???
 
