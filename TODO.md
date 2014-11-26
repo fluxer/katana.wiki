@@ -37,5 +37,3 @@ Short list of trivial taks to be done:
 - KCategoryDrawer::KCategoryDrawer
 - avpicture_deinterlace
     - https://patches.libav.org/patch/45449/
-- KeySym
-    - kdelibs/kdeui/util/kkeyserver_x11.cpp
