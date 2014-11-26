@@ -43,23 +43,23 @@ phonon
 
 [strigi](https://projects.kde.org/projects/kdesupport/strigi) >= ???
 
-udev (sysytemd, eudev, etc.)
+udev (systemd, eudev, etc.) >= ???
 
-upower
+[upower](http://upower.freedesktop.org/) >= ???
 
 udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alternative without dependency on Polkit/PolicyKit)
 
-jasper
+[jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
 
-krb5
+[Kerberos](http://web.mit.edu/kerberos/) >= ???
 
-ebook-tools
+[ebook-tools](http://sourceforge.net/projects/ebook-tools/) >= ???
 
-ffmpeg
+[FFmpeg](https://www.ffmpeg.org/) >= ???
 
-poppler
+[Poppler](http://poppler.freedesktop.org/) >= ???
 
-taglib
+[TagLib](http://taglib.github.io/) >= ???
 
 # Building components
 ```
