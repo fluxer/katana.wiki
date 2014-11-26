@@ -50,7 +50,7 @@ udev (sysytemd, eudev, etc.)
 
 upower
 
-udisks2 (alternative to udisks)
+udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alternative without dependency on Polkit/PolicyKit)
 
 jasper
 
