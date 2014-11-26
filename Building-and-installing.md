@@ -95,6 +95,8 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 [jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
 
+[libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/) >= ???
+
 [Kerberos](http://web.mit.edu/kerberos/) >= ???
 
 [ebook-tools](http://sourceforge.net/projects/ebook-tools/) >= ???
