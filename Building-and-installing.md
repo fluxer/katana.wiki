@@ -51,6 +51,10 @@ X.Org
 [phonon](https://community.kde.org/Phonon) >= ???
 
 ## Optional
+[ACL]() >= ???
+
+[grantlee]() >= ???
+
 [Ruby](https://www.ruby-lang.org/en/) >= ???
 
 [Hspell](http://hspell.ivrix.org.il/) >= ???
