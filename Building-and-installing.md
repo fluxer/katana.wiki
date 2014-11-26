@@ -92,6 +92,10 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 [TagLib](http://taglib.github.io/) >= ???
 
+[libkdcraw](https://projects.kde.org/projects/kde/kdegraphics/libs/libkdcraw) >= ???
+
+[libkexiv2](https://projects.kde.org/projects/kde/kdegraphics/libs/libkexiv2) >= ???
+
 # Building components
 ```
 git clone --depth=1 https://github.com/fluxer/kdelibs
