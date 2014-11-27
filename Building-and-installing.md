@@ -133,6 +133,22 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 [Poppler](http://poppler.freedesktop.org/) >= ???
 
+[parted]() >= ???
+
+[libatasmart]() >= ???
+
+[sqlite]() >= ???
+
+[cups]() >= ???
+
+[lcms2]() >= ???
+
+[libtiff]() >= ???
+
+[djvulibre]() >= ???
+
+[libcanberra]() >= ???
+
 [TagLib](http://taglib.github.io/) >= ???
 
 [libkdcraw](https://projects.kde.org/projects/kde/kdegraphics/libs/libkdcraw) >= ???
