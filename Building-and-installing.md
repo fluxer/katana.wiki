@@ -149,6 +149,8 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 [libcanberra]() >= ???
 
+[libmms]() >= ???
+
 [TagLib](http://taglib.github.io/) >= ???
 
 [libkdcraw](https://projects.kde.org/projects/kde/kdegraphics/libs/libkdcraw) >= ???
