@@ -54,6 +54,7 @@
 - removed KdepimLibs and Boost requirements
     - events are not longer displayed in Plasma calendar applet
     - drkonqi no longer sends bugs reports but they can still be saved to file, was KDE spesific anyway
+    - Samba/LDAP support for KUser has been dropped
 - removed support for Akonadi
 - dropped static build support (used on Windows)
 - removed KHTML, KJS and KJSEmbed
@@ -64,8 +65,7 @@
     - removed Okular JS scriptor
     - removed JS support for kross
     - moved html defaults defines to global settings header (kglobalsettings.h) for some sort of compatibility
-- removed KHTML support from Ark
-- removed Samba/LDAP support for KUser
+    - removed KHTML requirement of Ark
 - removed Windows, Mac (Apple) and BSD family platforms support
     - incomplete Q_OS_FREEBSD/Q_OS_OPENBSD/Q_OS_DARWIN/Q_OS_MAC/Q_WS_MACX
     - incomplete _win.*/_mac.*
