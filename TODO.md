@@ -35,4 +35,5 @@ Short list of trivial taks to be done:
 - KLocale::setCalendar
 - Phonon::MediaSource::MediaSource
 - KCategoryDrawer::KCategoryDrawer
+- Plasma::PackageStructure::setContentsPrefix
 - avpicture_deinterlace
