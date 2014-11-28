@@ -16,8 +16,11 @@
 * renamed default ksplash theme to Elarun and replcaed the default one with Ariya
 * removed old declarations in KActivities cmake file
 * find smbd via KStandardDirs::findExe() instead of hardcoding check for /usr/sbin/smbd in KIO
+* use more common 'xhtml+xml' in quicklaunch applet to find browser
+* moved 'text/html' lookup after 'application/xhtml+xml' to avoid detecting text-editor before actual web-browser
 * removed unused variables (incomplete)
-    - remove unused variable in kcodecs
+    - removed unused variable(s) in kcodecs
+    - removed unused variable(s) in libktorrent
 + making use of xkb and avoid use of deprecated API for keysyms when possible
 + fixed QString and char* concentration in partitionmanager
 + fixed z-order warnings in metalink creator dialog
@@ -39,7 +42,8 @@
 - removed Plasma support for components installation via PacakgeGit
 - removed all configuration update tools and configs
 - removed aspell support (old and mostly not maintained)
-- removed old API usage in dolphin (kdelibs 4.6.0 specifiec)
+- removed old API usage in Dolphin (kdelibs 4.6.0 specifiec)
+- removed Baloo support of Dolphin
 - removed Nepomuk/Soprano support
     - undeprecated KFileMetadataInfo as it is alternative to Nepomuk2::FileMetadata
     - undeprecated KFileMetaDataConfigurationWidget as it is an alternative to Nepomuk2::FileMetaDataConfigurationWidget
