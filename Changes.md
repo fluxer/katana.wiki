@@ -34,6 +34,7 @@
 + merged kactivities and kwebkitpart into kdelibs
 + merged kde-base-artowork, kde-runtime, kio-mtp and kwalletmanager into kde-workspace
 + merged konsole, kate and dolphin-plugins into kde-baseapps
++ merged ... into one kde-extraapps bundle
 + updated/introduced Bulgarian transations here and there
     - about-distro service (.desktop) file
 + reworked babelfish plugin for Konqueror
