@@ -4,4 +4,4 @@ Here is something for the eye:
 ![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-i686.png)
 ![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-x86-64.png)
 
-**Note that the worload may vary from distribution to distribution, the screenshots were taken on a custom setup not famous distribution in Virtualbox**
+**Note that the workload may vary from distribution to distribution, the screenshots were taken on a custom setup not famous distribution in Virtualbox**
