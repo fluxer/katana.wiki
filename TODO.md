@@ -7,6 +7,7 @@ Short list of trivial taks to be done:
  - make kauth dbus backend verify that the caller is acually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
  - fix warnings about unused variables in tests, there are lots of them
  - fork oxygen-icons
+ - remove support and checks for KHTMLPart
 
 # Deprecated API in use
 - avpicture_deinterlace
