@@ -13,21 +13,20 @@ Short list of trivial taks to be done:
 # Deprecated API in use
 - avpicture_deinterlace
 - CodeCompletionModelControllerInterface2
-- KUrlRequester::setPath to KUrlRequester::setUrl(KUrl(path)),
-    - http://api.kde.org/4.x-api/kdelibs-apidocs/kio/html/classKUrlRequester.html
+- KAction::globalShortcutAllowed
+- KActivities::Controller::setActivityEncrypted
 - KDiskFreeSpace to KDiskFreeSpaceInfo
-- KTabWidget::tabCloseActivatePrevious
-- KWebView::selectionClipboardUrlPasted
 - KFileItemActionPlugin
 - KIconLoader::loadIconSet
 - KCategoryDrawer::KCategoryDrawer
 - KCategoryDrawerV2::KCategoryDrawerV2
-- KActivities::Controller::setActivityEncrypted
-- KMimeType::parentMimeType
-- KCategoryDrawer::KCategoryDrawer
-- KAction::globalShortcutAllowed
 - KLineEdit::setContextMenuEnabled
 - KLocale::setCalendar
+- KMimeType::parentMimeType
+- KTabWidget::tabCloseActivatePrevious
+- KUrlRequester::setPath to KUrlRequester::setUrl(KUrl(path)),
+    - http://api.kde.org/4.x-api/kdelibs-apidocs/kio/html/classKUrlRequester.html
+- KWebView::selectionClipboardUrlPasted
 - PasswordDialog
     - http://api.kde.org/4.0-api/kdelibs-apidocs/kio/html/classKIO_1_1PasswordDialog.html
     - kdelibs.git/kio/kio/passworddialog.cpp
