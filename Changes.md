@@ -16,7 +16,7 @@
 * renamed default ksplash theme to Elarun and replcaed the default one with Ariya
 * removed old declarations in KActivities cmake module
 * find smbd via KStandardDirs::findExe() instead of hardcoding check for /usr/sbin/smbd in KIO
-* use more common 'xhtml+xml' in quicklaunch applet to find browser
+* use more common 'xhtml+xml' in quicklaunch applet to find browser upon initial configuration
 * moved 'text/html' lookup after 'application/xhtml+xml' to avoid detecting text-editor before actual web-browser
 * removed unused variables (incomplete)
     - removed unused variable(s) in kcodecs
