@@ -1,3 +1,5 @@
+**This list contains mostly highlights and is most likely incomplete as it is updated from time to time and not on every commit**
+
 * changed default wallpaper for air theme to Ariya
 * changed bash scripts shebangs to #!/bin/bash to avoid requirement for /usr/bin/env
 * changed default theme for KDM to ariya
@@ -50,6 +52,7 @@
     - KActivities does not support it too
     - gwenview does not support it too
     - KGet does not support it too
+    - ...
 - removed Qt3 support
 - removed KdepimLibs and Boost requirements
     - events are not longer displayed in Plasma calendar applet
