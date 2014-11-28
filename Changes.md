@@ -1,4 +1,4 @@
-**This list contains mostly highlights and is most likely incomplete as it is updated from time to time, not on every commit**
+**This list contains mostly highlights and is likely to be incomplete as it is updated from time to time, not on every commit**
 
 * changed default wallpaper for air theme to Ariya
 * changed bash scripts shebangs to #!/bin/bash to avoid requirement for /usr/bin/env
