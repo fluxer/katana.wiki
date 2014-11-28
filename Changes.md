@@ -33,6 +33,9 @@
 + merged konsole, kate and dolphin-plugins into kde-baseapps
 + updated/introduced Bulgarian transations here and there
     - about-distro service (.desktop) file
++ reworked babelfish plugin for Konqueror
+    - can be invoked on https protocol web pages as well now
+    - one-click automatic translation (auto->auto), most likely depends on GEO location
 - replaced bug report dialog with direct URL opening, can be changed at build-time via BUG_REPORT_URL cmake variable possibly usable by distributions
 - removed mostly useless configure script in kdelibs
 - removed Konqueror introduction and about pages support
