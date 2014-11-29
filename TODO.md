@@ -17,6 +17,7 @@ Short list of trivial taks to be done:
 - KIconLoader::loadIconSet
 - KCategoryDrawer::KCategoryDrawer
 - KCategoryDrawerV2::KCategoryDrawerV2
+- KGlobalAccel::allMainComponents
 - KLineEdit::setContextMenuEnabled
 - KLocale::setCalendar
 - KMimeType::parentMimeType
