@@ -16,6 +16,7 @@ Short list of trivial taks to be done:
 - KCategoryDrawerV2::KCategoryDrawerV2
 - KDiskFreeSpace to KDiskFreeSpaceInfo
 - KFileItemActionPlugin
+- KFileItem::extraData
 - KFileMetaInfoItem::properties
 - KIconLoader::loadIconSet
 - KGlobalAccel::allMainComponents
