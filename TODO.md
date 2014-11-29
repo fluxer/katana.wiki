@@ -12,11 +12,12 @@ Short list of trivial taks to be done:
 - CodeCompletionModelControllerInterface2
 - KAction::globalShortcutAllowed
 - KActivities::Controller::setActivityEncrypted
-- KDiskFreeSpace to KDiskFreeSpaceInfo
-- KFileItemActionPlugin
-- KIconLoader::loadIconSet
 - KCategoryDrawer::KCategoryDrawer
 - KCategoryDrawerV2::KCategoryDrawerV2
+- KDiskFreeSpace to KDiskFreeSpaceInfo
+- KFileItemActionPlugin
+- KFileMetaInfoItem::properties
+- KIconLoader::loadIconSet
 - KGlobalAccel::allMainComponents
 - KLineEdit::setContextMenuEnabled
 - KLocale::setCalendar
