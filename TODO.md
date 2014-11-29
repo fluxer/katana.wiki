@@ -34,3 +34,4 @@ Short list of trivial taks to be done:
 - Plasma::PackageStructure::setContentsPrefix
 - ProviderInfoList
     - kde-workspace.git/plasma/generic/runners/webshortcuts/webshortcutrunner.cpp
+- QString KLocale::calendarType
