@@ -6,6 +6,7 @@ Short list of trivial taks to be done:
  - fix warnings about unused variables in tests, there are lots of them
  - fork oxygen-icons
  - remove support and checks for KHTMLPart
+ - remove support for KIconLoader::SizeHuge ? (256x256)
 
 # Deprecated API in use
 - avpicture_deinterlace
