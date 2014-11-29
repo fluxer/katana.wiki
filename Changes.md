@@ -24,6 +24,7 @@
 + removed unused variables (incomplete)
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
+    - removed unused variable(s) in kinfocenter
 + fixed a few UI warnings
     - KWin glide effect config UI
     - ...
