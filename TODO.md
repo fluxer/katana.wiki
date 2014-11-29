@@ -36,3 +36,16 @@ Short list of trivial taks to be done:
 - ProviderInfoList
     - kde-workspace.git/plasma/generic/runners/webshortcuts/webshortcutrunner.cpp
 - QString KLocale::calendarType
+
+# Tests report as of **29.11.2014**
+
+    The following tests FAILED:
+          6 - kdecore-kstandarddirstest (Failed)
+         13 - kdecore-kcalendartest (Failed)
+         32 - kdecore-kservicetest (OTHER_FAULT)
+         45 - kdecore-kmimetype_nomimetypes (OTHER_FAULT)
+         47 - kdecore-klibloadertest (Failed)
+         49 - kdecore-klocalsocketservertest (Failed)
+         86 - kdeui-ktimezonewidget_unittest (Failed)
+         87 - kdeui-kiconloader_unittest (Failed)
+        146 - plasma-runnercontexttest (Failed)
