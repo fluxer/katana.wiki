@@ -25,6 +25,8 @@
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
 + fixed a few UI warnings
+    - KWin glide effect config UI
+    - ...
 + attempt to port away kfloppy from K3Process to KProcess (builds but not tested)
 + making use of xkb and avoid use of deprecated API for keysyms when possible
 + fixed QString and char* concentration in partitionmanager
