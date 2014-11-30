@@ -186,7 +186,6 @@ cd ..
 ```
 
 **Notes**
-- Use -DBUG_REPORT_URL="\<url\>" to sepcify web page to be visited when "Report bug" is clicked from help menu
 - Use -DWITH_SOLID_UDISKS2=ON to build with udisks2 instead of udisks support
 - Use -KDE_DEFAULT_HOME="\<dir\>" to specify used to store configs in, e.g. ".blah" (default is ".katana")
 
