@@ -7,6 +7,7 @@ Short list of trivial taks to be done:
  - remove support and checks for KHTMLPart
  - remove support for KIconLoader::SizeHuge ? (256x256)
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
+ - fixup babelfish selection translation
 
 # Deprecated API in use
 - avpicture_deinterlace
