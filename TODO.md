@@ -39,7 +39,7 @@ Short list of trivial taks to be done:
     - kde-workspace.git/plasma/generic/runners/webshortcuts/webshortcutrunner.cpp
 - QString KLocale::calendarType
 
-# Tests report as of **29.11.2014**
+# Tests report from kdelibs as of **29.11.2014**
 
     The following tests FAILED:
           6 - kdecore-kstandarddirstest (Failed)
