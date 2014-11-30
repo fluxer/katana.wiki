@@ -159,6 +159,18 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 # Building components
 ```
+git clone --depth=1 https://github.com/fluxer/ariya-icons
+mkdir icons-build && cd icons-build
+cmake ../ariya-icons \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_INSTALL_PREFIX=/usr
+make
+make install
+cd ..
+```
+
+***
+```
 git clone --depth=1 https://github.com/fluxer/kdelibs
 mkdir kdelibs-build && cd kdelibs-build
 cmake ../kdelibs \
