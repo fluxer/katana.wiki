@@ -8,6 +8,7 @@ Short list of trivial taks to be done:
  - remove support for KIconLoader::SizeHuge ? (256x256)
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
  - babelfish Konqueror plugin translations must be updated
+ - change default Activities to "folder view" to show files in ~/Desktop
 
 # Deprecated API in use
 - avpicture_deinterlace
