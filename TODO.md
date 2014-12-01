@@ -22,6 +22,7 @@ Short list of trivial taks to be done:
 - KFileItem::extraData
 - KFileMetaInfoItem::properties
 - KIconLoader::loadIconSet
+- KIO::Scheduler::scheduleJob
 - KGlobalAccel::allMainComponents
 - KLineEdit::setContextMenuEnabled
 - KLocale::setCalendar
