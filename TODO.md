@@ -1,11 +1,14 @@
 Short list of trivial taks to be done:
 
 # General
+***
+_release candidate 1_
+
  - revise drkonqi pages, translations must be updated
  - make kauth dbus backend verify that the caller is actually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
 
 ***
-_release candidate_
+_release candidate 2_
 
  - fix warnings about unused variables in tests, there are lots of them
  - remove support and checks for KHTMLPart
@@ -15,7 +18,7 @@ _release candidate_
  - extend timezone support beyond /usr
 
 ***
-_release candidate_
+_release candidate 3_
 
  -  translations must be updated
     - babelfish
