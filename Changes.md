@@ -27,12 +27,12 @@
     - removed unused variable(s) in kinfocenter
 + fixed a few UI warnings
     - KWin glide effect config UI
+   - KGet metalink creator  UI
     - ...
 + Dolphin Samba share plugin now reports errors (incomplete)
 + attempt to port away kfloppy from K3Process to KProcess (builds but not tested)
 + making use of xkb and avoid use of deprecated API for keysyms when possible
 + fixed QString and char* concentration in partitionmanager
-+ fixed z-order warnings in metalink creator dialog
 + extend KDM old directories support in genkdmconf
 + DBus backend for KAuth removing Polkit/PolicyKit requirement
 + merged kactivities and kwebkitpart into kdelibs
