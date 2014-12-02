@@ -3,12 +3,20 @@ Short list of trivial taks to be done:
 # General
  - revise drkonqi pages, translations must be updated
  - make kauth dbus backend verify that the caller is actually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
+
+***
+_release candidate_
+
  - fix warnings about unused variables in tests, there are lots of them
  - remove support and checks for KHTMLPart
  - remove support for KIconLoader::SizeHuge ? (256x256)
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
  - change default Activities to "folder view" to show files in ~/Desktop
  - extend timezone support beyond /usr
+
+***
+_release candidate_
+
  -  translations must be updated
     - babelfish
     - drkonqi
