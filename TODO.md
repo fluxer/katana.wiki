@@ -13,6 +13,7 @@ Short list of trivial taks to be done:
     - drkonqi
     - ...
  - port [Juk](https://www.kde.org/applications/multimedia/juk/) which is using Qt3 code
+ - make automated adblock filters work again
 
 # Deprecated API in use
 - avpicture_deinterlace
