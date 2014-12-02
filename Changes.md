@@ -38,6 +38,7 @@
 + merged kde-base-artowork, kde-runtime, kio-mtp and kwalletmanager into kde-workspace
 + merged konsole, kate and dolphin-plugins into kde-baseapps
 + merged ... into one kde-extraapps bundle
++ merged translations into one kde-l10n bundle, still they can be build separately
 + updated/introduced Bulgarian transations here and there
     - about-distro service (.desktop) file
 + reworked babelfish plugin for Konqueror
