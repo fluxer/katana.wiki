@@ -28,6 +28,7 @@
 + fixed a few UI warnings
     - KWin glide effect config UI
     - ...
++ Dolphin Samba share plugin now reports errors (incomplete)
 + attempt to port away kfloppy from K3Process to KProcess (builds but not tested)
 + making use of xkb and avoid use of deprecated API for keysyms when possible
 + fixed QString and char* concentration in partitionmanager
