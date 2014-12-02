@@ -9,7 +9,7 @@ _release candidate 1_
 ***
 _release candidate 2_
 
- - fix warnings about unused variables in tests, there are lots of them
+ - fix warnings about unused variables in tests, there are lots of them since there are many asserts (Q_ASSERT) which compilers do not threat properly
  - remove support and checks for KHTMLPart
  - remove support for KIconLoader::SizeHuge ? (256x256)
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
