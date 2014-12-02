@@ -15,6 +15,7 @@ Short list of trivial taks to be done:
  - port [Juk](https://www.kde.org/applications/multimedia/juk/) which is using Qt3 code
  - make automated adblock filters work again (fetch kde-baseapps and port from KHTML)
  - make it possible to use host boost for kde-extraapps
+ - pack API docs in HTML format into a repository for use by developers
 
 # Deprecated API in use
 - avpicture_deinterlace
