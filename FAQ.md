@@ -4,6 +4,9 @@ Katana, is a fork of [KDE](https://www.kde.org/) [Desktop environment](http://en
 # Why the fork?
 Since most of the focus is towards KDE Frameworks (KDE5) now and there is little going on on the KDE4 side we decided that it would be a good time to start cleaning up the project, cut the fat and make it more usable on not so powerful systems. Having said that there is a lot of changes done so far which cut as little functionality as possible for the benefit of better overall performance.
 
+# Why "Katana"?
+First, you must understand how forking a big project works. There is a lot of rebranding involved and to keep this to the minimum the name "Katana" was chosen thus we do not have to change every reference to "KDE" as you already may have guessed it you can refer to Katana as **K**atana **D**esktop **E**nvironment.
+
 # So what exactly has changed?
 Good question. List of changes done so far can be found on [this](https://github.com/fluxer/katana/wiki/Changes) page.
 
