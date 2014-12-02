@@ -13,7 +13,7 @@ Short list of trivial taks to be done:
     - drkonqi
     - ...
  - port [Juk](https://www.kde.org/applications/multimedia/juk/) which is using Qt3 code
- - make automated adblock filters work again
+ - make automated adblock filters work again (fetch kde-baseapps and port from KHTML)
 
 # Deprecated API in use
 - avpicture_deinterlace
