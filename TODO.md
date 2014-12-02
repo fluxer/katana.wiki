@@ -4,8 +4,6 @@ Short list of trivial taks to be done:
 ***
 _release candidate 1_
 
- - adjust ksendbugmail not to use bugs.kde.org SMTP server (just drop it in favour of bug tracker API?)
- - revise drkonqi pages, translations must be updated
  - make kauth dbus backend verify that the caller is actually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
 
 ***
