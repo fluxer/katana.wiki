@@ -15,6 +15,7 @@ _release candidate 2_
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
  - change default Activities to "folder view" to show files in ~/Desktop
  - extend timezone support beyond /usr
+ - make the udisks2 detection automatic
 
 ***
 _release candidate 3_
