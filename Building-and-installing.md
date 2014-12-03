@@ -65,8 +65,6 @@ X.Org
 
 [media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
 
-[QCA](http://delta.affinix.com/qca/) >= ???
-
 [libdbusmenu-qt](https://launchpad.net/libdbusmenu-qt) >= ???
 
 [shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= ???
