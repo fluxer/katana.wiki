@@ -16,6 +16,7 @@ _release candidate 2_
  - change default Activities to "folder view" to show files in ~/Desktop
  - extend timezone support beyond /usr
  - make the udisks2 detection automatic
+ - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
 
 ***
 _release candidate 3_
