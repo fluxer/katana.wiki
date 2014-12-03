@@ -46,6 +46,7 @@
 + reworked babelfish plugin for Konqueror
     - can be invoked on https protocol web pages as well now
     - one-click automatic translation (auto->auto), most likely depends on GEO location
+- removed remote widgets and access support of Plasma, there is no reason to reinvert remote desktop application and have it into libplasma
 - replaced bugs.kde.org and submit@bugs.kde.org with custom ones
     - bug report dialog with direct URL opening, can be changed at build-time via BUG_REPORT_URL cmake define, possibly usable by distributions
     - default email for bug submits changed (the address is temporary)
