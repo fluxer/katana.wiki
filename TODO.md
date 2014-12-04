@@ -7,7 +7,7 @@ Short list of trivial taks to be done:
  - remove support for KIconLoader::SizeHuge ? (256x256)
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
  - change default Activities to "folder view" to show files in ~/Desktop
- - make the udisks2 detection automatic
+ - drop udisks(1) and use udisks2 library instead of DBus API?
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
  -  translations must be updated
     - babelfish
