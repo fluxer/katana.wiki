@@ -49,8 +49,8 @@
 - removed remote widgets and access support of Plasma, there is no reason to reinvert remote desktop application and have it into libplasma
     - QCA2 is no longer necessary, was optional dependency
 - replaced bugs.kde.org and submit@bugs.kde.org with custom ones
-    - bug report dialog with direct URL opening, can be changed at build-time via BUG_REPORT_URL cmake define, possibly usable by distributions
-    - default email for bug submits changed (the address is temporary)
+    - bug report dialog with direct URL opening defined in kglobalsettings as BUG_REPORT_URL
+    - default email for bug submits changed (the address is temporary) and  defined in kglobalsettings as BUG_REPORT_EMAIL
 - removed mostly useless configure script in kdelibs
 - removed Konqueror introduction and about pages support
 - removed Konqueror dev profile (KDE specifiec)
