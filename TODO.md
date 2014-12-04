@@ -1,14 +1,7 @@
 Short list of trivial taks to be done:
 
 # General
-***
-_release candidate 1_
-
  - make kauth dbus backend verify that the caller is actually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
-
-***
-_release candidate 2_
-
  - fix warnings about unused variables in tests, there are lots of them since there are many asserts (Q_ASSERT) which compilers do not threat properly
  - remove support and checks for KHTMLPart
  - remove support for KIconLoader::SizeHuge ? (256x256)
@@ -16,10 +9,6 @@ _release candidate 2_
  - change default Activities to "folder view" to show files in ~/Desktop
  - make the udisks2 detection automatic
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
-
-***
-_release candidate 3_
-
  -  translations must be updated
     - babelfish
     - drkonqi
