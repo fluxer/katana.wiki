@@ -21,7 +21,9 @@
 * use more common 'xhtml+xml' in quicklaunch applet to find browser upon initial configuration
 * moved 'text/html' lookup after 'application/xhtml+xml' to avoid detecting text-editor before actual web-browser
 * increased system load graph interval to 1sec (was 0.5sec) as it causes ~10% workload per CPU core reducing it to ~5%
-+ made the udisks2 detection automatic, making udisks2 prefered over udisks(1)
++ made the udisks2 detection automatic
+    - udisks2 prefered over udisks(1) for Solid backend
+    - udisks2 prefered over udisks(1) for Partition Manager backend
 + extended timezone support beyond /usr, Solaris support dropped
 + removed unused variables (incomplete)
     - removed unused variable(s) in kcodecs
@@ -48,7 +50,7 @@
     - can be invoked on https protocol web pages as well now
     - one-click automatic translation (auto->auto), most likely depends on GEO location
 - removed remote widgets and access support of Plasma, there is no reason to reinvert remote desktop application and have it into libplasma
-    - QCA2 is no longer necessary, was optional dependency
+    - QCA2 is no longer necessary for kdelibs, was optional dependency
 - replaced bugs.kde.org and submit@bugs.kde.org with custom ones
     - bug report dialog with direct URL opening defined in kglobalsettings as BUG_REPORT_URL
     - default email for bug submits changed (the address is temporary) and  defined in kglobalsettings as BUG_REPORT_EMAIL
