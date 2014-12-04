@@ -70,7 +70,7 @@
     - gwenview does not support it too
     - KGet does not support it too
     - ...
-- removed Qt3 support
+- removed Qt3/KDE3 support
 - removed KdepimLibs and Boost requirements
     - events are not longer displayed in Plasma calendar applet
     - drkonqi no longer sends bugs reports but they can still be saved to file, was KDE spesific anyway
