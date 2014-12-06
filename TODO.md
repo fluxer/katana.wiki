@@ -14,6 +14,7 @@ Short list of trivial taks to be done:
     - babelfish
     - drkonqi
     - akregator
+    - kfileshare
     - ...
  - port [Juk](https://www.kde.org/applications/multimedia/juk/) which is using Qt3 code
  - make automated adblock filters work again (fetch kde-baseapps and port from KHTML)
