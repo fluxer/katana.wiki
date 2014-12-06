@@ -24,7 +24,7 @@
 + made the udisks2 detection automatic
     - udisks2 prefered over udisks(1) for Solid backend
     - udisks2 prefered over udisks(1) for Partition Manager backend
-+ reviewd timezone daemon and helper
++ reviewed timezone daemon and helper
     - make the helper create a symlink instead of copy and separated logic for /etc/localtime removal
     - extend support beyond /usr/share/zoneinfo
     - Solaris/BSD support dropped
