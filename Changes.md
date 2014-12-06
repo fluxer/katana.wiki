@@ -94,6 +94,8 @@
     - moved html defaults defines to global settings header (kglobalsettings.h) for some sort of compatibility
     - removed KHTML requirement of Ark
     - removed article viewer support of Akregator
+    - replaced KHTMLPart with KWebKitPart
+    - replaced KHTMLView with KWebView
 - removed Windows, Mac (Apple) and BSD family platforms support
     - incomplete Q_OS_FREEBSD/Q_OS_OPENBSD/Q_OS_DARWIN/Q_OS_MAC/Q_WS_MACX
     - incomplete _win.*/_mac.*
