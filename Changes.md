@@ -29,6 +29,7 @@
     - extend support beyond /usr/share/zoneinfo
     - Solaris/BSD support dropped
     - always save the timezone value in config on update
+    - respects ktimezonedrc , TZ envionmental variable and /etc/localtime only (in this order)
 + removed unused variables (incomplete)
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
