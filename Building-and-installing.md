@@ -16,7 +16,7 @@ flex
 
 [QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
 
-[opessnl]() >= ??? (alternatively libressl, not tested)
+[opessnl]() >= ??? (alternatively [libressl](http://www.libressl.org/), not tested)
 
 [bzip2]() >= ???
 
