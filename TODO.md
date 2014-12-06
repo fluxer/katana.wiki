@@ -3,7 +3,7 @@ List of taks to be done:
 # General
  - make kauth dbus backend verify that the caller is actually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
  - fix warnings about unused variables in tests, there are lots of them since there are many asserts (Q_ASSERT) which compilers do not threat properly
- - disable Kate debug by default, lots of spam in ~/.xsession-errors
+ - disable debug by default, lots of spam in ~/.xsession-errors
  - make KCM module for kdebugdialog or at least add it to the applications accessible via the menu
  - remove support for KIconLoader::SizeHuge ? (256x256)
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
