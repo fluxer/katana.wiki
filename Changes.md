@@ -28,7 +28,7 @@
     - make the helper create a symlink instead of copy
     - extend support beyond /usr/share/zoneinfo
     - Solaris/BSD support dropped
-    - always save the timezone value in config
+    - always save the timezone value in config on update
 + removed unused variables (incomplete)
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
