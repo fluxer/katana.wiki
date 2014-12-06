@@ -1,4 +1,4 @@
-Short list of trivial taks to be done:
+List of taks to be done:
 
 # General
  - make kauth dbus backend verify that the caller is actually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
@@ -22,6 +22,7 @@ Short list of trivial taks to be done:
  - document API that is not documented
  - pack API docs in HTML format into a repository for use by developers
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
+ - support libressl?
 
 # Deprecated API in use
 - avpicture_deinterlace
