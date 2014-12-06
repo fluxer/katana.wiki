@@ -186,7 +186,7 @@ cd ..
 ```
 
 **Notes**
-- Use -DWITH_SOLID_UDISKS2=ON to build with udisks2 instead of udisks support
+- WITH_SOLID_UDISKS2 is no longer supported, udisks2 is prefered over udisks if found
 - Use -KDE_DEFAULT_HOME="\<dir\>" to specify used to store configs in, e.g. ".blah" (default is ".katana") but beware that migration from KDE releases prior to 4.14 is not supported
 
 ***
