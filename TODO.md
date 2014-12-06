@@ -19,7 +19,7 @@ Short list of trivial taks to be done:
  - port [Juk](https://www.kde.org/applications/multimedia/juk/) which is using Qt3 code
  - make automated adblock filters work again (fetch kde-baseapps and port from KHTML)
  - detect and use host boost when possible for kde-extraapps
- - document undocumented APIs
+ - document API that is not documented
  - pack API docs in HTML format into a repository for use by developers
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
 
