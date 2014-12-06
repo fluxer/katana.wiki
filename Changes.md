@@ -24,7 +24,11 @@
 + made the udisks2 detection automatic
     - udisks2 prefered over udisks(1) for Solid backend
     - udisks2 prefered over udisks(1) for Partition Manager backend
-+ extended timezone support beyond /usr, Solaris support dropped
++ reworked timezone daemon and helper
+    - make the helper create a symlink instead of copy
+    - extend support beyond /usr/share/zoneinfo
+    - Solaris/BSD support dropped
+    - always save the timezone value in config
 + removed unused variables (incomplete)
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
