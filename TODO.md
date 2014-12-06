@@ -5,7 +5,6 @@ Short list of trivial taks to be done:
  - fix warnings about unused variables in tests, there are lots of them since there are many asserts (Q_ASSERT) which compilers do not threat properly
  - disable Kate debug by default, lots of spam in ~/.xsession-errors
  - make KCM module for kdebugdialog or at least add it to the applications accessible via the menu
- - remove support and checks for KHTMLPart
  - remove support for KIconLoader::SizeHuge ? (256x256)
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
  - change default Activities to "folder view" to show files in ~/Desktop
