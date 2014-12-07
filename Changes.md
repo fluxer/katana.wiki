@@ -33,9 +33,12 @@
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
     - removed unused variable(s) in kinfocenter
++ fixed struct <-> class warnings (incomplete)
+    - KWindowInfo
+    - ...
 + fixed a few UI warnings
     - KWin glide effect config UI
-   - KGet metalink creator  UI
+    - KGet metalink creator  UI
     - ...
 + Dolphin Samba share plugin now reports errors (incomplete)
 + attempt to port away kfloppy from K3Process to KProcess (builds but not tested)
