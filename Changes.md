@@ -12,7 +12,8 @@
 * updated Ark to use new Libarchive API usage making it ready for 4.0
 * updated Solid UPower backend for versions >= 0.99.0 (backport)
 * updated sources to not use deprecated APIs where possible (incomplete)
-    - KNewMenu -> KNewFileMenu
+    - KNewMenu -> KNewFileMenu in ...
+    - Phonon::MediaSource::MediaSource	(	const QString & 	fileName	)	-> Phonon::MediaSource::MediaSource	(	const QUrl & 	url	)	in knotify, ...
     - ...
 * replaced about logo in help dialog with custom one to avoid copyright issues and make the project destinguishable
 * renamed default ksplash theme to Elarun and replaced the default one with Ariya
