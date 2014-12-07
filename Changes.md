@@ -79,6 +79,7 @@
 - removed Nepomuk/Soprano support
     - undeprecated KFileMetadataInfo as it is alternative to Nepomuk2::FileMetadata
     - undeprecated KFileMetaDataConfigurationWidget as it is an alternative to Nepomuk2::FileMetaDataConfigurationWidget
+    - undeprecated PredicateProperties::PredicateProperties as it is an alternative to Nepomuk::Types::Property
     - KActivities does not support it too
     - gwenview does not support it too
     - KGet does not support it too
