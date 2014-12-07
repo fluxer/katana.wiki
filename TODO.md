@@ -10,6 +10,7 @@ List of taks to be done:
  - change default Activities to "folder view" to show files in ~/Desktop
  - drop udisks(1) and use udisks2 library instead of DBus API?
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
+ - filelight always scans across all (mounted) filesystems in given directory which should not be the case, try scanning /run with something mounted by udisks there
  -  translations must be updated
     - babelfish
     - drkonqi
