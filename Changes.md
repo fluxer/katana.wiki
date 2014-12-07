@@ -40,6 +40,9 @@
     - KWin glide effect config UI
     - KGet metalink creator  UI
     - ...
++ fixed a few unused variables warnings in tests
+    - kdeui proxy model
+    - ...
 + Dolphin Samba share plugin now reports errors (incomplete)
 + attempt to port away kfloppy from K3Process to KProcess (builds but not tested)
 + making use of xkb and avoid use of deprecated API for keysyms when possible
