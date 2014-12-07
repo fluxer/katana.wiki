@@ -52,7 +52,7 @@ X.Org
 
 [udisks](http://www.freedesktop.org/wiki/Software/udisks/)
 
-[phonon](https://community.kde.org/Phonon) >= ???
+[phonon](https://community.kde.org/Phonon) >= 4.7.0
 
 ## Optional
 [QJSON]() >= ???
