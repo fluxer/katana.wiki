@@ -87,7 +87,7 @@
 - removed Qt3/KDE3 support
 - removed KdepimLibs and Boost requirements
     - events are not longer displayed in Plasma calendar applet
-    - drkonqi no longer sends bugs reports but they can still be saved to file, was KDE spesific anyway
+    - drkonqi no longer sends bugs reports (was KDE specifiec) but opens BUG_REPORT_URL and fills in some data (works with Github only for now). Backtrace can still be saved to file
     - KUser support for Samba/LDAP has been dropped
     - Akregator does not supportPIM progress integration
 - removed support for Akonadi
