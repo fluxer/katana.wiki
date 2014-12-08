@@ -65,12 +65,12 @@
     - bug report dialog with direct URL opening defined in kglobalsettings as BUG_REPORT_URL
     - default email for bug submits changed (the address is temporary) and  defined in kglobalsettings as BUG_REPORT_EMAIL
 - removed KWin scripting support
-- removed KActivities support
+- removed KActivities support (incomplete)
     - Plasma
     - Dolphin
     - Kate
     - Konqueror
-    - taskmanager library (incomplete)
+    - taskmanager library
 - removed mostly useless configure script in kdelibs
 - removed Konqueror introduction and about pages support
 - removed Konqueror dev profile (KDE specifiec)
