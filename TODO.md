@@ -6,7 +6,6 @@ List of taks to be done:
  - lots of struct <-> class, warnings triggered by clang
  - disable debug by default, lots of spam in ~/.xsession-errors
  - make KCM module for kdebugdialog or at least add it to the applications accessible via the menu
- - remove support for KIconLoader::SizeHuge ? (256x256)
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
  - change default Activities to "folder view" to show files in ~/Desktop
  - drop udisks(1) and use udisks2 library instead of DBus API?
