@@ -12,6 +12,7 @@ List of taks to be done:
  - drop udisks(1) and use udisks2 library instead of DBus API?
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
  - filelight always scans across all (mounted) filesystems in given directory which should not be the case, try scanning /run with something mounted by udisks there
+ - notify when download is finished from KGet the same way it is done with KIO
  - remove irrelevant to the project translations reducing the sources and installed size as well as time to build
  -  translations must be updated
     - babelfish
