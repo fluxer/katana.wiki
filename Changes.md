@@ -22,6 +22,7 @@
 * use more common 'xhtml+xml' in quicklaunch applet to find browser upon initial configuration
 * moved 'text/html' lookup after 'application/xhtml+xml' to avoid detecting text-editor before actual web-browser
 * increased system load graph interval to 1sec (was 0.5sec) as it causes ~10% workload per CPU core reducing it to ~5%
++ fixed the problem that filelight always scan across filesystem boundary (patch from https://git.reviewboard.kde.org/r/120707/)
 + made the udisks2 detection automatic
     - udisks2 prefered over udisks(1) for Solid backend
     - udisks2 prefered over udisks(1) for Partition Manager backend
