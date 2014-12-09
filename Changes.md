@@ -65,7 +65,7 @@
     - bug report dialog with direct URL opening defined in kglobalsettings as BUG_REPORT_URL
     - default email for bug submits changed (the address is temporary) and  defined in kglobalsettings as BUG_REPORT_EMAIL
 - removed KWin scripting support
-- removed KActivities support (incomplete)
+- removed KActivities support
     - Plasma
     - Dolphin
     - Kate
