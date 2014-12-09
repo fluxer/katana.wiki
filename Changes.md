@@ -70,6 +70,7 @@
     - Dolphin
     - Kate
     - Konqueror
+    - Gwenview
     - taskmanager library
 - removed mostly useless configure script in kdelibs
 - removed Konqueror introduction and about pages support
