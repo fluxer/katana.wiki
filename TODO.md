@@ -11,7 +11,6 @@ List of taks to be done:
  - change default Activities to "folder view" to show files in ~/Desktop
  - drop udisks(1) and use udisks2 library instead of DBus API?
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
- - notify when download is finished from KGet the same way it is done with KIO
  - remove irrelevant to the project translations reducing the sources and installed size as well as time to build
  -  translations must be updated
     - babelfish
