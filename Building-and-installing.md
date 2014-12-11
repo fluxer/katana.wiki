@@ -16,15 +16,15 @@ flex
 
 [QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
 
-[opessnl]() >= ??? (alternatively [libressl](http://www.libressl.org/), not tested)
+[OpenSSL](https://www.openssl.org/) >= ??? (alternatively [libressl](http://www.libressl.org/), not tested)
 
-[bzip2]() >= ???
+[bzip2](http://www.bzip.org/) >= ???
 
-[libarchive]() >= ???
+[libarchive]() >= 3.x
 
-[libgcrypt]() >= ???
+[Libgcrypt](http://www.gnu.org/software/libgcrypt/) >= ???
 
-[libxml2]() >= ???
+[libxml2](http://xmlsoft.org/) >= ???
 
 [attica]() >= ???
 
