@@ -10,6 +10,8 @@
 * changed minimum KDE/Katana versions requirements to 4.14.3
 * updated dbus interfaces (requires Qt 4.8.2 or newer)
 * updated Ark to use new Libarchive API usage making it ready for 4.0
+    - 7z CLI plugin dropped in favour of Libarchive
+    - Zip CLI plugin dropped in favour of Libarchive
 * updated Solid UPower backend for versions >= 0.99.0 (backport)
 * updated sources to not use deprecated APIs where possible (incomplete)
     - KNewMenu -> KNewFileMenu in ...
