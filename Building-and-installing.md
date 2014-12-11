@@ -111,11 +111,11 @@ udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alte
 
 [Alsa]() >= ???
 
-[Pulseaudio]() >= ???
+[PulseAudio](http://www.freedesktop.org/wiki/Software/PulseAudio/) >= ???
 
-[LibSSH]() >= ???
+[LibSSH](http://www.libssh.org/) >= ???
 
-[Mtp]() >= ???
+[libmtp](http://libmtp.sourceforge.net/) >= ???
 
 [Exiv2]() >= ???
 
