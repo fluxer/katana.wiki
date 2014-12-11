@@ -20,7 +20,7 @@ flex
 
 [bzip2](http://www.bzip.org/) >= ???
 
-[libarchive](http://www.libarchive.org/) >= 3.x
+[libarchive](http://www.libarchive.org/) >= 3.0.3
 
 [Libgcrypt](http://www.gnu.org/software/libgcrypt/) >= ???
 
