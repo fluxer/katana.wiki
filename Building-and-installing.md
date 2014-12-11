@@ -20,13 +20,13 @@ flex
 
 [bzip2](http://www.bzip.org/) >= ???
 
-[libarchive]() >= 3.x
+[libarchive](http://www.libarchive.org/) >= 3.x
 
 [Libgcrypt](http://www.gnu.org/software/libgcrypt/) >= ???
 
 [libxml2](http://xmlsoft.org/) >= ???
 
-[attica]() >= ???
+[attica](https://projects.kde.org/projects/frameworks/attica) >= ???
 
 [Enchant](http://www.abisource.com/projects/enchant/) >= ???
 
