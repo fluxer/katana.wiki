@@ -55,6 +55,8 @@ X.Org
 [phonon](https://community.kde.org/Phonon) >= 4.7.0
 
 ## Optional
+[BlueZ](http://www.bluez.org/) >= 5.x
+
 [QJSON]() >= ???
 
 [ACL]() >= ???
