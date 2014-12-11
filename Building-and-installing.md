@@ -50,7 +50,7 @@ X.Org
 
 [Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
 
-[udisks](http://www.freedesktop.org/wiki/Software/udisks/)
+[udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
 
 [phonon](https://community.kde.org/Phonon) >= 4.7.0
 
@@ -82,8 +82,6 @@ X.Org
 udev (systemd, eudev, etc.) >= ???
 
 [upower](http://upower.freedesktop.org/) >= ???
-
-udisks2 (alternative to udisks, [here](https://github.com/fluxer/udisks) is alternative without dependency on Polkit/PolicyKit)
 
 [HTML Tidy](http://tidy.sourceforge.net/) >= ???
 
