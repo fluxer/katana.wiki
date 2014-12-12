@@ -7,7 +7,6 @@ List of taks to be done:
  - disable debug by default, lots of spam in ~/.xsession-errors
  - make KCM module for kdebugdialog or at least add it to the applications accessible via the menu
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
- - change default Activities to "folder view" to show files in ~/Desktop
  - drop udisks(1) and use udisks2 library instead of DBus API?
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
  - remove irrelevant to the project translations reducing the sources and installed size as well as time to build
