@@ -22,6 +22,7 @@ List of taks to be done:
  - pack API docs in HTML format into a repository for use by developers
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
  - support libressl?
+ - remove xscreensaver support and use simple screenlocker + screesaver
 
 # Deprecated API in use
 - avpicture_deinterlace
