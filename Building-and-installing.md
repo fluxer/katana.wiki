@@ -57,9 +57,9 @@ X.Org
 ## Optional
 [BlueZ](http://www.bluez.org/) >= 5.x
 
-[QJSON]() >= ???
+[QJSON](https://www.gnu.org/software/parted/) >= ???
 
-[ACL]() >= ???
+[ACL](https://savannah.nongnu.org/projects/acl) >= ???
 
 [Ruby](https://www.ruby-lang.org/en/) >= ???
 
@@ -107,7 +107,7 @@ udev (systemd, eudev, etc.) >= ???
 
 [Kerberos](http://web.mit.edu/kerberos/) >= ???
 
-[Alsa]() >= ???
+[Alsa](http://www.alsa-project.org/) >= ???
 
 [PulseAudio](http://www.freedesktop.org/wiki/Software/PulseAudio/) >= ???
 
@@ -123,9 +123,9 @@ udev (systemd, eudev, etc.) >= ???
 
 [prison]() >= ???
 
-[PAM]() >= ???
+[PAM](http://www.linux-pam.org/) >= ???
 
-[Wayland]() >= ???
+[Wayland](http://wayland.freedesktop.org/) >= ???
 
 [OpenGLES]() >= ???
 
@@ -135,23 +135,23 @@ udev (systemd, eudev, etc.) >= ???
 
 [Poppler](http://poppler.freedesktop.org/) >= ???
 
-[parted]() >= ???
+[parted](https://www.gnu.org/software/parted/) >= ???
 
-[libatasmart]() >= ???
+[libatasmart](https://launchpad.net/libatasmart) >= ???
 
-[sqlite]() >= ???
+[SQLite](https://sqlite.org/) >= ???
 
-[cups]() >= ???
+[CUPS](http://www.cups.org/) >= ???
 
-[lcms2]() >= ???
+[Little CMS](http://www.littlecms.com/) >= ???
 
-[libtiff]() >= ???
+[LibTIFF](http://www.remotesensing.org/libtiff/) >= ???
 
-[djvulibre]() >= ???
+[DjVulibre](http://djvu.sourceforge.net/) >= ???
 
-[libcanberra]() >= ???
+[libcanberra](https://launchpad.net/libcanberra) >= ???
 
-[libmms]() >= ???
+[libmms](http://sourceforge.net/projects/libmms/) >= ???
 
 [TagLib](http://taglib.github.io/) >= ???
 
