@@ -23,6 +23,7 @@ List of taks to be done:
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
  - support libressl?
  - remove xscreensaver support and use simple screenlocker + screensaver
+ - KGet should start downloading immidiatly when job added
 
 # Deprecated API in use
 - avpicture_deinterlace
