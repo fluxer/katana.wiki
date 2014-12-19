@@ -61,8 +61,10 @@
 + updated/introduced Bulgarian transations here and there
     - about-distro service (.desktop) file
 + reworked babelfish plugin for Konqueror
+    - uses Google translate only
     - can be invoked on https protocol web pages as well now
-    - one-click automatic translation (auto->auto), most likely depends on GEO location
+    - automatic translation (auto->auto), most likely depends on GEO location
+    - simplified language selection menus by ignoring lang->langs and adding choices to top-level action menu
 - removed remote widgets and access support of Plasma, there is no reason to reinvert remote desktop application and have it into libplasma
     - QCA2 is no longer necessary for kdelibs, was optional dependency
 - replaced bugs.kde.org and submit@bugs.kde.org with custom ones
