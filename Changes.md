@@ -101,6 +101,9 @@
     - KGet does not support it too
     - ...
 - removed Qt3/KDE3 support
+    - removed Konsole's KDE3 color schemes support
+    - removed KDE3 related cruft in CMake modules
+    - ...
 - removed KdepimLibs and Boost requirements
     - events are not longer displayed in Plasma calendar applet
     - drkonqi no longer sends bugs reports (was KDE specifiec) but opens BUG_REPORT_URL and fills in some data (works with Github only for now). Backtrace can still be saved to file
