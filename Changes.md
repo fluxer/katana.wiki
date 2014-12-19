@@ -12,6 +12,7 @@
 * updated Ark to use new Libarchive API making it ready for 4.0
     - 7z CLI plugin dropped in favour of Libarchive
     - Zip CLI plugin dropped in favour of Libarchive
+    - required Libarchive version is 3.0.3 or newer as a result of the changes mentioned above
 * updated Solid UPower backend for versions >= 0.99.0 (backport)
 * updated sources to not use deprecated APIs where possible (incomplete)
     - KNewMenu -> KNewFileMenu in ...
