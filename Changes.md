@@ -36,10 +36,11 @@
     - make the helper create a symlink instead of copy and separated logic for /etc/localtime removal
     - extend support beyond /usr/share/zoneinfo
     - Solaris/BSD support dropped
-+ removed unused variables (incomplete)
++ removed unused variables and definitions (incomplete)
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
     - removed unused variable(s) in kinfocenter
+    - removed unused definition of clearPassword() in kinfocenter's linux base
 + fixed struct <-> class warnings (incomplete)
     - KWindowInfo
     - ...
