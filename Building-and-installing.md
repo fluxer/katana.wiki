@@ -26,7 +26,7 @@ flex
 
 [libxml2](http://xmlsoft.org/) >= ???
 
-[attica](https://projects.kde.org/projects/frameworks/attica) >= ???
+[attica](https://projects.kde.org/projects/frameworks/attica) >= 0.4.2
 
 [Enchant](http://www.abisource.com/projects/enchant/) >= ???
 
@@ -36,8 +36,10 @@ X.Org
  - X11 >= ???
  - Xcomposite >= ???
  - Xdamage >= ???
+ - Xext >= ???
  - Xinerama >= ???
  - XRes >= ???
+ - Xrender >= ???
  - xcb-util-image >= ???
  - xcb-util-keysyms >= ???
  - xcb-util-renderutil >= ???
@@ -55,6 +57,8 @@ X.Org
 [phonon](https://community.kde.org/Phonon) >= 4.7.0
 
 ## Optional
+[zlib](http://www.zlib.net/) >= ???
+
 [BlueZ](http://www.bluez.org/) >= 5.x
 
 [QJSON](https://www.gnu.org/software/parted/) >= ???
@@ -75,7 +79,7 @@ X.Org
 
 [grantlee](https://www.gitorious.org/grantlee/pages/Home) >= ???
 
-[strigi](https://projects.kde.org/projects/kdesupport/strigi) >= ???
+[strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3
 
 udev (systemd, eudev, etc.) >= ???
 
@@ -156,6 +160,8 @@ udev (systemd, eudev, etc.) >= ???
 [libkdcraw](https://projects.kde.org/projects/kde/kdegraphics/libs/libkdcraw) >= ???
 
 [libkexiv2](https://projects.kde.org/projects/kde/kdegraphics/libs/libkexiv2) >= ???
+
+[XZ Utils](http://tukaani.org/xz/) >= ???
 
 # Building components
 ```
