@@ -63,7 +63,7 @@ X.Org
 
 [BlueZ](http://www.bluez.org/) >= 5.x
 
-[QJSON](https://www.gnu.org/software/parted/) >= ???
+[QJSON](http://qjson.sourceforge.net/) >= ???
 
 [ACL](https://savannah.nongnu.org/projects/acl) >= ???
 
