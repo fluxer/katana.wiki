@@ -56,6 +56,8 @@ X.Org
 
 [phonon](https://community.kde.org/Phonon) >= 4.7.0
 
+[tzdata](http://www.iana.org/time-zones) >= ???
+
 ## Optional
 [zlib](http://www.zlib.net/) >= ???
 
