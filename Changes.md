@@ -68,7 +68,7 @@
     - uses Google translate only
     - can be invoked on https protocol web pages as well now
     - automatic translation (auto->auto), most likely depends on GEO location
-    - simplified language selection menus by ignoring lang->langs and adding choices to top-level action menu
+    - simplified language selection menus by adding choices to top-level action menu
 - removed remote widgets and access support of Plasma, there is no reason to reinvert remote desktop application and have it into libplasma
     - QCA2 is no longer necessary for kdelibs, was optional dependency
 - dropped XScreenSaver support
