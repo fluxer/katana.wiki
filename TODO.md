@@ -14,6 +14,7 @@ List of taks to be done:
     - drkonqi
     - akregator
     - kfileshare
+    - kdebugconfig, previously kdebugdialog
     - ...
  - port [Juk](https://www.kde.org/applications/multimedia/juk/) which is using Qt3 code
  - detect and use host boost when possible for kde-extraapps
