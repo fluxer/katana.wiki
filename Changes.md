@@ -20,7 +20,6 @@
     - ...
 * replaced about logo in help dialog with custom one to avoid copyright issues and make the project destinguishable
 * renamed default ksplash theme to Elarun and replaced the default one with Ariya
-* removed old declarations in KActivities cmake module
 * find smbd via KStandardDirs::findExe() instead of hardcoding check for /usr/sbin/smbd in KIO and Dolphin share plugin (kdenetwork-shareplugin)
 * use more common 'xhtml+xml' in quicklaunch applet to find browser upon initial configuration
 * moved 'text/html' lookup after 'application/xhtml+xml' to avoid detecting text-editor before actual web-browser
@@ -57,7 +56,7 @@
 + fixed QString and char* concentration in partitionmanager
 + extend KDM old directories support in genkdmconf
 + DBus backend for KAuth removing Polkit/PolicyKit requirement
-+ merged kactivities and kwebkitpart into kdelibs
++ merged kwebkitpart into kdelibs
 + merged kde-base-artowork, kde-runtime, kio-mtp and kwalletmanager into kde-workspace
 + merged konsole, kate and dolphin-plugins into kde-baseapps
 + merged ... into one kde-extraapps bundle
