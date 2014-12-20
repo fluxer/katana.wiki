@@ -236,6 +236,7 @@ cd ..
 # Installing
 
 ```
+sudo make -C icons-build install
 sudo make -C kdelibs-build install
 sudo make -C baseapps-build install
 sudo make -C workspace-build install
