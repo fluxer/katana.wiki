@@ -65,8 +65,6 @@ X.Org
 
 [Hspell](http://hspell.ivrix.org.il/) >= ???
 
-[XScreenSaver](http://www.jwz.org/xscreensaver/) >= ???
-
 [media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
 
 [libdbusmenu-qt](https://launchpad.net/libdbusmenu-qt) >= ???
