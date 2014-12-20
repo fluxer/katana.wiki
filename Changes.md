@@ -70,6 +70,7 @@
     - simplified language selection menus by ignoring lang->langs and adding choices to top-level action menu
 - removed remote widgets and access support of Plasma, there is no reason to reinvert remote desktop application and have it into libplasma
     - QCA2 is no longer necessary for kdelibs, was optional dependency
+- dropped XScreenSaver support
 - replaced bugs.kde.org and submit@bugs.kde.org with custom ones
     - bug report dialog with direct URL opening defined in kglobalsettings as BUG_REPORT_URL
     - default email for bug submits changed (the address is temporary) and  defined in kglobalsettings as BUG_REPORT_EMAIL
