@@ -92,7 +92,7 @@
 - removed HAL backends for Solid and Powerdevil
 - removed Plasma notebook shell
 - removed Plasma support for components installation via PacakgeGit
-- removed all configuration update tools and configs
+- removed all configuration update tools and configs, migration from KDE releases prior to 4.14.3 is not supported
 - removed aspell support (old and mostly not maintained)
 - removed old API usage in Dolphin (kdelibs 4.6.0 specifiec)
 - removed Baloo support of Dolphin
