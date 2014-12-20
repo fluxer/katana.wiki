@@ -119,19 +119,17 @@ udev (systemd, eudev, etc.) >= ???
 
 [libmtp](http://libmtp.sourceforge.net/) >= ???
 
-[Exiv2]() >= ???
+[Exiv2](http://www.exiv2.org/) >= ???
 
-[Gpgme]() >= ???
+[Gpgme](https://www.gnupg.org/related_software/gpgme/) >= ???
 
-[libgps]() >= ???
+[gpsd](http://catb.org/gpsd/) >= ???
 
-[prison]() >= ???
+[prison](https://projects.kde.org/projects/kdesupport/prison) >= ???
 
 [PAM](http://www.linux-pam.org/) >= ???
 
 [Wayland](http://wayland.freedesktop.org/) >= ???
-
-[OpenGLES]() >= ???
 
 [ebook-tools](http://sourceforge.net/projects/ebook-tools/) >= ???
 
