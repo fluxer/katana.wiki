@@ -5,7 +5,6 @@ List of taks to be done:
  - fix warnings about unused variables in tests, there are lots of them since there are many asserts (Q_ASSERT) which compilers do not threat properly
  - lots of struct <-> class, warnings triggered by clang
  - disable debug by default, lots of spam in ~/.xsession-errors
- - make KCM module for kdebugdialog or at least add it to the applications accessible via the menu
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
  - drop udisks(1) and use udisks2 library instead of DBus API?
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
