@@ -7,6 +7,7 @@
 * changed default home directory to .katana
 * changed default home page of Konqueror to blank, used to be introduction
 * changed default settings for Konqueror to make use of tabs
+    - removed tabbedbrowsing profile
 * changed minimum KDE/Katana versions requirements to 4.14.3
 * updated dbus interfaces (requires Qt 4.8.2 or newer)
 * updated Ark to use new Libarchive API making it ready for 4.0
