@@ -24,6 +24,7 @@ List of taks to be done:
  - support libressl?
 
 # Deprecated API in use
+- Attica::DownloadDescription::isDownloadtypLink
 - avpicture_deinterlace
 - CodeCompletionModelControllerInterface2
 - KAction::globalShortcutAllowed
