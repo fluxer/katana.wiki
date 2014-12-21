@@ -41,15 +41,13 @@
     - removed unused variable(s) in libktorrent
     - removed unused variable(s) in kinfocenter
     - removed unused definition of clearPassword() in kinfocenter's linux base
+    - removed unused variable(s) in kdeui proxy model test
 + fixed struct <-> class warnings (incomplete)
     - KWindowInfo
     - ...
 + fixed a few UI warnings
     - KWin glide effect config UI
     - KGet metalink creator  UI
-    - ...
-+ fixed a few unused variables warnings in tests
-    - kdeui proxy model
     - ...
 + Dolphin Samba share plugin now reports errors (incomplete)
 + attempt to port away kfloppy from K3Process to KProcess (builds but not tested)
