@@ -1,7 +1,6 @@
 List of taks to be done:
 
 # General
- - backport Ark context menu support
  - make kauth dbus backend verify that the caller is actually authorized instead of always returning true (not a security issue since DBus policies still apply, just not appropariate for the end-user)
  - fix warnings about unused variables in tests, there are lots of them since there are many asserts (Q_ASSERT) which compilers do not threat properly
  - lots of struct <-> class, warnings triggered by clang
