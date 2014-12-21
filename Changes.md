@@ -27,6 +27,7 @@
 * increased system load graph interval to 1sec (was 0.5sec) as it causes ~10% workload per CPU core reducing it to ~5%
 * notify with popup when KGet downloads finish
 * converted kdebugdialog as KCM module
++ implemented context menu for Ark (backport)
 + added Oxygen Konsole color scheme and set as default
 + fixed the problem that filelight always scan across filesystem boundary (patch from https://git.reviewboard.kde.org/r/120707/)
 + made the udisks2 detection automatic
