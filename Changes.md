@@ -110,7 +110,7 @@
     - events are not longer displayed in Plasma calendar applet
     - drkonqi no longer sends bugs reports (was KDE specifiec) but opens BUG_REPORT_URL and fills in some data (works with Github only for now). Backtrace can still be saved to file
     - KUser support for Samba/LDAP has been dropped
-    - Akregator does not supportPIM progress integration
+    - Akregator does not support PIM progress integration
 - removed support for Akonadi
 - dropped static build support (used on Windows)
 - removed KHTML, KJS and KJSEmbed
