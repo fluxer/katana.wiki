@@ -28,6 +28,8 @@
 * notify with popup when KGet downloads finish
 * converted kdebugdialog as KCM module
 * KGet starts downloading immidiatly after adding new transfer
+* all Doplhin sort roles move to single sub-menu
+* Dolphin menu bar shown by default now, being an exception causes only confusion
 + implemented context menu for Ark (backport)
 + added Oxygen Konsole color scheme and set as default
 + fixed the problem that filelight always scan across filesystem boundary (patch from https://git.reviewboard.kde.org/r/120707/)
