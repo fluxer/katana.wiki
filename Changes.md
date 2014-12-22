@@ -47,6 +47,7 @@
     - removed unused definition of clearPassword() in kinfocenter's linux base
     - fixed unused variable(s) warning(s) in kdeui proxy model test
     - fixed unused variable(s) warning(s) in kitemset test
+    - removed unused definition of setCheckState in konqueror session manager
 + fixed struct <-> class warnings (incomplete)
     - KWindowInfo
     - ...
