@@ -1,5 +1,5 @@
 # What exactly is Katana project?
-Katana, is a fork of [KDE](https://www.kde.org/) [Desktop environment](http://en.wikipedia.org/wiki/Desktop_environment) with emphasis on speed. So far it has proven to be roughly 50% less system resource hungry and significantly faster.
+Katana, is a fork of [K Desktop Environment](https://www.kde.org/) (KDE) with emphasis on speed. So far it has proven to be roughly 50% less system resource hungry and significantly faster.
 
 # Why the fork?
 Since most of the focus is towards KDE Frameworks (KDE5) now and there is little going on on the KDE4 side we decided that it would be a good time to start cleaning up the project, cut the fat and make it more usable on not so powerful systems. Having said that there is a lot of changes done so far which cut as little functionality as possible for the benefit of better overall performance.
@@ -17,7 +17,7 @@ Yes and no. It is not ready for the masses but it is used on daily basis by some
 First of all, it does not support Windows, Mac, and BSD as KDE does. Code can be revived but those platforms are not priority. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
 
 # Can I contribute to the project?
-Yes, you can. [There](https://github.com/fluxer/katana/wiki/TODO) are various task you can help with but since the project is in early stages there isn't a good infrastructe for doing this so at the moment and your options, for an example, for translating the sub-projects are limited, you will have to work directory with the source files.
+Yes, you can. [There](https://github.com/fluxer/katana/wiki/TODO) are various task you can help with but since the project is in early stages there isn't a good infrastructe for doing this so at the moment your options, for an example, for translating the sub-projects are limited, you will have to work directory with the source files.
 
 # Who is working on the project?
 
