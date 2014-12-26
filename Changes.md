@@ -30,6 +30,8 @@
 * KGet starts downloading immidiatly after adding new transfer
 * all Doplhin sort roles move to single sub-menu
 * Dolphin menu bar shown by default now, being an exception causes only confusion
+* on linux use poweroff and reboot from KDM to halt/reboot respectively which are compliant with Busybox too
++ run all system xinitrc shell scripts from KDM, most distribution are carrying patch for this
 + implemented context menu for Ark (backport)
 + added Oxygen Konsole color scheme and set as default
 + fixed the problem that filelight always scan across filesystem boundary (patch from https://git.reviewboard.kde.org/r/120707/)
@@ -47,7 +49,9 @@
     - removed unused definition of clearPassword() in kinfocenter's linux base
     - fixed unused variable(s) warning(s) in kdeui proxy model test
     - fixed unused variable(s) warning(s) in kitemset test
+    - fixed unused variable(s) warning(s) in kwalletd auto-close test
     - removed unused definition of setCheckState in konqueror session manager
+    - removed unused argc and argv from opengltest
 + fixed struct <-> class warnings (incomplete)
     - KWindowInfo
     - ...
