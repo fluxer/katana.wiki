@@ -78,6 +78,7 @@
     - automatic translation (auto->auto), most likely depends on GEO location
     - simplified language selection menus by adding choices to top-level action menu
     - improved text-selection detection
+- removed fake MIME types that cause warnings, some distributions carry a patch for this and it is also done in KDE5
 - removed remote widgets and access support of Plasma, there is no reason to reinvert remote desktop application and have it into libplasma
     - QCA2 is no longer necessary for kdelibs, was optional dependency
 - dropped XScreenSaver support
