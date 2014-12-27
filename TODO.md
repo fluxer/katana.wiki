@@ -15,7 +15,7 @@ List of taks to be done:
     - kfileshare
     - kdebugconfig, previously kdebugdialog
     - ...
- - port [Juk](https://www.kde.org/applications/multimedia/juk/) which is using Qt3 code
+ - port [Juk](https://www.kde.org/applications/multimedia/juk/) and [Kamera]() which are using Qt3 code, they are bundled in kde-extraapps
  - detect and use host boost when possible for kde-extraapps
  - document API that is not documented
  - pack API docs in HTML format into a repository for use by developers
