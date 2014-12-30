@@ -14,6 +14,7 @@ List of taks to be done:
     - akregator
     - kfileshare
     - kdebugconfig, previously kdebugdialog
+    - kuassel (fork of quassel)
     - ...
  - port [Juk](https://www.kde.org/applications/multimedia/juk/), [Kamera]() and [KFileReplace]() which are using Qt3 code, they are bundled in kde-extraapps
  - detect and use host boost when possible for kde-extraapps
