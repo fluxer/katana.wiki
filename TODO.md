@@ -16,7 +16,7 @@ List of taks to be done:
     - kdebugconfig, previously kdebugdialog
     - kuassel (fork of quassel)
     - ...
- - port [Juk](https://www.kde.org/applications/multimedia/juk/), [Kamera]() and [KFileReplace]() which are using Qt3 code, they are bundled in kde-extraapps
+ - port [Juk](https://www.kde.org/applications/multimedia/juk/), [Kamera]() and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled in kde-extraapps
  - detect and use host boost when possible for kde-extraapps
  - document API that is not documented
  - pack API docs in HTML format into a repository for use by developers
