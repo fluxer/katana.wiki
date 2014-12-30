@@ -108,6 +108,7 @@
 - removed Baloo support of Dolphin
 - removed Nepomuk/Soprano support
     - undeprecated KFileMetadataInfo as it is alternative to Nepomuk2::FileMetadata
+    - undeprecated KFileMetaDataWidget as it is alternative to Nepomuk2::FileMetaDataWidget
     - undeprecated KFileMetaDataConfigurationWidget as it is an alternative to Nepomuk2::FileMetaDataConfigurationWidget
     - undeprecated PredicateProperties::PredicateProperties as it is an alternative to Nepomuk::Types::Property
     - KActivities does not support it too
