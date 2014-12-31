@@ -41,7 +41,7 @@
 + reviewed timezone daemon and helper
     - make the helper create a symlink instead of copy and separated logic for /etc/localtime removal
     - extend support beyond /usr/share/zoneinfo
-    - Solaris/BSD support dropped
+    - Solaris/BSD rc.conf support dropped
 + removed/fixed unused variables and definitions (incomplete)
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
@@ -138,8 +138,8 @@
     - removed article viewer support of Akregator
     - replaced KHTMLPart with KWebKitPart
     - replaced KHTMLView with KWebView
-- removed Windows, Mac (Apple) and BSD family platforms support
-    - incomplete Q_OS_FREEBSD/Q_OS_OPENBSD/Q_OS_DARWIN/Q_OS_MAC/Q_WS_MACX
+- removed Windows and Mac (Apple) family platforms support
+    - incomplete Q_OS_DARWIN/Q_OS_MAC/Q_WS_MACX
     - incomplete _win.*/_mac.*
     - incomplete _WIN32 || defined _WIN64)
 - removed old KWin client decorators (kwin3)
