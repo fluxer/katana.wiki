@@ -5,7 +5,7 @@ List of taks to be done:
  - fix warnings about unused variables in tests, there are lots of them since there are many asserts (Q_ASSERT) which compilers do not threat properly
  - lots of struct <-> class, warnings triggered when clang/clang++ is in use
  - disable debug by default, lots of spam in ~/.xsession-errors
- - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp appears unused but is it?
+ - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp?
  - drop udisks(1) and use udisks2 library instead of DBus API?
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
  - remove irrelevant to the project translations reducing the sources and installed size as well as time to build
