@@ -31,6 +31,8 @@
 * all Doplhin sort roles move to single sub-menu
 * Dolphin menu bar shown by default now, being an exception causes only confusion
 * on linux use poweroff and reboot from KDM to halt/reboot respectively which are compliant with Busybox too
+* KGpg uses gzip compression by default for encyrpted folders
++ forked Quassel as Kuassel with improved KDE integration
 + run all system xinitrc shell scripts from KDM, most distribution are carrying patch for this
 + implemented context menu for Ark (backport)
 + added Oxygen Konsole color scheme and set as default
