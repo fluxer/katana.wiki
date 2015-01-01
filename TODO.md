@@ -23,7 +23,6 @@ List of taks to be done:
  - pack API docs in HTML format into a repository for use by developers
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
  - http://kde-apps.org/content/show.php/A+single+browser?content=137947
- - http://davidrosca.blogspot.com/2014/12/bluedevil-21-released.html
 
 # Deprecated API in use
 - Attica::DownloadDescription::isDownloadtypLink
