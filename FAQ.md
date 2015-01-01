@@ -14,7 +14,7 @@ Good question. List of changes done so far can be found on [this](https://github
 Yes and no. It is not ready for the masses but it is used on daily basis by some people already. You can give it a shot now but when the right time comes sources tarballs will be available from the [releases](https://github.com/fluxer/katana/releases) page .
 
 # What about compatiblity?
-First of all, it does not support Windows, Mac, and BSD as KDE does. Code can be revived but those platforms are not priority. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
+First of all, it does not support Windows, Mac as KDE does with BSD being partitially supported. The goal is to support UNIX-like Operating Systems. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
 
 # Can I contribute to the project?
 Yes, you can. [There](https://github.com/fluxer/katana/wiki/TODO) are various task you can help with but since the project is in early stages there isn't a good infrastructe for doing this so at the moment your options, for an example, for translating the sub-projects are limited, you will have to work directory with the source files.
