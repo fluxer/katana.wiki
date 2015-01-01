@@ -38,6 +38,7 @@ List of taks to be done:
 - KFileItem::extraData
 - KFileMetaInfoItem::properties
 - KIconLoader::loadIconSet
+- KIO::NetAccess::exists
 - KIO::Scheduler::scheduleJob
 - KGlobalAccel::allMainComponents
 - KLineEdit::setContextMenuEnabled
