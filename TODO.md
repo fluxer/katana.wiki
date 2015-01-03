@@ -55,6 +55,7 @@ List of taks to be done:
 - Plasma::Wallpaper::urlDropped
 - Plasma::WindowEffects::markAsDashboard
 - Plasma::PackageStructure::setContentsPrefix
+- Poppler::scanForFonts -> Poppler::FontIterator, see http://people.freedesktop.org/~aacid/docs/qt4/classPoppler_1_1FontIterator.html
 - ProviderInfoList
     - kde-workspace.git/plasma/generic/runners/webshortcuts/webshortcutrunner.cpp
 - QString KLocale::calendarType
