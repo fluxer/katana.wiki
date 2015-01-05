@@ -1,9 +1,7 @@
 List of taks to be done:
 
 # General
- - fix KGpg not respecting gpg path set via first run assistant
- - fix warnings about unused variables in tests, there are lots of them since there are many asserts (Q_ASSERT) which compilers do not threat properly
- - lots of struct <-> class, warnings triggered when clang/clang++ is in use
+ - fix KGpg not respecting some first run assistant options
  - disable debug by default, lots of spam in ~/.xsession-errors
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp?
  - drop udisks(1) and use udisks2 library instead of DBus API?
