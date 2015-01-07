@@ -1,4 +1,4 @@
-**This list contains mostly highlights and is incomplete. As of 09.12.2014 changes are listed on the [releases](https://github.com/fluxer/katana/releases) page**
+**This list contains mostly highlights and is incomplete. As of 09.12.2014 changes are listed on the [releases](https://github.com/fluxer/katana/releases) page on per release base**
 
 * changed default wallpaper for air theme to Ariya
 * changed bash scripts shebangs to #!/bin/bash to avoid requirement for /usr/bin/env
