@@ -25,9 +25,7 @@ flex
 [Libgcrypt](http://www.gnu.org/software/libgcrypt/) >= ???
 
 [libxml2](http://xmlsoft.org/) >= ???
-
-[attica](https://projects.kde.org/projects/frameworks/attica) >= 0.4.2
-
+
 [Enchant](http://www.abisource.com/projects/enchant/) >= ???
 
 [Hunspell](http://hunspell.sourceforge.net/) >= ???
@@ -66,8 +64,6 @@ X.Org
 [QJSON](http://qjson.sourceforge.net/) >= ???
 
 [ACL](https://savannah.nongnu.org/projects/acl) >= ???
-
-[Ruby](https://www.ruby-lang.org/en/) >= ???
 
 [Hspell](http://hspell.ivrix.org.il/) >= ???
 
