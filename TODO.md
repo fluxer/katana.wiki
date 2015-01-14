@@ -6,7 +6,6 @@ List of taks to be done:
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp?
  - drop udisks(1) and use udisks2 library instead of DBus API?
  - build, run tests and fix any issues with various release types (Release, RelWithDebInfo, Debug and MinSizeRel)
- - remove irrelevant to the project translations reducing the sources and installed size as well as time to build
  -  translations must be updated
     - babelfish
     - drkonqi
