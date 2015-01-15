@@ -25,6 +25,8 @@ List of taks to be done:
     - ensure all widgets have "what's this?" extended tooltip
     - complete translations
     - introduce icons in various actions and buttons where missing
+    - make the UIs layout consistent, especially in the system settings
+    - ...
 
 # Deprecated API in use
 - Attica::DownloadDescription::isDownloadtypLink
