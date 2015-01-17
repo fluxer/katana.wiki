@@ -1,6 +1,7 @@
 List of taks to be done:
 
 # General
+ - re-implement Get Hot New Stuff as a standalone KCM
  - fix KGpg not respecting some first run assistant options
  - disable debug by default, lots of spam in ~/.xsession-errors
  - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp?
