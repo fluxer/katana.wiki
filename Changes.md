@@ -42,6 +42,7 @@
     * fixed compiler warnings in kitemset test
     * fixed compiler warnings in plasma model test
     * fixed compiler warnings in kinit wrapper
+    * fixed compiler warnings in kwin effects
     * fixed struct to class and vice versa warnings
     - removed unused variable(s) in kcodecs
     - removed unused variable(s) in libktorrent
@@ -90,6 +91,8 @@
     - bug report dialog with direct URL opening defined in kglobalsettings as BUG_REPORT_URL
     - default email for bug submits changed (the address is temporary) and  defined in kglobalsettings as BUG_REPORT_EMAIL
 - removed KWin scripting support
+- removed KWin coverswitch, cube, fallapart, magiclamp, snapshot and flipswitch effects
+- removed Plasma layout templates support, configuration done via plasma-desktoprc now
 - removed KActivities support
     - Plasma
     - Dolphin
