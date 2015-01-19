@@ -1,5 +1,3 @@
-List of taks to be done:
-
 # General
  - re-implement Get Hot New Stuff as a standalone KCM
  - fix KGpg not respecting some first run assistant options
