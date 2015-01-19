@@ -1,4 +1,4 @@
-**This list contains mostly highlights, also it does not mention changes that are pulled from upstream sources**
+**This list contains mostly highlights, also it does not mention changes that are pulled from upstream sources (e.g. git repositories and review board)**
 
 **As of 19.01.2015 changes are listed on the [releases](https://github.com/fluxer/katana/releases) page on per release base**
 
