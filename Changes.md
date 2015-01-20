@@ -31,7 +31,6 @@
 * Dolphin menu bar shown by default now, being an exception causes only confusion
 * on linux use poweroff and reboot from KDM to halt/reboot respectively which are compliant with Busybox too
 * KGpg uses gzip compression by default for encyrpted folders
-* enabled Dolphin menu bar by default
 * placed all Dolphin sorting file roles into a single sub-menu
 * fixed comiler warnigns (incomplete)
     * fixed warnings in KWin glide effect config UI
