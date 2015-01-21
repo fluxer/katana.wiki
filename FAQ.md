@@ -15,7 +15,7 @@ First, you must understand how forking a big project works. There is a lot of re
 Good question. List of changes done so far can be found on [this](https://github.com/fluxer/katana/wiki/Changes) page.
 
 # Is it usable?
-Yes, altought thre may be some areas to improve and bugs to fix it should be stable and not cause any headaches. If it does, please, [report](https://github.com/fluxer/katana/issues) your issues.
+Yes, altought thre may be some areas to improve and bugs to fix it should be stable and not cause any major headaches. If it does, please, [report](https://github.com/fluxer/katana/issues) your issues.
 
 # What about compatiblity?
 First of all, it does not support Windows and Mac as KDE does with BSD being partitially supported. The goal is to support some [UNIX](http://en.wikipedia.org/wiki/Unix)-like Operating Systems, namely Linux and the BSD family. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
