@@ -25,4 +25,4 @@ Yes, you can. [There](https://github.com/fluxer/katana/wiki/TODO) are various ta
 
 # Who is working on the project?
 
-See the [contributors](https://github.com/fluxer/katana/wiki/Contributors) page.
+See the [contributors](https://github.com/fluxer/katana/wiki/Contributors) page. And feel free to join us.
