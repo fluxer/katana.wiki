@@ -13,7 +13,6 @@
  - port [Juk](https://www.kde.org/applications/multimedia/juk/), [Kamera]() and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled in kde-extraapps
  - detect and use host boost when possible for kde-extraapps
  - document API that is not documented
- - pack API docs in HTML format into a repository for use by developers
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
  - http://kde-apps.org/content/show.php/A+single+browser?content=137947
  - improve [Wayland](http://wayland.freedesktop.org/) support
