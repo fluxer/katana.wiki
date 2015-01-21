@@ -1,5 +1,5 @@
 # What exactly is Katana project?
-Katana, is a fork of [K Desktop Environment](https://www.kde.org/) (KDE) with emphasis on speed. So far it has proven to be roughly 50% less system resource hungry and significantly faster.
+Katana, is a fork of [K Desktop Environment](https://www.kde.org/) (KDE) with emphasis on efficiency. So far it has proven to be roughly 50% less system resource hungry and significantly faster.
 
 # Why the fork?
 Since most of the focus is towards KDE Frameworks (KDE5) now and there is little going on on the KDE4 side we decided that it would be a good time to start cleaning up the project, cut the fat and make it more usable on not so powerful systems. Having said that there are a lot of changes done so far which cut as little functionality as possible for the benefit of better overall performance.
