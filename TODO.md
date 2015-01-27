@@ -2,7 +2,6 @@
  - overhaul the system settings
  - re-implement Get Hot New Stuff as a standalone KCM
  - fix KGpg not respecting some first run assistant options
- - do multi-head tests, screen variable in kde-workspace/krunner/interfaces/quicksand/qs_dialog.cpp?
  -  translations must be updated
     - babelfish
     - drkonqi
