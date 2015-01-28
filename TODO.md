@@ -15,7 +15,6 @@
  - document API that is not documented
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
  - http://kde-apps.org/content/show.php/A+single+browser?content=137947
- - improve [Wayland](http://wayland.freedesktop.org/) support
  - overall polishement and completeness
     - ensure all widgets have "what's this?" extended tooltip
     - complete translations
