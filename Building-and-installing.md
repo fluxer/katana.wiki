@@ -180,7 +180,6 @@ cmake ../kdelibs \
         -DKDE4_BUILD_TESTS=OFF \
         -DCMAKE_INSTALL_PREFIX=/usr \
         -DSYSCONF_INSTALL_DIR=/etc \
-        -DHTML_INSTALL_DIR=/share/doc/kde/html \
         -DWITH_FAM=OFF
 make
 cd ..
