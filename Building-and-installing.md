@@ -157,94 +157,9 @@ udev (systemd, eudev, etc.) >= ???
 
 [XZ Utils](http://tukaani.org/xz/) >= ???
 
-# Building components
+# Building and installing components
 ```
-git clone --depth=1 https://github.com/fluxer/ariya-icons
-mkdir icons-build && cd icons-build
-cmake ../ariya-icons \
-        -DCMAKE_BUILD_TYPE=Release \
-        -DCMAKE_INSTALL_PREFIX=/usr
-make
-make install
-cd ..
-```
-
-***
-```
-git clone --depth=1 https://github.com/fluxer/kdelibs
-mkdir kdelibs-build && cd kdelibs-build
-cmake ../kdelibs \
-        -DCMAKE_BUILD_TYPE=Release \
-        -DKDE4_BUILD_TESTS=OFF \
-        -DCMAKE_INSTALL_PREFIX=/usr \
-        -DSYSCONF_INSTALL_DIR=/etc \
-        -DWITH_FAM=OFF
-make
-cd ..
-```
-
-**Notes**
-- WITH_SOLID_UDISKS2 is no longer supported, udisks2 is prefered over udisks if found
-- Use -KDE_DEFAULT_HOME="\<dir\>" to specify used to store configs in, e.g. ".blah" (default is ".katana") but beware that migration from KDE releases prior to 4.14 is not supported
-
-***
-```
-git clone --depth=1 https://github.com/fluxer/kde-baseapps
-mkdir baseapps-build && cd baseapps-build
-cmake ../kde-baseapps \
-        -DCMAKE_BUILD_TYPE=Release \
-        -DKDE4_BUILD_TESTS=OFF \
-        -DCMAKE_INSTALL_PREFIX=/usr
-make
-cd ..
-```
-
-***
-```
-git clone --depth=1 https://github.com/fluxer/kde-workspace
-mkdir workspace-build && cd workspace-build
-cmake ../kde-workspace \
-        -DCMAKE_BUILD_TYPE=Release \
-        -DKDE4_BUILD_TESTS=OFF \
-        -DCMAKE_INSTALL_PREFIX=/usr \
-        -DSYSCONF_INSTALL_DIR=/etc \
-        -DWITH_Xmms=OFF
-make
-cd ..
-```
-
-
-***
-```
-git clone --depth=1 https://github.com/fluxer/kde-extraapps
-mkdir extraapps-build && cd extraapps-build
-cmake ../kde-extraapps \
-        -DCMAKE_BUILD_TYPE=Release \
-        -DKDE4_BUILD_TESTS=OFF \
-        -DCMAKE_INSTALL_PREFIX=/usr
-make
-cd ..
-```
-
-***
-```
-git clone --depth=1 https://github.com/fluxer/kde-l10n
-mkdir l10n-build && cd l10n-build
-cmake ../kde-extraapps \
-        -DCMAKE_BUILD_TYPE=Release \
-        -DKDE4_BUILD_TESTS=OFF \
-        -DCMAKE_INSTALL_PREFIX=/usr
-make
-cd ..
-```
-
-# Installing
-
-```
-sudo make -C icons-build install
-sudo make -C kdelibs-build install
-sudo make -C baseapps-build install
-sudo make -C workspace-build install
-sudo make -C extraapps-build install
-sudo make -C l10n-build install
+git clone --depth=1 https://github.com/fluxer/katana
+cd katana
+./build.sh
 ```
