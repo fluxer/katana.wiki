@@ -125,8 +125,6 @@ udev (systemd, eudev, etc.) >= ???
 
 [PAM](http://www.linux-pam.org/) >= ???
 
-[Wayland](http://wayland.freedesktop.org/) >= ???
-
 [ebook-tools](http://sourceforge.net/projects/ebook-tools/) >= ???
 
 [FFmpeg](https://www.ffmpeg.org/) >= ???
@@ -228,6 +226,18 @@ make
 cd ..
 ```
 
+***
+```
+git clone --depth=1 https://github.com/fluxer/kde-l10n
+mkdir l10n-build && cd l10n-build
+cmake ../kde-extraapps \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DKDE4_BUILD_TESTS=OFF \
+        -DCMAKE_INSTALL_PREFIX=/usr
+make
+cd ..
+```
+
 # Installing
 
 ```
@@ -236,4 +246,5 @@ sudo make -C kdelibs-build install
 sudo make -C baseapps-build install
 sudo make -C workspace-build install
 sudo make -C extraapps-build install
+sudo make -C l10n-build install
 ```
