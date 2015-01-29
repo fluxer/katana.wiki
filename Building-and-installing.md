@@ -1,5 +1,5 @@
 # Warning
-Katana and KDE are not 100% compatible and installing Katana on top of system with KDE installed will most likely wreck havoc!
+Katana and KDE are not 100% compatible and installing Katana on system with KDE installed will most likely wreck havoc!
 
 # Requirements
 **WARNING: this list is incomplete, cmake will let you know about found and otherwise dependencies so make sure to review the output and if desired satisfy them**
