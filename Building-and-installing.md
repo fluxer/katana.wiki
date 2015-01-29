@@ -83,8 +83,6 @@ udev (systemd, eudev, etc.) >= ???
 
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit)
 
-[HTML Tidy](http://tidy.sourceforge.net/) >= ???
-
 [Qalculate](http://qalculate.sourceforge.net/) >= ???
 
 [libraw1394](https://ieee1394.wiki.kernel.org/index.php/Main_Page) >= ???
