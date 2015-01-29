@@ -81,7 +81,7 @@ X.Org
 
 udev (systemd, eudev, etc.) >= ???
 
-[upower](http://upower.freedesktop.org/) >= ???
+[upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit)
 
 [HTML Tidy](http://tidy.sourceforge.net/) >= ???
 
