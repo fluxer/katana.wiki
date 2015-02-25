@@ -4,7 +4,7 @@
  - fix KGpg not respecting some first run assistant options
  - fix Plasma's independant widget option, regressions since the activities remove
  - fix Oxygen's pulsing progressbar, regression since the animations remove (used propery set by KWin)
- - fix Oxygen's toolbar not drawing expanded background on QToolBar
+ - fix Oxygen's toolbar not drawing expanded background on QToolBar, regression since the animations remove
  -  translations must be updated
     - babelfish
     - drkonqi
