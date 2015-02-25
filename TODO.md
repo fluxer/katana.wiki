@@ -2,6 +2,9 @@
  - overhaul the system settings
  - re-implement Get Hot New Stuff as a standalone KCM
  - fix KGpg not respecting some first run assistant options
+ - fix Plasma's independant widget option, regressions since the activities remove
+ - fix Oxygen's pulsing progressbar, regression since the animations remove (used propery set by KWin)
+ - fix Oxygen's toolbar not drawing expanded background on QToolBar
  -  translations must be updated
     - babelfish
     - drkonqi
