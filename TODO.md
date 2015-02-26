@@ -1,4 +1,5 @@
 # General
+ - migrate from automoc4 to CMake mock
  - overhaul the system settings
  - re-implement Get Hot New Stuff as a standalone KCM
  - fix KGpg not respecting some first run assistant options
