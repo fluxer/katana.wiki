@@ -1,5 +1,5 @@
 # General
- - migrate from automoc4 to CMake mock (hint, build with `-DCMAKE_AUTOMOC=ON -DCMAKE_AUTOMOC_RELAXED_MODE=ON`)
+ - migrate from automoc4 to CMake mock, this will make CMake >= 2.8.6 requirment (hint, build with `-DCMAKE_AUTOMOC=ON -DCMAKE_AUTOMOC_RELAXED_MODE=ON`)
  - overhaul the system settings
  - re-implement Get Hot New Stuff as a standalone KCM
  - fix KGpg not respecting some first run assistant options
