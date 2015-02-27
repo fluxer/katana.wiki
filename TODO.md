@@ -1,5 +1,5 @@
 # General
- - remove Okular and KolourPaint dependency on QImageBlitz?
+ - remove Okular, KolourPaint and Plasma wallpaper addon (from kde-extraapps) dependency on QImageBlitz?
  - overhaul the system settings
  - re-implement Get Hot New Stuff as a standalone KCM
  - fix KGet not saving/restoring header properly
