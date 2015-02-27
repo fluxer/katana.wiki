@@ -2,6 +2,7 @@
  - remove Okular and KolourPaint dependency on QImageBlitz?
  - overhaul the system settings
  - re-implement Get Hot New Stuff as a standalone KCM
+ - fix KGet not saving/restoring header properly
  - fix KGpg not respecting some first run assistant options
  - fix Plasma's independant widget option, regressions since the activities remove
  - fix Oxygen's pulsing progressbar, regression since the animations remove (used propery set by KWin)
