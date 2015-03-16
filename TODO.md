@@ -1,21 +1,14 @@
 # General
  - remove Okular, KolourPaint and Plasma wallpaper addon (from kde-extraapps) dependency on QImageBlitz?
  - overhaul the system settings
+ - make Lokalize unique application
  - re-implement Get Hot New Stuff as a standalone KCM
  - fix KGet not saving/restoring header properly
  - fix KGpg not respecting some first run assistant options
  - fix Plasma's independant widget option, regressions since the activities remove
  - fix Oxygen's pulsing progressbar, regression since the animations remove (used propery set by KWin)
  - fix Oxygen's toolbar not drawing expanded background on QToolBar, regression since the animations remove
- -  translations must be updated
-    - babelfish
-    - drkonqi
-    - akregator
-    - kfileshare
-    - kdebugconfig, previously kdebugdialog
-    - kuassel (fork of quassel)
-    - ...
- - port [Kamera]() and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled in kde-extraapps
+ - port [Kamera]() and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled in kde-playground
  - document API that is not documented
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
  - http://kde-apps.org/content/show.php/A+single+browser?content=137947
