@@ -1,4 +1,5 @@
 # General
+ - adjust code to use KPluginFactory() instead of KPluginFactory() + KService::serviceByDesktopName()
  - remove Okular, KolourPaint and Plasma wallpaper addon (from kde-extraapps) dependency on QImageBlitz?
  - overhaul the system settings
  - make Lokalize unique application
