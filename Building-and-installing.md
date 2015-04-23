@@ -81,7 +81,7 @@ X.Org
 
 udev (systemd, eudev, etc.) >= ???
 
-[upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit)
+[upower](http://upower.freedesktop.org/) <= 9.23 ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
 
 [Qalculate](http://qalculate.sourceforge.net/) >= ???
 
