@@ -25,7 +25,7 @@ flex
 [Libgcrypt](http://www.gnu.org/software/libgcrypt/) >= ???
 
 [libxml2](http://xmlsoft.org/) >= ???
-
+
 [Enchant](http://www.abisource.com/projects/enchant/) >= ???
 
 [Hunspell](http://hunspell.sourceforge.net/) >= ???
