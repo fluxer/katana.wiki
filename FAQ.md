@@ -6,7 +6,7 @@ Since most of the focus is towards KDE Frameworks (KDE5) now and there is little
 
 KDE developing practices are good but they tend not to break compatibility which means that the existing code can not always take advantage of all the goodies the modern software ecosystem offers. For an example, LibArchive supports variaty of compression formats and is used on some sub-projects (Ark) but not in the core (kdelibs) which means dublication of code (read time and money) for something that can be achieved far easier and less painfull. But for this to happen [APIs](http://en.wikipedia.org/wiki/Application_programming_interface) and [ABIs](http://en.wikipedia.org/wiki/Application_binary_interface) must be broken  - KTar, KZip and friends can be removed and KArchive taking advantage of LibArchive would be the way to go.
 
-But that rises another question - why not take advantage of Qt5 and contribute to KDE5 instead. Well, KDE4 fits pretty well for use on existing systems and it will take quite some time before KDE5 gets as mature as KDE4, meanwhile we shall keep and maintain the best of it.
+But that rises another question - why not take advantage of Qt5 and contribute to KDE5 instead. Well, KDE4 fits pretty well for use on existing systems and it will take quite some time before KDE5 gets as mature as KDE4, meanwhile we shall keep and maintain the best of KDE4.
 
 # Why "Katana"?
 First, you must understand how forking a big project works. There is a lot of rebranding involved and to keep this to the minimum the name "Katana" was chosen thus we do not have to change every reference to "KDE". As you already may have guessed it you can refer to Katana as <b>K</b>atana <b>D</b>esktop <b>E</b>nvironment.
