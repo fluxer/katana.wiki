@@ -1,6 +1,12 @@
 # Warning
 Katana and KDE are not 100% compatible and installing Katana on system with KDE installed will most likely wreck havoc! Support for co-existence is being worked on.
 
+# Pre-build packages
+Not available right now, contributions welcome.
+
+# Package files
+In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
+
 # Requirements
 **WARNING: this list is incomplete, cmake will let you know about found and otherwise dependencies so make sure to review the output and if desired satisfy them**
 
