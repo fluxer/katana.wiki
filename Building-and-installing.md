@@ -1,5 +1,5 @@
 # Warning
-Katana and KDE are not 100% compatible and installing Katana on system with KDE installed will most likely wreck havoc! Support for co-existence is being worked on.
+Katana and KDE are not 100% compatible and installing Katana on system with KDE installed will most likely wreck havoc!
 
 # Pre-build packages
 Not available right now, contributions welcome.
