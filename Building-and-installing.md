@@ -10,7 +10,7 @@ Not available right now, contributions welcome.
 In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
 
 # Requirements
-**WARNING: this list is incomplete, cmake will let you know about found and otherwise dependencies so make sure to review the output and if desired satisfy them**
+**this list is incomplete, cmake will let you know about found and otherwise dependencies so make sure to review the output and if desired satisfy them**
 
 ## Build-time
 [CMake](http://www.cmake.org/) >= ???
