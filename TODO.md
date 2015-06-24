@@ -1,4 +1,5 @@
 # General
+ - cleanup headers inclusion to speedup build times
  - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that
  - remove Okular, KolourPaint and Plasma wallpaper addon (from kde-extraapps) dependency on QImageBlitz?
  - overhaul the system settings
