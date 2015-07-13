@@ -20,6 +20,9 @@ Yes, altought there may be some areas to improve and bugs to fix it should be st
 # What about compatibility?
 First of all, it does not support Windows and Mac as KDE does with BSD being partially supported. The goal is to support some [UNIX](http://en.wikipedia.org/wiki/Unix)-like Operating Systems, namely Linux and the BSD family. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
 
+# It still uses too much resources, especially RAM. What's going on?
+That's a problem noticed when the official nVidia driver is used, give it a shot with the open-source driver one (nouveau/nv).
+
 # Can I contribute to the project?
 Yes, you can. [There](https://github.com/fluxer/katana/wiki/TODO) are various task you can help with but since the project is in early stages there isn't a good infrastructure for doing so. At the moment your options, for an example, for translating the sub-projects are limited, you will have to work directory with the .po files. There are no mailing lists and other goodies so just fork and make pull requests.
 
