@@ -157,10 +157,6 @@ udev (systemd, eudev, etc.) >= ???
 
 [TagLib](http://taglib.github.io/) >= ???
 
-[libkdcraw](https://projects.kde.org/projects/kde/kdegraphics/libs/libkdcraw) >= ???
-
-[libkexiv2](https://projects.kde.org/projects/kde/kdegraphics/libs/libkexiv2) >= ???
-
 [XZ Utils](http://tukaani.org/xz/) >= ???
 
 # Building and installing components
