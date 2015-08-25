@@ -159,6 +159,8 @@ udev (systemd, eudev, etc.) >= ???
 
 [XZ Utils](http://tukaani.org/xz/) >= ???
 
+[Speech Dispatcher](http://devel.freebsoft.org/speechd) >= ???
+
 # Building and installing components
 ```
 git clone --depth=1 https://github.com/fluxer/katana
