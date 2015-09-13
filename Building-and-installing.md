@@ -167,3 +167,5 @@ git clone --depth=1 https://github.com/fluxer/katana
 cd katana
 ./build.sh
 ```
+
+If you decide to build from a stable release not via the build.sh script make sure you check (on regular basis) for patches being added to the release, they usually fix important issues.
