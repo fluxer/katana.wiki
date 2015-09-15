@@ -13,7 +13,7 @@ In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/
 **this list is incomplete, cmake will let you know about found and otherwise dependencies so make sure to review the output and if desired install them and retry the build process.**
 
 ## Build-time
-[CMake](http://www.cmake.org/) >= 2.8.11
+[CMake](http://www.cmake.org/) >= 3.0.2
 
 [GNU Bison](https://www.gnu.org/software/bison/) >= ???
 
