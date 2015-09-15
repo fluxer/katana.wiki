@@ -15,9 +15,9 @@ In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/
 ## Build-time
 [CMake](http://www.cmake.org/) >= 2.8.11
 
-bison
+[GNU Bison](https://www.gnu.org/software/bison/) >= ???
 
-flex
+[Flex](https://www.gnu.org/software/flex/) >= ???
 
 ## Runtime
 [Qt4](http://qt-project.org/) >= 4.8.2
