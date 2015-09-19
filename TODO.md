@@ -1,5 +1,5 @@
 # General
- - cleanup headers inclusions to speedup build times
+ - cleanup headers inclusions to speedup build times (WIP)
  - cleanup public interface link libraries declarations
  - use shared solid library (from kdelibs) instead of static one for the tests
  - use sha-1 instead of md5 checksums in kate document handler?
