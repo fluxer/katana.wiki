@@ -1,6 +1,7 @@
 # General
  - cleanup headers inclusions to speedup build times (WIP)
  - cleanup public interface link libraries declarations
+ - get rid of custom const_iterator (WIP)
  - use shared solid library (from kdelibs) instead of static one for the tests
  - use sha-1 instead of md5 checksums in kate document handler?
  - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that
