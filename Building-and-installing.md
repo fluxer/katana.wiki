@@ -38,7 +38,7 @@ In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/
 
 [Hunspell](http://hunspell.sourceforge.net/) >= ???
 
-X.Org
+[X.Org](http://www.x.org/wiki/)
  - X11 >= ???
  - Xcomposite >= ???
  - Xdamage >= ???
