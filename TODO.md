@@ -8,7 +8,7 @@
  - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that
  - remove Okular, KolourPaint and Plasma wallpaper addon (from kde-extraapps) dependency on QImageBlitz?
  - overhaul the system settings
- - make Lokalize unique application
+ - make Lokalize open files in existing application instance
  - fix KGpg not respecting some first run assistant options
  - fix Plasma's independant widget option, regressions since the activities remove
  - fix Oxygen's pulsing progressbar, regression since the animations remove (used propery set by KWin)
