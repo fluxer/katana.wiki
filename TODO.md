@@ -1,3 +1,5 @@
+**Unless otherwise stated some issues are not regressions in the fork and apply to the stock KDE too**
+
 # General
  - cleanup headers inclusions to speedup build times (WIP)
  - cleanup public interface link libraries declarations
