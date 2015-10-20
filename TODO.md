@@ -1,7 +1,7 @@
 **Unless otherwise stated some issues are not regressions in the fork and apply to the stock KDE too**
 
 # General
- - get rid of KLimitedIODevice
+ - get rid of KLimitedIODevice, patch: https://gist.github.com/3b771b163a6f55b6dd7d.git (needs testing)
  - cleanup build system and move all CMake modules to kdelibs (WIP)
  - cleanup headers inclusions to speedup build times (WIP)
  - cleanup public interface link libraries declarations
