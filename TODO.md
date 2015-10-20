@@ -2,8 +2,6 @@
 
 # General
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
- - cleanup build system and move all CMake modules to kdelibs (WIP)
- - cleanup headers inclusions to speedup build times (WIP)
  - cleanup public interface link libraries declarations
  - get rid of custom const_iterator (WIP)
  - rework cookies server
