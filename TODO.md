@@ -4,7 +4,7 @@
  - make sure all libraries have .pc files for use in external projects
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - cleanup public interface link libraries declarations
- - get rid of custom const_iterator (WIP)
+ - rework iterators (WIP)
  - rework cookies server
  - use shared instead of static library for the solid tests in kdelibs
  - use sha-1 instead of md5 checksums in kate document handler?
