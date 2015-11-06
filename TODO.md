@@ -1,6 +1,8 @@
 **Unless otherwise stated some issues are not regressions in the fork and apply to the stock KDE too**
 
 # General
+ - move find_package() calls to top-level CMake files where possible and cleanup (duplicate lookups, setting up different descriptions, etc.)
+ - set package properties from the CMake modules themself? is it possible?
  - make sure all libraries have .pc files for use in external projects
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - cleanup public interface link libraries declarations
