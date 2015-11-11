@@ -4,6 +4,7 @@
  - replace KJS with QtScript in KHTML, notes:
    - KJSProxy -> QtScriptEngine or QtScriptEngineAgent?
    - JSCell::implementsCall should be investigated it detail
+   - special attention to attach() detach() in khtml code
  - move find_package() calls to top-level CMake files where possible and cleanup (duplicate lookups, setting up different descriptions, etc.)
  - set package properties from the CMake modules themself? is it possible?
  - make sure all libraries have .pc files for use in external projects
