@@ -1,6 +1,7 @@
 **Unless otherwise stated some issues are not regressions in the fork and apply to the stock KDE too**
 
 # General
+ - use KIO generated thumbnails in gwenview
  - replace KJS with QtScript in KHTML, notes:
    - KJSProxy -> QtScriptEngine or QtScriptEngineAgent?
    - JSCell::implementsCall should be investigated it detail
