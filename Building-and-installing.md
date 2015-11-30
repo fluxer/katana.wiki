@@ -20,7 +20,7 @@ In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/
 [Flex](https://www.gnu.org/software/flex/) >= ???
 
 ## Runtime
-[Qt4](http://qt-project.org/) >= 4.8.2
+[Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.8.7
 
 [QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
 
