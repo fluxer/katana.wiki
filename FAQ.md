@@ -34,3 +34,6 @@ Implement it yourself, pay someone else to do it or just deal with it. Some chan
 
 # Who is working on the project?
 See the [contributors](https://github.com/fluxer/katana/wiki/Contributors) page. And feel free to join us.
+
+# I have more questions
+Contact one of the contributors, see above.
