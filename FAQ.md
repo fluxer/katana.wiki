@@ -21,7 +21,9 @@ Yes, altought there may be some areas to improve and bugs to fix it should be st
 There isn't really. Releases are issued when several major improvements have been made, enough testing is done and so on. Mostly minor releases are made (e.g. 4.18.0) not micro/patch releases. Important patches are made available on the last release page though, if you are packaging Katana for a distribution we recommend watching the repository to get notifed when they are added as part of a release.
 
 # What about compatibility?
-First of all, it does not support Windows and Mac as KDE does with BSD being partially supported. The goal is to support some [UNIX](http://en.wikipedia.org/wiki/Unix)-like Operating Systems, namely Linux and the BSD family. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
+First of all, it does not support Windows and Mac as KDE does with BSD being partially supported. The goal is to support some [UNIX](http://en.wikipedia.org/wiki/Unix)-like Operating Systems, such as Linux and the BSD family. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
+
+Source compatibility between releases is not guaranteed but the aim is to maintain most of it, binary compatibility is even more likely to break and we encourage users to do full rebuild when a new release is made. If there is demand a Long-Term Support (LTS) releases can be made available.
 
 # It still uses too much resources, especially RAM. What's going on?
 That's a problem noticed when the official nVidia driver is used, give it a shot with the open-source drivers (nouveau/nv).
