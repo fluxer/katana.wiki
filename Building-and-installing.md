@@ -22,6 +22,8 @@ In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/
 ## Runtime
 [Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.8.7
 
+_If you are building against Katie you will need [QCA](https://github.com/fluxer/qca) and [QImageBlitz](https://github.com/fluxer/qimageblitz) with support for it. If upstream agrees to accept the patches that may not be the case in the future._
+
 [QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
 
 [OpenSSL](https://www.openssl.org/) >= ??? or [libressl](http://www.libressl.org/) >= ???
