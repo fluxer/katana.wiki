@@ -10,6 +10,7 @@
  - set package properties from the CMake modules themself? is it possible?
  - make sure all libraries have .pc files for use in external projects
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
+ - support status notifier icons in directory other than */icons for e.g. steam, patch: https://gist.github.com/fluxer/3ae16dcc9b1a3b107795 (needs discussion, specs do not mention requirement for such thing)
  - cleanup public interface link libraries declarations
  - rework iterators (WIP)
  - rework cookies server
