@@ -3,10 +3,8 @@
 # General
  - use KIO generated thumbnails in gwenview
  - replace KJS with QtScript/QtScriptTools in KHTML (see [kdelibs/nokjs](https://github.com/fluxer/kdelibs/tree/nokjs)), notes:
-   - KJSProxy -> QScriptEngine or QScriptEngineAgent?
    - JSCell::implementsCall should be investigated it detail
-   - special attention to attach() detach() in khtml code
-   - make use of QScriptEngineDebugger
+   - reimplement Document and Window objects along with other properties (see [this](http://www.w3schools.com/jsref/dom_obj_document.asp), [this](http://www.w3schools.com/jsref/obj_window.asp), etc.)
  - move find_package() calls to top-level CMake files where possible and cleanup (duplicate lookups, setting up different descriptions, etc.)
  - set package properties from the CMake modules themself? is it possible?
  - make sure all libraries have .pc files for use in external projects
