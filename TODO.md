@@ -2,7 +2,7 @@
 
 # General
  - use KIO generated thumbnails in gwenview
- - replace KJS with QtScript/QtScriptTools in KHTML, notes:
+ - replace KJS with QtScript/QtScriptTools in KHTML (see [kdelibs/nokjs](https://github.com/fluxer/kdelibs/tree/nokjs)), notes:
    - KJSProxy -> QScriptEngine or QScriptEngineAgent?
    - JSCell::implementsCall should be investigated it detail
    - special attention to attach() detach() in khtml code
