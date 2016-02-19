@@ -1,7 +1,7 @@
 **Unless otherwise stated some issues are not regressions in the fork and apply to the stock KDE too**
 
 # General
- - non-incremental KJob data receiving? this should eliminate the need for data buffers for e.g. in KHTML transfers
+ - non-incremental KJob data receiving? this should eliminate the need for data buffers for e.g. in KHTML transfers (basicly overload for KJob::result(KJob*))
  - use KIO generated thumbnails in gwenview
  - replace KJS with QtScript/QtScriptTools in KHTML (see [kdelibs/nokjs](https://github.com/fluxer/kdelibs/tree/nokjs)), notes:
    - JSCell::implementsCall should be investigated it detail
