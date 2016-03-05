@@ -2,6 +2,7 @@
 
 # General
  - non-incremental KJob data receiving? this should eliminate the need for data buffers for e.g. in KHTML transfers (basicly overload for KJob::result(KJob*))
+ - the screen locker should allow (optionally) to shutdown/reboot the system but only by the user who locked the session and if he is the only one logged in, maybe user switching too
  - use KIO generated thumbnails in gwenview
  - replace KJS with QtScript/QtScriptTools in KHTML (see [kdelibs/nokjs](https://github.com/fluxer/kdelibs/tree/nokjs)), notes:
    - JSCell::implementsCall should be investigated it detail
