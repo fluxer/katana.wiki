@@ -89,6 +89,8 @@ _If you are building against Katie you will need [QCA](https://github.com/fluxer
 
 [strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3
 
+_Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
+
 udev (systemd, eudev, etc.) >= ???
 
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
