@@ -20,6 +20,9 @@ Yes, altought there may be some areas to improve and bugs to fix it should be st
 # What's the release schedule?
 There isn't really. Releases are issued when several major improvements have been made, enough testing is done and so on. Mostly minor releases are made (e.g. 4.18.0) not micro/patch releases. Important patches are made available on the last release page though, if you are packaging Katana for a distribution we recommend watching the repository to get notifed when they are added as part of a release.
 
+# Are there going to be LTS (Long Term Support) releases?
+That depends, it will require more people to be involved and additional effort. If there is need for such you can become an advisor and review patches from the on-going development branches of the project. Tags can be created for each repository for convenience to easy the testing of patches, contact us and we will see what we can do about it. Right now important fixes are published as part of an updated [release](https://github.com/fluxer/katana/releases).
+
 # What about compatibility?
 First of all, it does not support Windows and Mac as KDE does with BSD being partially supported. The goal is to support some [UNIX](http://en.wikipedia.org/wiki/Unix)-like Operating Systems, such as Linux and the BSD family. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
 
