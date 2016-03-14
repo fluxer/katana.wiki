@@ -62,7 +62,9 @@ _If you are building against Katie you will need [QCA](https://github.com/fluxer
 
 [udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
 
-[phonon](https://community.kde.org/Phonon) >= 4.7.0
+[MPV](https://mpv.io/) >= ???
+
+_For releases older than 4.19.0 (not yet released) [phonon](https://community.kde.org/Phonon) >= 4.7.0 is required instead of MPV_
 
 [tzdata](http://www.iana.org/time-zones) >= ???
 
@@ -91,7 +93,7 @@ _If you are building against Katie you will need [QCA](https://github.com/fluxer
 
 _Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
 
-udev (systemd, eudev, etc.) >= ???
+udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](https://github.com/gentoo/eudev), etc.) >= ???
 
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
 
