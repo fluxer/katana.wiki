@@ -1,6 +1,7 @@
 **Unless otherwise stated some issues are not regressions in the fork and apply to the stock KDE too**
 
 # General
+ - replace KParts events and parts events filters (when possible) with slots/signals to speed things up, AFAICT only konq-plugins use it for something that makes sense
  - non-incremental KJob data receiving? this should eliminate the need for data buffers for e.g. in KHTML transfers (basicly overload for KJob::result(KJob*))
  - the screen locker should allow (optionally) to shutdown/reboot the system but only by the user who locked the session and if he is the only one logged in, maybe user switching too
  - use KIO generated thumbnails in gwenview
