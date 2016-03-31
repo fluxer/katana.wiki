@@ -1,5 +1,7 @@
 **Unless otherwise stated some issues are not regressions in the fork and apply to the stock KDE too**
 
+**The list is going to be superseeded by [issues](https://github.com/fluxer/katana/issues) assigned to milestones so make sure you check those out**
+
 # General
  - the screen locker should allow (optionally) to shutdown/reboot the system but only by the user who locked the session and if he is the only one logged in, maybe user switching too
  - use KIO generated thumbnails in gwenview
