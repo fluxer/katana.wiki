@@ -41,7 +41,7 @@ SUM:                                 21052         624165         726064        
 ---------------------------------------------------------------------------------------
 ```
 
-And here is something for the eye:
+And something for the eye:
 ![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-i686.png)
 ![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-x86-64.png)
 
