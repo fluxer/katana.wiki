@@ -24,9 +24,7 @@ There isn't really. Releases are issued when several major improvements have bee
 That depends, it will require more people to be involved and additional effort. If there is need for such you can become an advisor and review patches from the on-going development branches of the project. Tags can be created for each repository for convenience to easy the testing of patches, contact us and we will see what we can do about it. Right now important fixes are published as part of an updated [release](https://github.com/fluxer/katana/releases).
 
 # What about compatibility?
-First of all, it does not support Windows and Mac as KDE does with BSD being partially supported. The goal is to support some [UNIX](http://en.wikipedia.org/wiki/Unix)-like Operating Systems, such as Linux and the BSD family. In terms of source compatibility most KDE applications should work with Katana with minor adjustments but anything not shipped as part of our releases you should use at your own considerations.
-
-Source compatibility between releases is not guaranteed but the aim is to maintain most of it, binary compatibility is even more likely to break and we encourage users to do full rebuild when a new release is made. If there is demand a Long-Term Support (LTS) releases can be made available.
+First of all, it does not support Windows and Mac as KDE does with BSD being partially supported. The goal is to support some [UNIX](http://en.wikipedia.org/wiki/Unix)-like Operating Systems, such as Linux and the BSD family. In terms of source compatibility most KDE applications should work with Katana with some adjustments but anything not shipped as part of our releases you should use at your own considerations. Source compatibility between releases is not guaranteed but the aim is to maintain most of it, we do not guarantee binary compatibility and encourage full rebuild when a new release is made.
 
 # It still uses too much resources, especially RAM. What's going on?
 That's a problem noticed when the official nVidia driver is used, give it a shot with the open-source drivers (nouveau/nv).
