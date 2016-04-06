@@ -174,4 +174,4 @@ cd katana
 ./build.sh
 ```
 
-If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repo) for patches being added to the release, they usually fix important issues.
+If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repo) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and we discourage its usage.
