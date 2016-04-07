@@ -5,9 +5,6 @@
 # General
  - the screen locker should allow (optionally) to shutdown/reboot the system but only by the user who locked the session and if he is the only one logged in, maybe user switching too
  - use KIO generated thumbnails in gwenview
- - replace KJS with QtScript/QtScriptTools in KHTML (see [kdelibs/nokjs](https://github.com/fluxer/kdelibs/tree/nokjs)), notes:
-   - JSCell::implementsCall should be investigated it detail
-   - reimplement Document and Window objects along with other properties (see [this](http://www.w3schools.com/jsref/dom_obj_document.asp), [this](http://www.w3schools.com/jsref/obj_window.asp), etc.)
  - move find_package() calls to top-level CMake files where possible and cleanup (duplicate lookups, setting up different descriptions, etc.)
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - support status notifier icons in directory other than */icons for e.g. Steam, patch: https://gist.github.com/fluxer/3ae16dcc9b1a3b107795 (needs discussion, specs do not mention requirement for such thing)
