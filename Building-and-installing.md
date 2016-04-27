@@ -1,7 +1,7 @@
 # Warning
 Katana and KDE are not 100% compatible and installing Katana on system with KDE installed will most likely wreck havoc!
 
-In case you face a build failure, please be patient. From time to time changes introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain. Feel free to [open an issue](https://github.com/fluxer/katana/issues).
+In case you face a build failure, please be patient. From time to time changes introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues).
 
 # Pre-build packages
 Not available right now, contributions welcome.
@@ -166,6 +166,17 @@ udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](htt
 [XZ Utils](http://tukaani.org/xz/) >= ???
 
 [Speech Dispatcher](http://devel.freebsoft.org/speechd) >= ???
+
+# A word of advise
+When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
+
+* Everything that will look for kdelibs (e.g. kde-baseapps, kde-workspace, etc.) must be aware of the prefix. The CMake bundled KDE4 module looks for /opt/kde4 and in addition what is set via _KDEDIRS_ environmental variable. That means that if you do not build with prefix that is /opt/kde4 you will have to export _KDEDIRS_ to the prefix you set during build configuration.
+
+* Post installation you will have to ensure that the libraries installed can be found during runtime. This can be done via custom config in _/etc/ld.so.conf.d/_ or via _LD_LIBRARY_PATH_ (if supported, musl and uClibc may not). If you do not ensure this `kde4-config` may be considered as not found and any software depending on kdelibs will fail to configure properly during build.
+
+* Ensure that binaries can be found either via _PATH_ override or symlinks (not recommended). This is again to ensure that `kde4-config` can be found during build configuration.
+
+Some Operating Systems, such as hardened Gentoo musl, are a bit restrictive and all of the notes are very host dependent. You can read and get an idea how this can be achieved from [Beyond Linux From Scratch](http://www.linuxfromscratch.org/blfs/view/stable/kde/pre-install-config.html). While such installation is supported you really should consider normal installation.
 
 # Building and installing components
 ```
