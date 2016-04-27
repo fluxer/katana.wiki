@@ -178,7 +178,7 @@ When building with non-standard prefix (e.g. /opt/kde4) you must have the follow
 
 Some Operating Systems, such as hardened Gentoo musl, are a bit restrictive and all of the notes are very host dependent. You can read and get an idea how this can be achieved from [Beyond Linux From Scratch](http://www.linuxfromscratch.org/blfs/view/stable/kde/pre-install-config.html). While such installation is supported you really should consider normal installation.
 
-If you want to build things fast at the cost of slight runtime performance hit then you can set _CMAKE_BUILD_TYPE_ to _MinSizeRel_. This will tell the compiler not to optimize for performance and reduce the build time a lot.
+If you want to build things fast at the cost of slight runtime performance hit then you can set _CMAKE_BUILD_TYPE_ to _MinSizeRel_. This will tell the compiler not to optimize for performance and reduce the build time a lot. Use of [Ninja](https://ninja-build.org/) is likely to help in this matter too.
 
 # Building and installing components
 ```
