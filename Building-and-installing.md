@@ -1,7 +1,7 @@
 # Warning
 Katana and KDE are not 100% compatible and installing Katana on system with KDE installed will most likely wreck havoc!
 
-In case you face a build failure, please be patient. From time to time changes introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues).
+In case you face a build failure, please be patient. From time to time changes (not only to this project) introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues).
 
 # Pre-build packages
 Not available right now, contributions welcome.
