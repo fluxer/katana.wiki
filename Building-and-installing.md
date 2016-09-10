@@ -111,8 +111,6 @@ udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](htt
 
 [qimageblitz](http://download.kde.org/stable/qimageblitz/)  >= ???
 
-[NetworkManager](https://wiki.gnome.org/Projects/NetworkManager) >= ???
-
 [jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
 
 [libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/) >= ???
