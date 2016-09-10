@@ -58,8 +58,6 @@ _If you are building against Katie you will need [QCA](https://github.com/fluxer
  - xrdb >= ???
  - xsetroot >= ???
 
-[Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
-
 [udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
 
 [MPV](https://mpv.io/) >= ???
@@ -70,6 +68,8 @@ _For releases older than 4.19.0 (not yet released) [phonon](https://community.kd
 
 ## Optional
 [zlib](http://www.zlib.net/) >= ???
+
+[Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
 
 [BlueZ](http://www.bluez.org/) >= 5.x
 
