@@ -20,7 +20,7 @@ In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/
 [Flex](https://www.gnu.org/software/flex/) >= ???
 
 ## Runtime
-[Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.8.7
+[Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.0
 
 _If you are building against Katie you will need [QCA](https://github.com/fluxer/qca) and [QImageBlitz](https://github.com/fluxer/qimageblitz) with support for it if you are building applications that require them (e.g. libktorrent and kget). If upstream agrees to accept the patches that may not be the case in the future._
 
