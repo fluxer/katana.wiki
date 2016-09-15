@@ -38,8 +38,6 @@ _If you are building against Katie you will need [QCA](https://github.com/fluxer
 
 [Enchant](http://www.abisource.com/projects/enchant/) >= ???
 
-[Hunspell](http://hunspell.sourceforge.net/) >= ???
-
 [X.Org](http://www.x.org/wiki/)
  - X11 >= ???
  - Xcomposite >= ???
@@ -76,8 +74,6 @@ _For releases older than 4.19.0 (not yet released) [phonon](https://community.kd
 [QJSON](http://qjson.sourceforge.net/) >= ???
 
 [ACL](https://savannah.nongnu.org/projects/acl) >= ???
-
-[Hspell](http://hspell.ivrix.org.il/) >= ???
 
 [media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
 
@@ -185,4 +181,4 @@ cd katana
 ./build.sh
 ```
 
-If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repo) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and we discourage its usage.
+If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and we discourage its usage.
