@@ -10,7 +10,7 @@ Not available right now, contributions welcome.
 In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
 
 # Requirements
-**this list is incomplete, cmake will let you know about found and otherwise dependencies so make sure to review the output and if desired install them and retry the build process.**
+**this list is incomplete and contains mostly required and optional but highly recommended dependencies, cmake will let you know about found and otherwise dependencies so make sure to review the output when building and if desired install them and retry the build process.**
 
 ## Build-time
 [CMake](http://www.cmake.org/) >= 3.0.2
@@ -23,8 +23,6 @@ In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/
 [Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.0
 
 _If you are building against Katie you will need [QCA](https://github.com/fluxer/qca) and [QImageBlitz](https://github.com/fluxer/qimageblitz) with support for it if you are building applications that require them (e.g. libktorrent and kget). If upstream agrees to accept the patches that may not be the case in the future._
-
-[QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
 
 [OpenSSL](https://www.openssl.org/) >= ??? or [libressl](http://www.libressl.org/) >= ???
 
@@ -56,6 +54,11 @@ _If you are building against Katie you will need [QCA](https://github.com/fluxer
  - xrdb >= ???
  - xsetroot >= ???
 
+[shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= ???
+
+## Optional
+[QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
+
 [udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
 
 [MPV](https://mpv.io/) >= ???
@@ -64,7 +67,6 @@ _For releases older than 4.19.0 (not yet released) [phonon](https://community.kd
 
 [tzdata](http://www.iana.org/time-zones) >= ???
 
-## Optional
 [zlib](http://www.zlib.net/) >= ???
 
 [Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
@@ -78,8 +80,6 @@ _For releases older than 4.19.0 (not yet released) [phonon](https://community.kd
 [media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
 
 [libdbusmenu-qt](https://launchpad.net/libdbusmenu-qt) >= ???
-
-[shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= ???
 
 [Avahi](http://www.avahi.org/) >= ???
 
@@ -141,11 +141,7 @@ udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](htt
 
 [libatasmart](https://launchpad.net/libatasmart) >= ???
 
-[SQLite](https://sqlite.org/) >= ???
-
 [CUPS](http://www.cups.org/) >= ???
-
-[Little CMS](http://www.littlecms.com/) >= ???
 
 [LibTIFF](http://www.remotesensing.org/libtiff/) >= ???
 
