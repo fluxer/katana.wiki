@@ -12,7 +12,6 @@
  - use shared instead of static library for the solid tests in kdelibs
  - use sha-1 instead of md5 checksums in kate document handler?
  - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that
- - remove Okular, KolourPaint and Plasma wallpaper addon (from kde-extraapps) dependency on QImageBlitz?
  - overhaul the system settings
  - make Lokalize open files in existing application instance
  - fix KGpg not respecting some first run assistant options
