@@ -19,7 +19,6 @@
  - fix Plasma's independant widget option, regressions since the activities remove
  - fix Oxygen's pulsing progressbar, regression since the animations remove (used propery set by KWin)
  - fix Oxygen's toolbar not drawing expanded background on QToolBar, regression since the animations remove
- - fix 72 cursor size issue when OpenGL renderer is used, seems to be vsync issue
  - port [Kamera]() and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled in kde-playground
  - document API that is not documented
  - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
