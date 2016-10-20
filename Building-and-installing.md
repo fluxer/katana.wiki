@@ -83,8 +83,6 @@ _For releases older than 4.19.0 (not yet released) [phonon](https://community.kd
 
 [Avahi](http://www.avahi.org/) >= ???
 
-[grantlee](https://www.gitorious.org/grantlee/pages/Home) >= ???
-
 [strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3
 
 _Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
