@@ -95,7 +95,7 @@ udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](htt
 
 [libraw1394](https://ieee1394.wiki.kernel.org/index.php/Main_Page) >= ???
 
-[libusb-compat](http://libusb.info/) >= ???
+[libusb](http://libusb.info/) >= ???
 
 [libxklavier](http://www.freedesktop.org/wiki/Software/LibXklavier/) >= ???
 
