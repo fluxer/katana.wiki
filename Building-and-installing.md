@@ -166,7 +166,7 @@ When building with non-standard prefix (e.g. /opt/kde4) you must have the follow
 
 * Ensure that binaries can be found either via _PATH_ override or symlinks (not recommended). This is again to ensure that `kde4-config` can be found during build configuration.
 
-Some Operating Systems, such as the hardened Gentoo musl flavour, are a bit restrictive and all of the notes are very host dependent. You can read and get an idea how this can be achieved from [Beyond Linux From Scratch](http://www.linuxfromscratch.org/blfs/view/stable/kde/kf5-intro.html). While such installation is supported you really should consider normal installation.
+Some Operating Systems, such as the hardened Gentoo musl flavour, are a bit restrictive and all of the notes are very host dependent. You can read and get an idea how this can be achieved from [Beyond Linux From Scratch](http://www.linuxfromscratch.org/blfs/view/stable/kde/kf5-intro.html). While such installation is supported you really should consider normal installation when you know that it will not conflict with KDE4 or KDE5.
 
 If you want to build things fast at the cost of slight runtime performance hit then you can set _CMAKE_BUILD_TYPE_ to _MinSizeRel_. This will tell the compiler not to optimize for performance and reduce the build time a lot. Use of [Ninja](https://ninja-build.org/) is likely to help in this matter too.
 
