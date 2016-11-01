@@ -65,6 +65,8 @@ _If you are building against Katie you will need [QCA](https://github.com/fluxer
 
 _For releases older than 4.19.0 (not yet released) [phonon](https://community.kde.org/Phonon) >= 4.7.0 is required instead of MPV_
 
+_Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous/thumbnais, etc._
+
 [tzdata](http://www.iana.org/time-zones) >= ???
 
 [zlib](http://www.zlib.net/) >= ???
