@@ -85,7 +85,7 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [Avahi](http://www.avahi.org/) >= ???
 
-[strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3
+[strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3 ([here](https://github.com/fluxer/strigi) is alternative of strigi with some bugs fixed)
 
 _Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
 
