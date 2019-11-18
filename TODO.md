@@ -9,7 +9,6 @@
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - support status notifier icons in directory other than */icons for e.g. Steam, patch: https://gist.github.com/fluxer/3ae16dcc9b1a3b107795 (needs discussion, specs do not mention requirement for such thing)
  - rework cookies server and HTTP KIO slave
- - use shared instead of static library for the solid tests in kdelibs
  - use sha-1 instead of md5 checksums in kate document handler?
  - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that
  - overhaul the system settings
