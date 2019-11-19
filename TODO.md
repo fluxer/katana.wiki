@@ -4,7 +4,6 @@
 
 # General
  - the screen locker should allow (optionally) to shutdown/reboot the system but only by the user who locked the session and if he is the only one logged in, maybe user switching too
- - use KIO generated thumbnails in gwenview
  - move find_package() calls to top-level CMake files where possible and cleanup (duplicate lookups, setting up different descriptions, etc.)
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - support status notifier icons in directory other than */icons for e.g. Steam, patch: https://gist.github.com/fluxer/3ae16dcc9b1a3b107795 (needs discussion, specs do not mention requirement for such thing)
