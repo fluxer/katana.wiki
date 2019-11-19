@@ -13,7 +13,6 @@
  - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that
  - overhaul the system settings
  - make Lokalize open files in existing application instance
- - fix KGpg not respecting some first run assistant options
  - fix Plasma's independant widget option, regressions since the activities remove
  - fix Oxygen's toolbar not drawing expanded background on QToolBar, regression since the animations remove
  - port [Kamera]() and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled in kde-playground
