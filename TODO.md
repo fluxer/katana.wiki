@@ -6,7 +6,6 @@
  - the screen locker should allow (optionally) to shutdown/reboot the system but only by the user who locked the session and if he is the only one logged in, maybe user switching too
  - move find_package() calls to top-level CMake files where possible and cleanup (duplicate lookups, setting up different descriptions, etc.)
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
- - support status notifier icons in directory other than */icons for e.g. Steam, patch: https://gist.github.com/fluxer/3ae16dcc9b1a3b107795 (needs discussion, specs do not mention requirement for such thing)
  - rework cookies server and HTTP KIO slave
  - use sha-1 instead of md5 checksums in kate document handler?
  - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that
