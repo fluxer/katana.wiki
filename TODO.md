@@ -18,7 +18,6 @@
  - fix Oxygen's toolbar not drawing expanded background on QToolBar, regression since the animations remove
  - port [Kamera]() and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled in kde-playground
  - document API that is not documented
- - introduce "Defaults" action in KCM dateandtimezone module (kde-workspace) to reset timezone to UTC
  - http://kde-apps.org/content/show.php/A+single+browser?content=137947
  - overall polishement and completeness
     - ensure all widgets have "what's this?" extended tooltip
