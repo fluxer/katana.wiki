@@ -85,7 +85,7 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [Avahi](http://www.avahi.org/) >= ???
 
-[strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3 ([here](https://github.com/fluxer/strigi) is alternative of strigi with some bugs fixed)
+[strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3 ([here](https://github.com/fluxer/strigi) is alternative with some bugs fixed)
 
 _Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
 
@@ -105,7 +105,7 @@ udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](htt
 
 [PCI Utilities](http://www.lm-sensors.org/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
 
-[qimageblitz](http://download.kde.org/stable/qimageblitz/)  >= ???
+[qimageblitz](http://download.kde.org/stable/qimageblitz/)  >= ??? ([here](https://github.com/fluxer/qimageblitz) is alternative with some bugs fixed)
 
 [jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
 
