@@ -22,7 +22,7 @@ In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/
 ## Runtime
 [Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.0
 
-_If you are building against Katie you will need [QCA](https://github.com/fluxer/qca) and [QImageBlitz](https://github.com/fluxer/qimageblitz) with support for it if you are building applications that require them (e.g. libktorrent and kget). If upstream agrees to accept the patches that may not be the case in the future._
+_If you are building with Katie you will need [QCA](https://github.com/fluxer/qca), [QImageBlitz](https://github.com/fluxer/qimageblitz), [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt), [Poppler](https://github.com/fluxer/poppler), [liblastfm](https://github.com/fluxer/liblastfm) and [libmygpo-qt](https://github.com/fluxer/libmygpo-qt) with support for it if you are building applications that require them (e.g. libktorrent and kget). If upstream agrees to accept the patches that may not be the case in the future._
 
 [OpenSSL](https://www.openssl.org/) >= ??? or [libressl](http://www.libressl.org/) >= ???
 
