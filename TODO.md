@@ -12,7 +12,7 @@
  - make Lokalize open files in existing application instance
  - fix Plasma's independant widget option, regressions since the activities remove
  - fix Oxygen's toolbar not drawing expanded background on QToolBar, regression since the style animations remove
- - port [Kamera]() and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled in kde-playground
+ - port Kamera and [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which are using Qt3 code, they are bundled with [kde-playground](https://github.com/fluxer/kde-playground)
  - document API that is not documented
  - overall polishement and completeness
     - ensure all widgets have "what's this?" extended tooltip
