@@ -160,11 +160,11 @@ udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](htt
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
 
-* Everything that will look for kdelibs (e.g. kde-baseapps, kde-workspace, etc.) must be aware of the prefix. The CMake bundled KDE4 module looks for /opt/kde4 and in addition what is set via _KDEDIRS_ environmental variable. That means that if you do not build with prefix that is /opt/kde4 you will have to export _KDEDIRS_ to the prefix you set during build configuration.
+* Everything that will look for kdelibs (e.g. kde-baseapps, kde-workspace, etc.) must be aware of the prefix. The CMake bundled KDE4 module looks for /opt/kde4 and in addition what is set via `KDEDIRS` environmental variable. That means that if you do not build with prefix that is /opt/kde4 you will have to export `KDEDIRS` to the prefix you set during build configuration.
 
-* Post installation you will have to ensure that the libraries installed can be found during runtime. This can be done via custom config in _/etc/ld.so.conf.d/_ or via _LD_LIBRARY_PATH_ (if supported, musl and uClibc may not). If you do not ensure this `kde4-config` may be considered as not found and any software depending on kdelibs will fail to configure properly during build.
+* Post installation you will have to ensure that the libraries installed can be found during runtime. This can be done via custom config in _/etc/ld.so.conf.d/_ or via `LD_LIBRARY_PATH` (if supported, musl and uClibc may not). If you do not ensure this `kde4-config` may be considered as not found and any software depending on kdelibs will fail to configure properly during build.
 
-* Ensure that binaries can be found either via _PATH_ override or symlinks (not recommended). This is again to ensure that `kde4-config` can be found during build configuration.
+* Ensure that binaries can be found either via `PATH` override or symlinks (not recommended). This is again to ensure that `kde4-config` can be found during build configuration.
 
 Some Operating Systems, such as the hardened Gentoo musl flavour, are a bit restrictive and all of the notes are very host dependent. You can read and get an idea how this can be achieved from [Beyond Linux From Scratch](http://www.linuxfromscratch.org/blfs/view/stable/kde/kf5-intro.html). While such installation is supported you really should consider normal installation when you know that it will not conflict with KDE4 or KDE5.
 
