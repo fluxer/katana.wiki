@@ -10,7 +10,10 @@ Not available right now, contributions welcome.
 In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
 
 # Requirements
-**this list is incomplete and contains mostly required and optional but highly recommended dependencies, cmake will let you know about found and otherwise dependencies so make sure to review the output when building. If desired install them and retry the build process.**
+**This list is incomplete and contains mostly required and optional but highly recommended dependencies, cmake will let you know about found and otherwise dependencies so make sure to review the output when building. If desired install them and retry the build process.
+
+CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/master/cmake/modules) can give you a hint about what the project requires.
+**
 
 ## Build-time
 [CMake](http://www.cmake.org/) >= 3.0.2
