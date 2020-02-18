@@ -57,8 +57,6 @@ _If you are building with Katie you will need [QCA](https://github.com/fluxer/qc
 [shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= ???
 
 ## Optional
-[QtWebkit](https://gitorious.org/webkit/qtwebkit-23/source/HEAD) >= ??? (you can use Webkit bundled with Qt4 too)
-
 [udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
 
 [MPV](https://mpv.io/) >= ???
@@ -74,8 +72,6 @@ _Building without MPV can significantly decrease the memory requirements but you
 [Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
 
 [BlueZ](http://www.bluez.org/) >= 5.x
-
-[QJSON](http://qjson.sourceforge.net/) >= ???
 
 [ACL](https://savannah.nongnu.org/projects/acl) >= ???
 
@@ -104,8 +100,6 @@ udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](htt
 [Lm_sensors](http://www.lm-sensors.org/) >= ???
 
 [PCI Utilities](http://www.lm-sensors.org/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
-
-[qimageblitz](http://download.kde.org/stable/qimageblitz/)  >= ??? ([here](https://github.com/fluxer/qimageblitz) is alternative with some bugs fixed)
 
 [jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
 
