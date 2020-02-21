@@ -28,30 +28,7 @@ _If you are building with Katie you will need [QCA](https://github.com/fluxer/qc
 
 _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer supported._
 
-[OpenSSL](https://www.openssl.org/) >= ??? or [libressl](http://www.libressl.org/) >= ???
-
-[bzip2](http://www.bzip.org/) >= ???
-
-[libarchive](http://www.libarchive.org/) >= 3.0.3
-
-[Libgcrypt](http://www.gnu.org/software/libgcrypt/) >= ???
-
-[libxml2](http://xmlsoft.org/) >= ???
-
-[Enchant](http://www.abisource.com/projects/enchant/) >= ???
-
 [X.Org](http://www.x.org/wiki/)
- - X11 >= ???
- - Xcomposite >= ???
- - Xdamage >= ???
- - Xext >= ???
- - Xinerama >= ???
- - XRes >= ???
- - Xrender >= ???
- - xcb-util-image >= ???
- - xcb-util-keysyms >= ???
- - xcb-util-renderutil >= ???
- - xcb-util-wm >= ???
  - xmessage >= ???
  - xprop >= ???
  - xrandr >= ???
@@ -59,6 +36,14 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
  - xsetroot >= ???
 
 [shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= ???
+
+[media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
+
+[tzdata](http://www.iana.org/time-zones) >= ???
+
+[Lm_sensors](http://www.lm-sensors.org/) >= ???
+
+[PCI Utilities](https://mj.ucw.cz/sw/pciutils/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
 
 ## Optional
 [udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
@@ -69,91 +54,15 @@ _For releases older than 4.19.0 [phonon](https://community.kde.org/Phonon) >= 4.
 
 _Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous, etc._
 
-[tzdata](http://www.iana.org/time-zones) >= ???
-
-[zlib](http://www.zlib.net/) >= ???
-
-[Mesa 3D](http://mesa3d.sourceforge.net/) >= ???
-
-[BlueZ](http://www.bluez.org/) >= 5.x
-
-[ACL](https://savannah.nongnu.org/projects/acl) >= ???
-
-[media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
-
 [libdbusmenu-qt](https://launchpad.net/libdbusmenu-qt) >= ???
-
-[Avahi](http://www.avahi.org/) >= ???
 
 [strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3 ([here](https://github.com/fluxer/strigi) is alternative with some bugs fixed)
 
 _Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
 
-udev ([systemd](https://www.freedesktop.org/wiki/Software/systemd/), [eudev](https://github.com/gentoo/eudev), etc.) >= ???
-
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
 
-[Qalculate](http://qalculate.sourceforge.net/) >= ???
-
-[libraw1394](https://ieee1394.wiki.kernel.org/index.php/Main_Page) >= ???
-
-[libusb](http://libusb.info/) >= ???
-
-[libxklavier](http://www.freedesktop.org/wiki/Software/LibXklavier/) >= ???
-
-[Lm_sensors](http://www.lm-sensors.org/) >= ???
-
-[PCI Utilities](http://www.lm-sensors.org/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
-
-[jasper](http://www.ece.uvic.ca/~frodo/jasper/) >= ???
-
-[libjpeg-turbo](http://libjpeg-turbo.virtualgl.org/) >= ???
-
-[Kerberos](http://web.mit.edu/kerberos/) >= ???
-
-[Alsa](http://www.alsa-project.org/) >= ???
-
-[PulseAudio](http://www.freedesktop.org/wiki/Software/PulseAudio/) >= ???
-
-[LibSSH](http://www.libssh.org/) >= ???
-
-[libmtp](http://libmtp.sourceforge.net/) >= ???
-
-[Exiv2](http://www.exiv2.org/) >= ???
-
-[Gpgme](https://www.gnupg.org/related_software/gpgme/) >= ???
-
-[gpsd](http://catb.org/gpsd/) >= ???
-
-[prison](https://projects.kde.org/projects/kdesupport/prison) >= ???
-
-[PAM](http://www.linux-pam.org/) >= ???
-
-[ebook-tools](http://sourceforge.net/projects/ebook-tools/) >= ???
-
-[FFmpeg](https://www.ffmpeg.org/) >= ???
-
 [Poppler](http://poppler.freedesktop.org/) >= ???
-
-[parted](https://www.gnu.org/software/parted/) >= ???
-
-[libatasmart](https://launchpad.net/libatasmart) >= ???
-
-[CUPS](http://www.cups.org/) >= ???
-
-[LibTIFF](http://www.remotesensing.org/libtiff/) >= ???
-
-[DjVulibre](http://djvu.sourceforge.net/) >= ???
-
-[libcanberra](https://launchpad.net/libcanberra) >= ???
-
-[libmms](http://sourceforge.net/projects/libmms/) >= ???
-
-[TagLib](http://taglib.github.io/) >= ???
-
-[XZ Utils](http://tukaani.org/xz/) >= ???
-
-[Speech Dispatcher](http://devel.freebsoft.org/speechd) >= ???
 
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
