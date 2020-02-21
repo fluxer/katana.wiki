@@ -44,15 +44,13 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 [PCI Utilities](https://mj.ucw.cz/sw/pciutils/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
 
 ## Optional
-[udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
-
 [MPV](https://mpv.io/) >= ???
 
 _For releases older than 4.19.0 [phonon](https://community.kde.org/Phonon) >= 4.7.0 is required instead of MPV_
 
 _Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous, etc._
 
-_Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
+[udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
 
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
 
@@ -63,6 +61,8 @@ _Building without strigi can significantly boost file and directories access but
 [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= ???
 
 [strigi](https://github.com/fluxer/strigi) >= 0.6.3
+
+_Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
 
 [QCA](https://github.com/fluxer/qca) >= ???
 
