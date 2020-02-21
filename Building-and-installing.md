@@ -24,7 +24,7 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 ## Runtime
 [Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.0
 
-_If you are building with Katie you will need [QCA](https://github.com/fluxer/qca), [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) and [Poppler](https://github.com/fluxer/poppler) with support for it if you are building applications that require them (e.g. libktorrent and kget). If upstream agrees to accept the patches that may not be the case in the future._
+_If you are building with Katie you will need [QCA](https://github.com/fluxer/qca), [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt), [Poppler](https://github.com/fluxer/poppler) and [Attica](https://github.com/fluxer/attica) with support for it if you are building applications that require them (e.g. libktorrent and kget). If upstream agrees to accept the patches that may not be the case in the future._
 
 [OpenSSL](https://www.openssl.org/) >= ??? or [libressl](http://www.libressl.org/) >= ???
 
