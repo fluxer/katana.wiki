@@ -21,13 +21,11 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [Flex](https://www.gnu.org/software/flex/) >= ???
 
-## Runtime
 [Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.0
-
-_If you are building with Katie you will need [QCA](https://github.com/fluxer/qca), [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt), [Poppler](https://github.com/fluxer/poppler) and [Attica](https://github.com/fluxer/attica) with support for it if you are building applications that require them (e.g. libktorrent and kget). If upstream agrees to accept the patches that may not be the case in the future._
 
 _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer supported._
 
+## Runtime
 [X.Org](http://www.x.org/wiki/)
  - xmessage >= ???
  - xprop >= ???
@@ -54,15 +52,21 @@ _For releases older than 4.19.0 [phonon](https://community.kde.org/Phonon) >= 4.
 
 _Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous, etc._
 
-[libdbusmenu-qt](https://launchpad.net/libdbusmenu-qt) >= ???
-
-[strigi](https://projects.kde.org/projects/kdesupport/strigi) >= 0.6.3 ([here](https://github.com/fluxer/strigi) is alternative with some bugs fixed)
-
 _Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
 
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
 
-[Poppler](http://poppler.freedesktop.org/) >= ???
+[Poppler](https://github.com/fluxer/poppler) >= ???
+
+[Attica](https://github.com/fluxer/attica) >= ???
+
+[libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= ???
+
+[strigi](https://github.com/fluxer/strigi) >= 0.6.3
+
+[QCA](https://github.com/fluxer/qca) >= ???
+
+[PolkitQt4](https://github.com/fluxer/polkit-qt-1) >= ???
 
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
