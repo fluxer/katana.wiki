@@ -45,6 +45,10 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 [icoutils](https://www.nongnu.org/icoutils/) >= ???
 
+[ctags](https://ctags.io/) >= ???
+
+[cppcheck](http://cppcheck.sourceforge.net/) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= ???
 
