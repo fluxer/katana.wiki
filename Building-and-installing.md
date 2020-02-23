@@ -43,6 +43,8 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 [PCI Utilities](https://mj.ucw.cz/sw/pciutils/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
 
+[icoutils](https://www.nongnu.org/icoutils/) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= ???
 
