@@ -60,6 +60,8 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
 
+[BlueZ](http://www.bluez.org/) >= ???
+
 [Poppler](https://github.com/fluxer/poppler) >= ???
 
 [Attica](https://github.com/fluxer/attica) >= ???
