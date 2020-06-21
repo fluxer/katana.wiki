@@ -33,7 +33,7 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
  - xrdb >= ???
  - xsetroot >= ???
 
-[shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= ???
+[shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.60
 
 [media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
 
@@ -50,7 +50,7 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 [cppcheck](http://cppcheck.sourceforge.net/) >= ???
 
 ## Optional
-[MPV](https://mpv.io/) >= ???
+[MPV](https://mpv.io/) >= 0.23.0
 
 _For releases older than 4.19.0 [phonon](https://community.kde.org/Phonon) >= 4.7.0 is required instead of MPV_
 
