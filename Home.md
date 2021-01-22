@@ -52,6 +52,6 @@ And something for the eye:
 ![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-tinyx11.png)
 ![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-freebsd.png)
 
-**Note that the workload may vary from distribution to distribution and the way Katana and its dependencies were build, for an example debug builds tend to use more resources. The screenshots were taken on a custom setup not famous distribution in Virtualbox.**
+**Note that the workload may vary from distribution to distribution and the way Katana and its dependencies were build, for an example debug builds tend to use more resources. Some of the screenshots were taken on a custom setup not famous distribution in Virtualbox/QEMU.**
 
 **The TinyX11 build does not have a Window Manager because KWin requires XCB.**
