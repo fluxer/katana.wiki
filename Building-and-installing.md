@@ -100,3 +100,9 @@ If you decide to build from a stable release not via the script make sure you ch
 
 # Host setup
 The authentication for various actions such as date, time, etc. settings administraction required by D-Bus helpers requires a wheel group. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropariate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/apps/kauth`.
+
+The open files limit on FreeBSD, NetBSD, OpenBSD and DragonFly BSD is known to be low thus you may have to increase it to a more reasonable value such as 4096. To increase  it temporary use the following command:
+```
+ulimit -n 4096
+```
+Note that you have to do that prior to starting Katana Desktop Environment, i.e. in the parent Shell process. To increase it permanently or for specific applications look into the documentation of the platform you are using it on.
