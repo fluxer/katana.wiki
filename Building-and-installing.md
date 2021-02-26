@@ -21,7 +21,7 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [Flex](https://www.gnu.org/software/flex/) >= ???
 
-[Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.0
+[Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.2
 
 _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer supported._
 
