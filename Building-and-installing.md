@@ -32,6 +32,8 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
  - xrandr >= ???
  - xrdb >= ???
  - xsetroot >= ???
+ - setxkbmap >= ???
+ - xmodmap >= ???
 
 [shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.60
 
@@ -62,7 +64,7 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [BlueZ](http://www.bluez.org/) >= ???
 
-[Poppler](https://github.com/fluxer/poppler) >= ???
+[Poppler](https://github.com/fluxer/poppler) >= 0.28.0
 
 [Attica](https://github.com/fluxer/attica) >= ???
 
