@@ -39,6 +39,7 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
  - xsetroot >= ???
  - setxkbmap >= ???
  - xmodmap >= ???
+ - iceauth >= ???
 
 [shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.60
 
