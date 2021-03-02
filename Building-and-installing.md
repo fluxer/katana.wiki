@@ -6,6 +6,7 @@ In case you face a build failure, please be patient. From time to time changes (
 ## Status
 [![Build status](https://ci.appveyor.com/api/projects/status/lx1y5xk7npfq2e4h?svg=true)](https://ci.appveyor.com/project/fluxer/kdelibs)
 [![Build status](https://ci.appveyor.com/api/projects/status/swyonr64riia6wr9?svg=true)](https://ci.appveyor.com/project/fluxer/kde-baseapps)
+[![Build status](https://ci.appveyor.com/api/projects/status/wtmfmrecrntqgw9b?svg=true)](https://ci.appveyor.com/project/fluxer/kde-workspace)
 
 # Pre-build packages
 Packages for Debian 10 provided [here](https://github.com/fluxer/katana-debian), packages for Ubuntu 20.04 provided [here](https://github.com/fluxer/katana-ubuntu). Contributions welcome.
