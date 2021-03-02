@@ -3,6 +3,10 @@ Katana and KDE are not 100% compatible and installing Katana on system with KDE 
 
 In case you face a build failure, please be patient. From time to time changes (not only to this project) introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues).
 
+## Status
+[![Build status](https://ci.appveyor.com/api/projects/status/lx1y5xk7npfq2e4h?svg=true)](https://ci.appveyor.com/project/fluxer/kdelibs)
+[![Build status](https://ci.appveyor.com/api/projects/status/swyonr64riia6wr9?svg=true)](https://ci.appveyor.com/project/fluxer/kde-baseapps)
+
 # Pre-build packages
 Packages for Debian 10 provided [here](https://github.com/fluxer/katana-debian), packages for Ubuntu 20.04 provided [here](https://github.com/fluxer/katana-ubuntu). Contributions welcome.
 
