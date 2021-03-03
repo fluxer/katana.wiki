@@ -6,7 +6,7 @@
  - the screen locker should allow (optionally) to shutdown/reboot the system but only by the user who locked the session and if he is the only one logged in, maybe user switching too
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - rework cookies server and HTTP KIO slave
- - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that
+ - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that, also rewrite powerdevil
  - overhaul the system settings
  - make Lokalize open files in existing application instance
  - fix Plasma's independant widget option, regressions since the activities remove
