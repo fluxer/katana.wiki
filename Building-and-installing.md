@@ -61,8 +61,6 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
-_For releases older than 4.19.0 [phonon](https://community.kde.org/Phonon) >= 4.7.0 is required instead of MPV_
-
 _Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous, etc._
 
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
