@@ -65,8 +65,6 @@ _For releases older than 4.19.0 [phonon](https://community.kde.org/Phonon) >= 4.
 
 _Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous, etc._
 
-[udisks](http://www.freedesktop.org/wiki/Software/udisks/) or udisks2 ([here](https://github.com/fluxer/udisks) is alternative of udisks2 without dependency on Polkit/PolicyKit)
-
 [upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
 
 [BlueZ](http://www.bluez.org/) >= ???
@@ -82,8 +80,6 @@ _Building without MPV can significantly decrease the memory requirements but you
 _Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
 
 [QCA](https://github.com/fluxer/qca) >= ???
-
-[PolkitQt4](https://github.com/fluxer/polkit-qt-1) >= ???
 
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
