@@ -3,7 +3,7 @@
 **The list is going to be superseeded by [issues](https://github.com/fluxer/katana/issues) assigned to milestones so make sure you check those out**
 
 # General
- - the screen locker should allow (optionally) to shutdown/reboot the system but only by the user who locked the session and if he is the only one logged in, maybe user switching too
+ - implement shutdown/reboot from the screen locker but only if there is one logged in user
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - rework cookies server and HTTP KIO slave
  - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that, also rewrite powerdevil
