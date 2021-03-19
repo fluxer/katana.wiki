@@ -69,8 +69,6 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [Poppler](https://github.com/fluxer/poppler) >= 0.28.0
 
-[Attica](https://github.com/fluxer/attica) >= 0.1.4
-
 [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= 0.6.0
 
 [strigi](https://github.com/fluxer/strigi) >= 0.6.3
