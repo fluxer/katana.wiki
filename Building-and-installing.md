@@ -73,7 +73,7 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [strigi](https://github.com/fluxer/strigi) >= 0.6.3
 
-_Building without strigi can significantly boost file and directories access but you will not get extended metadata like images resolution in Dolphin tooltips for an example._
+_Building without strigi can significantly reduce file and directories access time but extended metadata, such as images resolution in Dolphin tooltips, will not be available._
 
 [QCA](https://github.com/fluxer/qca) >= ???
 
