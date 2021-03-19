@@ -75,8 +75,6 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 _Building without strigi can significantly reduce file and directories access time but extended metadata, such as images resolution in Dolphin tooltips, will not be available._
 
-[QCA](https://github.com/fluxer/qca) >= ???
-
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
 
