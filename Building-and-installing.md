@@ -34,6 +34,7 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
  - xrandr >= ???
  - xrdb >= ???
  - xsetroot >= ???
+ - xauth >= ???
  - setxkbmap >= ???
  - xmodmap >= ???
  - iceauth >= ???
