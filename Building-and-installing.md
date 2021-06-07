@@ -56,6 +56,28 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 [cppcheck](http://cppcheck.sourceforge.net/) >= ???
 
+[xdg-utils](https://freedesktop.org/wiki/Software/xdg-utils/) >= ???
+
+[Perl](https://www.perl.org/) >= ???
+
+[GDB](https://www.gnu.org/software/gdb/) >= ???
+
+[xterm](https://invisible-island.net/xterm/) >= ???
+
+[DejaVu Fonts](https://dejavu-fonts.github.io/) >= ???
+
+[DjVuLibre](http://djvu.sourceforge.net/) >= ???
+
+[iso-codes](https://salsa.debian.org/iso-codes-team/iso-codes) >= ???
+
+[FreeRDP](https://www.freerdp.com/) >= ???
+
+[gettext](https://www.gnu.org/software/gettext/) >= ???
+
+[rar](https://www.rarlab.com/) >= ???
+
+[unrar](https://www.rarlab.com/rar_add.htm) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
