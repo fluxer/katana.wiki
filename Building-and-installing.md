@@ -23,8 +23,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 ## Build-time
 [CMake](http://www.cmake.org/) >= 3.0.2
 
-[GNU Bison](https://www.gnu.org/software/bison/) >= ???
-
 [Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.2
 
 _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer supported._
@@ -40,13 +38,13 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
  - xmodmap >= ???
  - iceauth >= ???
 
-[shared-mime-info](http://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.60
+[shared-mime-info](https://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.60
 
-[media-player-info](http://cgit.freedesktop.org/media-player-info/) >= ???
+[media-player-info](https://cgit.freedesktop.org/media-player-info/) >= ???
 
-[tzdata](http://www.iana.org/time-zones) >= ???
+[tzdata](https://www.iana.org/time-zones) >= ???
 
-[Lm_sensors](http://www.lm-sensors.org/) >= ???
+[Lm_sensors](https://hwmon.wiki.kernel.org/lm_sensors) >= ???
 
 [PCI Utilities](https://mj.ucw.cz/sw/pciutils/) >= ??? (alternatively Busybox build with CONFIG_LSPCI and CONFIG_LSUSB)
 
@@ -83,7 +81,7 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 _Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous, etc._
 
-[upower](http://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
+[upower](https://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
 
 [BlueZ](http://www.bluez.org/) >= ???
 
