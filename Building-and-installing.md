@@ -119,8 +119,6 @@ If you decide to build from a stable release not via the script make sure you ch
 # Host setup
 The authentication for various actions such as date, time, etc. settings administraction required by D-Bus helpers requires a `wheel` group. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropariate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/apps/kauth`. System D-Bus daemon is also required, usually started by init system service.
 
-The file sharing feature requires `fileshare` group. This and some other file sharing options can be configured via `/etc/security/fileshare.conf`.
-
 The open files limit on FreeBSD, NetBSD, OpenBSD and DragonFly BSD is known to be low thus you may have to increase it to a more reasonable value such as 4096. To increase  it temporary use the following command:
 ```
 ulimit -n 4096
