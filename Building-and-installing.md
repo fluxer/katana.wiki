@@ -21,14 +21,14 @@ This list is incomplete and contains mostly required and optional but highly rec
 CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/master/cmake/modules) can give you a hint about what the project requires.
 
 ## Build-time
-[CMake](http://www.cmake.org/) >= 3.0.2
+[CMake](https://cmake.org/) >= 3.0.2
 
 [Qt4](http://qt-project.org/) >= 4.8.2 or [Katie](https://github.com/fluxer/katie) >= 4.9.2
 
 _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer supported._
 
 ## Runtime
-[X.Org](http://www.x.org/wiki/)
+[X.Org](https://www.x.org/wiki/)
  - xmessage >= ???
  - xprop >= ???
  - xrandr >= ???
