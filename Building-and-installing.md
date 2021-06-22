@@ -57,7 +57,9 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 [xdg-utils](https://freedesktop.org/wiki/Software/xdg-utils/) >= ???
 
-[Perl](https://www.perl.org/) >= ???
+[Libxml2](http://xmlsoft.org/) >= ???
+
+[Mtools](https://www.gnu.org/software/mtools/) >= ???
 
 [GDB](https://www.gnu.org/software/gdb/) >= ???
 
