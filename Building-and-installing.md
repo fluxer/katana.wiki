@@ -81,6 +81,8 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 [rzsz](https://ohse.de/uwe/software/lrzsz.html) >= ???
 
+[findutils](https://www.gnu.org/software/findutils/) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
