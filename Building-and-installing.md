@@ -16,7 +16,7 @@ Packages for Debian 10 provided [here](https://github.com/fluxer/katana-debian),
 In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
 
 # Requirements
-This list is incomplete and contains mostly required and optional but highly recommended dependencies, CMake will let you know about found and otherwise dependencies so make sure to review the output when building. If desired install them and retry the build process.
+This list is incomplete and contains mostly runtime dependencies which may not be obvious, CMake will let you know about found and otherwise dependencies so make sure to review the output when building. If desired install them and retry the build process.
 
 CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/master/cmake/modules) can give you a hint about what the project requires.
 
@@ -120,7 +120,7 @@ cd katana
 ./build.sh
 ```
 
-If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and we discourage its usage.
+If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and its usage is discouraged.
 
 # Host setup
 The authentication for various actions such as date, time, etc. settings administraction required by D-Bus helpers requires a `wheel` group. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropariate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/apps/kauth`. System D-Bus daemon is also required, usually started by init system service.
