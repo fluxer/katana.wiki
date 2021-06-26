@@ -59,6 +59,8 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 [Libxml2](http://xmlsoft.org/) >= ???
 
+[xsltproc](http://xmlsoft.org/xslt/) >= ???
+
 [Mtools](https://www.gnu.org/software/mtools/) >= ???
 
 [GDB](https://www.gnu.org/software/gdb/) >= ???
