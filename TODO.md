@@ -6,7 +6,6 @@
  - implement shutdown/reboot from the screen locker but only if there is one logged in user
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - rework cookies server and HTTP KIO slave
- - use other means to hibernate/suspend as upower newer than v9.23 depends on systemd for that, also rewrite powerdevil
  - overhaul the system settings
  - make Lokalize open files in existing application instance
  - fix Plasma's independant widget option, regressions since the activities remove
