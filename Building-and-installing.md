@@ -90,7 +90,7 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 _Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous, etc._
 
-[upower](https://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit, also see [TODO](https://github.com/fluxer/katana/wiki/TODO))
+[upower](https://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit)
 
 [BlueZ](http://www.bluez.org/) >= ???
 
