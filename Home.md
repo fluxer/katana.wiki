@@ -47,11 +47,9 @@ SUM:                                 14327         393754         489150        
 ```
 
 And something for the eye:
-![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-i686.png)
-![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-x86-64.png)
-![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-tinyx11.png)
-![](https://raw.githubusercontent.com/fluxer/katana/master/katana-usage-freebsd.png)
+![](https://raw.githubusercontent.com/fluxer/katana/master/screenshots/katana-usage-x86-64.png)
+![](https://raw.githubusercontent.com/fluxer/katana/master/screenshots/katana-usage-tinyx11.png)
+![](https://raw.githubusercontent.com/fluxer/katana/master/screenshots/katana-usage-freebsd.png)
+![](https://raw.githubusercontent.com/fluxer/katana/master/screenshots/prototype-media-preview-in-file-dialog.png)
 
-**Note that the workload may vary from distribution to distribution and the way Katana and its dependencies were build, for an example debug builds tend to use more resources. Some of the screenshots were taken on a custom setup not famous distribution in Virtualbox/QEMU.**
-
-**The TinyX11 build does not have a Window Manager because KWin requires XCB.**
+More in the [screenshots](https://github.com/fluxer/katana/tree/master/screenshots) directory of the repository.
