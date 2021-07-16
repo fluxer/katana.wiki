@@ -8,7 +8,6 @@
  - rework cookies server and HTTP KIO slave
  - overhaul the system settings
  - make Lokalize open files in existing application instance
- - fix Plasma's independant widget option, regressions since the activities remove
  - port [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which is using Qt3 code, source is in [kde-playground](https://github.com/fluxer/kde-playground) repository
  - document API that is not documented
  - overall polishement and completeness
