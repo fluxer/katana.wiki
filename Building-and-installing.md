@@ -87,6 +87,8 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 [ghostscript](https://www.ghostscript.com/) >= ???
 
+[cryptsetup][(https://gitlab.com/cryptsetup/cryptsetup) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
