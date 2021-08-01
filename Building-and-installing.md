@@ -39,7 +39,7 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
  - xmodmap >= ???
  - iceauth >= ???
 
-[shared-mime-info](https://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.60
+[shared-mime-info](https://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.70
 
 [media-player-info](https://cgit.freedesktop.org/media-player-info/) >= ???
 
@@ -102,7 +102,7 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= 0.6.0
 
-[strigi](https://github.com/fluxer/strigi) >= 0.6.3
+[strigi](https://github.com/fluxer/strigi) >= 0.9
 
 _Building without strigi can significantly reduce file and directories access time but extended metadata, such as images resolution in Dolphin tooltips, will not be available._
 
