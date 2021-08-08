@@ -89,6 +89,8 @@ _As of version 4.20.0 (to be released), Katie is required and Qt4 is no longer s
 
 [cryptsetup](https://gitlab.com/cryptsetup/cryptsetup) >= ???
 
+[QEMU](https://www.qemu.org/) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
