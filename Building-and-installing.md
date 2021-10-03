@@ -73,8 +73,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [FreeRDP](https://www.freerdp.com/) >= ???
 
-[gettext](https://www.gnu.org/software/gettext/) >= ???
-
 [rar](https://www.rarlab.com/) >= ???
 
 [unrar](https://www.rarlab.com/rar_add.htm) >= ???
