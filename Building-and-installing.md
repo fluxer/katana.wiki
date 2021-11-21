@@ -77,7 +77,7 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [unrar](https://www.rarlab.com/rar_add.htm) >= ???
 
-[rzsz](https://ohse.de/uwe/software/lrzsz.html) >= ???
+[lrzsz](https://ohse.de/uwe/software/lrzsz.html) >= ???
 
 [findutils](https://www.gnu.org/software/findutils/) >= ???
 
