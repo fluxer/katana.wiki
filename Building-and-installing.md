@@ -87,6 +87,8 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [QEMU](https://www.qemu.org/) >= ???
 
+[fortune](https://www.ibiblio.org/pub/linux/games/amusements/fortune/) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
