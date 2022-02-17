@@ -119,7 +119,7 @@ Some Operating Systems, such as the hardened Gentoo musl flavour, are a bit rest
 
 If you want to build things fast at the cost of slight runtime performance hit then you can set `CMAKE_BUILD_TYPE` to `MinSizeRel`. This will tell the compiler not to optimize for performance and reduce the build time a lot. Use of [Ninja](https://ninja-build.org/) is likely to help in this matter too.
 
-# Building and installing components
+# Building and installing sub-projects
 ```
 git clone --depth=1 https://github.com/fluxer/katana
 cd katana
