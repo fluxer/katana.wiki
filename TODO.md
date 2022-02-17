@@ -1,5 +1,3 @@
-**Unless otherwise stated some issues are not regressions in the fork and apply to the stock KDE too**
-
 **The list is going to be superseeded by [issues](https://github.com/fluxer/katana/issues) assigned to milestones so make sure you check those out**
 
 # General
