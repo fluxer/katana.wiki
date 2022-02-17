@@ -6,7 +6,6 @@
  - implement shutdown/reboot from the screen locker but only if there is one logged in user
  - get rid of KLimitedIODevice, patch: https://gist.github.com/fluxer/3b771b163a6f55b6dd7d (needs testing)
  - overhaul the system settings
- - make Lokalize open files in existing application instance
  - port [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which is using Qt3 code, source is in [kde-playground](https://github.com/fluxer/kde-playground) repository
  - document API that is not documented
  - overall polishement and completeness
