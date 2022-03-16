@@ -1,5 +1,8 @@
 Welcome to the Katana wiki!
 
+Something for the interested:
+[Katana Desktop - Light & Fast and on FreeBSD!](https://www.youtube.com/watch?v=nPbd-7BkDDg) by [RoboNuggie](https://www.youtube.com/channel/UCxwcmRAmBRzZMNS37dCgmHA)
+
 Something for the mind:
 ```
 ---------------------------------------------------------------------------------------
