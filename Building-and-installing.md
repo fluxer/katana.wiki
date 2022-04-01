@@ -63,8 +63,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [GDB](https://www.gnu.org/software/gdb/) >= ???
 
-[xterm](https://invisible-island.net/xterm/) >= ???
-
 [DejaVu Fonts](https://dejavu-fonts.github.io/) >= ???
 
 [DjVuLibre](http://djvu.sourceforge.net/) >= ???
