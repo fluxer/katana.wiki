@@ -135,7 +135,7 @@ ulimit -n 4096
 ```
 Note that you have to do that prior to starting Katana Desktop Environment, i.e. in the parent Shell process. To increase it permanently or for specific applications look into the documentation of the platform you are using it on.
 
-[Pluggable Authentication Modules](https://en.wikipedia.org/wiki/Linux_PAM) (PAM) may or may not require additional files for KDM and the screen locker to function properly. Read the [README.pamd](https://raw.githubusercontent.com/fluxer/kde-workspace/master/README.pam) file distributed with kde-workspace to learn what you may have to do in case KDM and the screen locker do not work for you out-of-the-box.
+[Pluggable Authentication Modules](https://en.wikipedia.org/wiki/Linux_PAM) (PAM) may or may not require additional files for the screen locker to function properly. Read the [README.pamd](https://raw.githubusercontent.com/fluxer/kde-workspace/master/README.pam) file distributed with kde-workspace to learn what you may have to do in case the screen locker do not work for you out-of-the-box.
 
 Some services, such as [UPower](https://upower.freedesktop.org/) and [ConsoleKit2](https://github.com/ConsoleKit2/ConsoleKit2) which are used for power management, require the system [D-Bus](https://www.freedesktop.org/wiki/Software/dbus/) daemon to be running. Again, refer to your platform documentation for that.
 
