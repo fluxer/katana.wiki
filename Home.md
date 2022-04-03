@@ -1,52 +1,50 @@
 Welcome to the Katana wiki!
 
 Something for the interested:
-[Katana Desktop - Light & Fast and on FreeBSD!](https://www.youtube.com/watch?v=nPbd-7BkDDg) by [RoboNuggie](https://www.youtube.com/channel/UCxwcmRAmBRzZMNS37dCgmHA)
+[Katana Desktop - Light & Fast and on FreeBSD!](https://www.youtube.com/watch?v=nPbd-7BkDDg)
 
 Something for the mind:
 ```
----------------------------------------------------------------------------------------
-Language                             files          blank        comment           code
----------------------------------------------------------------------------------------
-C++                                   4781         230600         171871        1041406
-C/C++ Header                          4863          99073         242238         266704
-XML                                    595           9716           5484         224188
-Qt                                     491             29              0          99864
-C                                      128           8170           6869          47641
-CMake                                 1024           6912           3278          27164
-SVG                                     73              6             73          25066
-JavaScript                             520           3203           7507          19024
-QML                                    166           2644           5310          17163
-diff                                    46            396           2947           6285
-Windows Resource File                   91            199              0           3647
-Windows Module Definition                1            219              0           2412
-Bourne Shell                           367            145            199           1654
-Perl                                     6            246            200           1591
-Logos                                    2            248              4           1242
-HTML                                     7             91             27            827
-XSD                                      2            103             28            549
-Assembly                                 1             99            167            529
-CSS                                      9             82             63            457
-DTD                                      3             92            361            411
-Python                                   6             51             46            288
-XSLT                                     4             61            122            237
-lex                                      2             49              3            230
-yacc                                     2             49              2            214
-JSON                                    11              0              0            195
-YAML                                     6             68             60            171
-PO File                                  2             30             40             81
-TeX                                      1             28              1             75
-Ruby                                     3             19             21             61
-Markdown                                 3             28              0             52
-INI                                      2              2              1             46
-awk                                      1              6              6             26
-Bourne Again Shell                       1              1             22             19
-Qt Project                               2              1              0             15
-make                                     2              7              0             14
-ProGuard                                 1              2              4              4
----------------------------------------------------------------------------------------
-SUM:                                 13225         362675         446954        1789552
----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------
+Language                         files          blank        comment           code
+-----------------------------------------------------------------------------------
+C++                               4090         195504         147441         892269
+C/C++ Header                      4044          83361         210978         243062
+XML                                462           9317           5059         218182
+Qt                                 389             13              0          81062
+C                                   96           7079           5895          36648
+CMake                              878           5878           2898          23226
+SVG                                 69              6             69          22034
+QML                                153           2490           5072          16032
+Windows Resource File               77            152              0           2751
+Bourne Shell                       343            135            199           1559
+JavaScript                          21            177            454           1296
+Logos                                2            248              4           1242
+Perl                                 5            179            169            785
+XSD                                  2            103             28            549
+Assembly                             1             99            167            529
+HTML                                 5             43             18            487
+CSS                                  7             64             48            368
+DTD                                  2             90            347            309
+Python                               5             51             48            284
+Markdown                             5            130              0            269
+XSLT                                 4             61            122            237
+lex                                  2             49              3            230
+yacc                                 2             49              2            214
+JSON                                11              0              0            195
+YAML                                 6             68             60            169
+diff                                 8              7            101            100
+PO File                              2             30             40             81
+TeX                                  1             28              1             75
+INI                                  1              2              1             43
+awk                                  1              6              6             26
+Bourne Again Shell                   1              1             22             19
+Qt Project                           2              1              0             15
+make                                 2              7              0             14
+ProGuard                             1              2              4              4
+-----------------------------------------------------------------------------------
+SUM:                             10700         305430         379256        1544365
+-----------------------------------------------------------------------------------
 ```
 
 And something for the eye:
