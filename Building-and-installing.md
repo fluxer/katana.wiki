@@ -94,8 +94,6 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [upower](https://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit)
 
-[BlueZ](http://www.bluez.org/) >= ???
-
 [Poppler](https://github.com/fluxer/poppler) >= 0.28.0
 
 [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= 0.6.0
