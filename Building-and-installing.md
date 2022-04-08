@@ -87,6 +87,8 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [fortune](https://www.ibiblio.org/pub/linux/games/amusements/fortune/) >= ???
 
+[TeX Live](https://www.tug.org/texlive/) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
