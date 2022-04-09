@@ -89,6 +89,8 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [TeX Live](https://www.tug.org/texlive/) >= ???
 
+[USB Vendor/Device IDs Database](http://www.linux-usb.org/) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
