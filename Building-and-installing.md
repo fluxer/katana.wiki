@@ -91,6 +91,8 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [USB Vendor/Device IDs Database](http://www.linux-usb.org/) >= ???
 
+[libqrencode](https://fukuchi.org/works/qrencode/index.html.en) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
