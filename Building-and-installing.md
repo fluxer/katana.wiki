@@ -131,15 +131,13 @@ cd katana
 If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and its usage is discouraged.
 
 # Host setup
-The authentication for various actions such as date, time, etc. settings administraction required by D-Bus helpers requires a `wheel` group. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropariate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/apps/kauth`. System D-Bus daemon is also required, usually started by init system service.
+The authentication for various actions such as date, time, etc. settings administration required by D-Bus helpers requires a `wheel` group. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropriate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/apps/kauth`. System D-Bus daemon is also required, usually started by init system service.
 
 The open files limit on FreeBSD, NetBSD, OpenBSD and DragonFly BSD is known to be low thus you may have to increase it to a more reasonable value such as 4096. To increase  it temporary use the following command:
 ```
 ulimit -n 4096
 ```
 Note that you have to do that prior to starting Katana Desktop Environment, i.e. in the parent Shell process. To increase it permanently or for specific applications look into the documentation of the platform you are using it on.
-
-[Pluggable Authentication Modules](https://en.wikipedia.org/wiki/Linux_PAM) (PAM) may or may not require additional files for the screen locker to function properly. Read the [README.pamd](https://raw.githubusercontent.com/fluxer/kde-workspace/master/README.pam) file distributed with kde-workspace to learn what you may have to do in case the screen locker do not work for you out-of-the-box.
 
 Some services, such as [UPower](https://upower.freedesktop.org/) and [ConsoleKit2](https://github.com/ConsoleKit2/ConsoleKit2) which are used for power management, require the system [D-Bus](https://www.freedesktop.org/wiki/Software/dbus/) daemon to be running. Again, refer to your platform documentation for that.
 
