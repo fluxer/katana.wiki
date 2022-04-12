@@ -15,6 +15,8 @@ Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian),
 # Package files
 In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
 
+Note that Katana is packaged in such a way that all optional and recommended dependencies will be installed, if possible.
+
 # Requirements
 This list is incomplete and contains mostly runtime dependencies which may not be obvious, CMake will let you know about found and otherwise dependencies so make sure to review the output when building. If desired install them and retry the build process.
 
