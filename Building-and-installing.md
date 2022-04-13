@@ -15,7 +15,7 @@ Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian),
 # Package files
 In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
 
-Note that Katana is packaged in such a way that all optional and recommended dependencies will be installed, if possible. The screen saver for example optionally depends on [XScreenSaver](https://www.jwz.org/xscreensaver/) but will function without it, the [spec](https://people.freedesktop.org/~hadess/idle-inhibition-spec/re01.html) does not mention any functionality other than inhibition which is implemented via the power manager. Ofcourse deviations from the spec have been made but for compatibility the screen saver implements the locker interface too.
+Note that Katana is packaged in such a way that all optional and recommended dependencies will be installed, if possible. The screen saver for example optionally depends on [XScreenSaver](https://www.jwz.org/xscreensaver/) but will function without it, the [spec](https://people.freedesktop.org/~hadess/idle-inhibition-spec/re01.html) does not mention any functionality other than inhibition which is done via the power manager. Ofcourse deviations from the spec have been made but for compatibility the screen saver implements the locker interface too.
 
 # Requirements
 This list is incomplete and contains mostly runtime dependencies which may not be obvious, CMake will let you know about found and otherwise dependencies so make sure to review the output when building. If desired install them and retry the build process.
