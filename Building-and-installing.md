@@ -106,9 +106,9 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= 0.6.0
 
-[Libextractor](https://www.gnu.org/software/libextractor/) >= ???, versions prior to 4.21.0 (to be released) require [strigi](https://github.com/fluxer/strigi) >= 0.9
+versions prior to 4.21.0 (to be released) require [strigi](https://github.com/fluxer/strigi) >= 0.9
 
-_Building without strigi or libextractor can significantly reduce file and directories access time but extended metadata, such as images resolution in Dolphin tooltips, will not be available._
+_Building without strigi can significantly reduce file and directories access time but extended metadata, such as images resolution in Dolphin tooltips, will not be available._
 
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
