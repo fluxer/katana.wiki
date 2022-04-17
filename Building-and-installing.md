@@ -102,11 +102,11 @@ _Building without MPV can significantly decrease the memory requirements but you
 
 [upower](https://upower.freedesktop.org/) >= ??? ([here](https://github.com/fluxer/upower) is alternative of upower without dependency on Polkit/PolicyKit)
 
-[Poppler](https://github.com/fluxer/poppler) >= 0.28.0
-
 [libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= 0.6.0
 
 versions prior to 4.21.0 (to be released) require [strigi](https://github.com/fluxer/strigi) >= 0.9
+
+versions prior to 4.21.0 (to be released) require [Poppler](https://github.com/fluxer/poppler) >= 0.28.0
 
 _Building without strigi can significantly reduce file and directories access time but metadata, such as images resolution, will not be available in Dolphin tooltips for example._
 
