@@ -2,7 +2,7 @@
 Katana and KDE are not 100% compatible and installing Katana on system with KDE installed will most likely wreck havoc!
 
 In case you face a build failure, please be patient. From time to time changes (not only to this project) introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues).
-u
+
 ## Status
 [![Build status](https://ci.appveyor.com/api/projects/status/lx1y5xk7npfq2e4h?svg=true)](https://ci.appveyor.com/project/fluxer/kdelibs)
 [![Build status](https://ci.appveyor.com/api/projects/status/swyonr64riia6wr9?svg=true)](https://ci.appveyor.com/project/fluxer/kde-baseapps)
