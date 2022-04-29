@@ -91,8 +91,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [TeX Live](https://www.tug.org/texlive/) >= ???
 
-[USB Vendor/Device IDs Database](http://www.linux-usb.org/) >= ???
-
 [libqrencode](https://fukuchi.org/works/qrencode/index.html.en) >= ???
 
 ## Optional
