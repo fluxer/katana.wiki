@@ -93,6 +93,8 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [libqrencode](https://fukuchi.org/works/qrencode/index.html.en) >= ???
 
+[systemd](https://www.freedesktop.org/wiki/Software/systemd/) >= ??? (alternatively [ConsoleKit2](https://github.com/ConsoleKit2/ConsoleKit2))
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
