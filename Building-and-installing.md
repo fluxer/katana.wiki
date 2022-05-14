@@ -5,7 +5,6 @@ In case you face a build failure, please be patient. From time to time changes (
 
 ## Status
 [![Build status](https://ci.appveyor.com/api/projects/status/lx1y5xk7npfq2e4h?svg=true)](https://ci.appveyor.com/project/fluxer/kdelibs)
-[![Build status](https://ci.appveyor.com/api/projects/status/swyonr64riia6wr9?svg=true)](https://ci.appveyor.com/project/fluxer/kde-baseapps)
 [![Build status](https://ci.appveyor.com/api/projects/status/wtmfmrecrntqgw9b?svg=true)](https://ci.appveyor.com/project/fluxer/kde-workspace)
 [![Build status](https://ci.appveyor.com/api/projects/status/dkmq0pb9cgaq2uci?svg=true)](https://ci.appveyor.com/project/fluxer/kde-extraapps)
 
@@ -105,7 +104,7 @@ _Building without MPV can significantly decrease the memory requirements but you
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
 
-* Everything that will look for kdelibs (e.g. kde-baseapps, kde-workspace, etc.) must be aware of the prefix. The CMake bundled KDE4 module looks for /opt/kde4 and in addition what is set via `KDEDIRS` environmental variable. That means that if you do not build with prefix that is /opt/kde4 you will have to export `KDEDIRS` to the prefix you set during build configuration.
+* Everything that will look for kdelibs (e.g. kde-workspace, kde-extraapps, etc.) must be aware of the prefix. The CMake bundled KDE4 module looks for /opt/kde4 and in addition what is set via `KDEDIRS` environmental variable. That means that if you do not build with prefix that is /opt/kde4 you will have to export `KDEDIRS` to the prefix you set during build configuration.
 
 * Post installation you will have to ensure that the libraries installed can be found during runtime. This can be done via custom config in _/etc/ld.so.conf.d/_ or via `LD_LIBRARY_PATH` (if supported, musl and uClibc may not). If you do not ensure this `kde4-config` may be considered as not found and any software depending on kdelibs will fail to configure properly during build.
 
