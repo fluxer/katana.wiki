@@ -38,7 +38,7 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
  - xmodmap >= ???
  - iceauth >= ???
 
-[shared-mime-info](https://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.70
+[shared-mime-info](https://freedesktop.org/wiki/Software/shared-mime-info/) >= 0.91
 
 [media-player-info](https://cgit.freedesktop.org/media-player-info/) >= ???
 
