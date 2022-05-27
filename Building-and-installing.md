@@ -9,7 +9,7 @@ In case you face a build failure, please be patient. From time to time changes (
 [![Build status](https://ci.appveyor.com/api/projects/status/dkmq0pb9cgaq2uci?svg=true)](https://ci.appveyor.com/project/fluxer/kde-extraapps)
 
 # Pre-build packages
-Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for Ubuntu 20.04 provided [here](https://github.com/fluxer/katana-ubuntu), packages for FreeBSD 13.0 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
+Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for Ubuntu 20.04 provided [here](https://github.com/fluxer/katana-ubuntu), packages for FreeBSD 13.1 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
 
 # Package files
 In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
