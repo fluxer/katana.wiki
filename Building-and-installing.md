@@ -51,8 +51,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [xdg-utils](https://freedesktop.org/wiki/Software/xdg-utils/) >= ???
 
-[xsltproc](http://xmlsoft.org/xslt/) >= ???
-
 [Mtools](https://www.gnu.org/software/mtools/) >= ???
 
 [GDB](https://www.gnu.org/software/gdb/) >= ??? (alternatively [LLDB](https://lldb.llvm.org/))
@@ -70,8 +68,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 [unrar](https://www.rarlab.com/rar_add.htm) >= ???
 
 [lrzsz](https://ohse.de/uwe/software/lrzsz.html) >= ???
-
-[findutils](https://www.gnu.org/software/findutils/) >= ???
 
 [ghostscript](https://www.ghostscript.com/) >= ???
 
