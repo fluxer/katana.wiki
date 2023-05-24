@@ -123,6 +123,3 @@ ulimit -n 4096
 Note that you have to do that prior to starting Katana Desktop Environment, i.e. in the parent Shell process. To increase it permanently or for specific applications look into the documentation of the platform you are using it on.
 
 Some services, such as [ConsoleKit2](https://github.com/ConsoleKit2/ConsoleKit2) which is used for power management, require the system [D-Bus](https://www.freedesktop.org/wiki/Software/dbus/) daemon to be running. The daemon is usually started by init system service. Again, refer to your platform documentation for that.
-
-# Other things to note
-On [OpenIndiana](https://www.openindiana.org/) the `LD_BIND_NOW` override in [startkde](https://github.com/fluxer/kde-workspace/blob/master/startkde.cmake) script may cause `kdeinit4` to core dump, removing it should solve the problem.
