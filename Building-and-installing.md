@@ -70,13 +70,9 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [lrzsz](https://ohse.de/uwe/software/lrzsz.html) >= ???
 
-[ghostscript](https://www.ghostscript.com/) >= ???
-
 [cryptsetup](https://gitlab.com/cryptsetup/cryptsetup) >= ???
 
 [QEMU](https://www.qemu.org/) >= ???
-
-[XScreenSaver](https://www.jwz.org/xscreensaver/) >= ???
 
 [TeX Live](https://www.tug.org/texlive/) >= ???
 
