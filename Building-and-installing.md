@@ -4,7 +4,7 @@ Katana and KDE are not 100% compatible and installing Katana on system with KDE 
 In case you face a build failure, please be patient. From time to time changes (not only to this project) introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues).
 
 # Pre-build packages
-Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for FreeBSD 13.2 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
+Packages for Debian 11 provided [here](https://github.com/fluxer/katana-debian), packages for FreeBSD 13.1 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
 
 # Package files
 In the main repo you can find [packaging](https://github.com/fluxer/katana/tree/master/packaging/) directory which holds files that can be used to create binary packages for some distributions. Feel free to make pull requests with packages files for your favourite distro.
