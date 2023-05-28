@@ -85,7 +85,7 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 _Building without MPV can significantly decrease the memory requirements but you will not get sound notifications, media files previous, etc._
 
-[libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= 0.6.0
+[libdbusmenu-qt](https://github.com/fluxer/libdbusmenu-qt) >= 0.6.0 (only for releases prior 4.23.0)
 
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
