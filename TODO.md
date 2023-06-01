@@ -2,10 +2,4 @@
 
 # General
  - port [KFileReplace](https://www.kde.org/applications/utilities/kfilereplace/) which is using Qt3 code, source is in [kde-playground](https://github.com/fluxer/kde-playground) repository
- - document API that is not documented
- - overall polishment and completeness
-    - ensure all widgets have "what's this?" extended tooltip
-    - complete translations
-    - set icons for actions and buttons where missing
-    - make the UIs layout consistent, especially in the system settings
-    - ...
+ 
