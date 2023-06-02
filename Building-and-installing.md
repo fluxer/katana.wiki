@@ -64,10 +64,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [FreeRDP](https://www.freerdp.com/) >= ???
 
-[rar](https://www.rarlab.com/) >= ???
-
-[unrar](https://www.rarlab.com/rar_add.htm) >= ???
-
 [lrzsz](https://ohse.de/uwe/software/lrzsz.html) >= ???
 
 [cryptsetup](https://gitlab.com/cryptsetup/cryptsetup) >= ???
