@@ -86,13 +86,13 @@ _Building without MPV can significantly decrease the memory requirements but you
 # A word of advise
 When building with non-standard prefix (e.g. /opt/kde4) you must have the following things in mind:
 
-* Everything that will look for kdelibs (e.g. kde-workspace, kde-extraapps, etc.) must be aware of the prefix. The CMake bundled KDE4 module looks for /opt/kde4 and in addition what is set via `KDEDIRS` environmental variable. That means that if you do not build with prefix that is /opt/kde4 you will have to export `KDEDIRS` to the prefix you set during build configuration.
+* Everything that will look for kdelibs (e.g. kde-workspace, kde-extraapps, etc.) must be aware of the prefix. For CMake to be able to find the KDELibs4 config `KDELibs4_DIR` must be exported. For example, if kdelibs is installed with /opt/kde4 as prefix `KDELibs4_Dir` has to point to /opt/kde4/share/cmake.
 
-* Post installation you will have to ensure that the libraries installed can be found during runtime. This can be done via custom config in _/etc/ld.so.conf.d/_ or via `LD_LIBRARY_PATH` (if supported, musl and uClibc may not). If you do not ensure this `kde4-config` may be considered as not found and any software depending on kdelibs will fail to configure properly during build.
+* Post installation you will have to ensure that the libraries installed can be found during runtime. This can be done via custom config in _/etc/ld.so.conf.d/_ or via `LD_LIBRARY_PATH` (if supported, musl and uClibc may not).
 
-* Ensure that binaries can be found either via `PATH` override or symlinks (not recommended). This is again to ensure that `kde4-config` can be found during build configuration.
+* Ensure that binaries can be found either via `PATH` override or symlinks (not recommended). While internally installed programs, such as `kde4-config`, will be found other programs, such as `xdg-open`, will be unaware of them if they are not in `PATH`.
 
-Some Operating Systems, such as the hardened Gentoo musl flavour, are a bit restrictive and all of the notes are very host dependent. You can read and get an idea how this can be achieved from [Beyond Linux From Scratch](http://www.linuxfromscratch.org/blfs/view/stable/kde/kf5-intro.html). While such installation is supported you really should consider normal installation when you know that it will not conflict with KDE4 or KDE5.
+Some Operating Systems, such as the hardened Gentoo musl flavour, are a bit restrictive and all of the notes are very host dependent. You can read and get an idea how this can be achieved from [Beyond Linux From Scratch](https://www.linuxfromscratch.org/blfs/view/stable/kde/kf5-intro.html). While such installation is supported you really should consider normal installation when you know that it will not conflict with KDE4 or KDE5.
 
 If you want to build things fast at the cost of slight runtime performance hit then you can set `CMAKE_BUILD_TYPE` to `MinSizeRel`. This will tell the compiler not to optimize for performance and reduce the build time a lot. Use of [Ninja](https://ninja-build.org/) is likely to help in this matter too.
 
@@ -106,7 +106,7 @@ cd katana
 If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and its usage is discouraged.
 
 # Host setup
-The authentication for various settings administration such as date, time, etc. requires a `wheel` group. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropriate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/apps/kauth`.
+The authentication for various administration tasks such as system clock change requires a `wheel` group. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropriate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/kauth`.
 
 The open files limit on FreeBSD, NetBSD, OpenBSD and DragonFly BSD is known to be low thus you may have to increase it to a more reasonable value such as 4096. To increase  it temporary use the following command:
 ```
