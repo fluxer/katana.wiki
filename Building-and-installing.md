@@ -76,6 +76,8 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [systemd](https://www.freedesktop.org/wiki/Software/systemd/) >= ??? (alternatively [ConsoleKit2](https://github.com/ConsoleKit2/ConsoleKit2))
 
+[NetworkManager](https://networkmanager.dev/) >= ??? (alternatively [connman](https://01.org/connman) or [systemd](https://www.freedesktop.org/wiki/Software/systemd/))
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
