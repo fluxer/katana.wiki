@@ -108,7 +108,7 @@ cd katana
 If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and its usage is discouraged.
 
 # Host setup
-The authentication for various administration tasks such as system clock change requires a `wheel` group. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropriate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/kauth`.
+Releases prior v4.23 require `wheel` group for the authentication for various administration tasks such as system clock change. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropriate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/kauth`.
 
 The open files limit on FreeBSD, NetBSD, OpenBSD and DragonFly BSD is known to be low thus you may have to increase it to a more reasonable value such as 4096. To increase  it temporary use the following command:
 ```
