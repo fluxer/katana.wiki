@@ -52,8 +52,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [xdg-utils](https://freedesktop.org/wiki/Software/xdg-utils/) >= ???
 
-[Mtools](https://www.gnu.org/software/mtools/) >= ???
-
 [GDB](https://www.gnu.org/software/gdb/) >= ??? (alternatively [LLDB](https://lldb.llvm.org/))
 
 [DejaVu Fonts](https://dejavu-fonts.github.io/) >= ???
