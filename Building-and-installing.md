@@ -108,7 +108,7 @@ If you decide to build from a stable release not via the script make sure you ch
 Also the latest source code is not hosted here, repositories are synced once a few days.
 
 # Host setup
-Releases prior v4.23 require `wheel` group for the authentication for various administration tasks such as system clock change. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropriate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/kauth`.
+Releases prior v4.23 require `wheel` group for the authorization of various administration tasks such as system clock change. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropriate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/kauth`.
 
 The open files limit on FreeBSD, NetBSD, OpenBSD and DragonFly BSD is known to be low thus you may have to increase it to a more reasonable value such as 4096. To increase  it temporary use the following command:
 ```
