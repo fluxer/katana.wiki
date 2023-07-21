@@ -105,6 +105,8 @@ cd katana
 
 If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and its usage is discouraged.
 
+Also the latest source code is not hosted here, repositories are synced once a few days.
+
 # Host setup
 Releases prior v4.23 require `wheel` group for the authentication for various administration tasks such as system clock change. Refer to your distribution documentation, e.g. [https://wiki.debian.org/WHEEL/PAM](https://wiki.debian.org/WHEEL/PAM) for Debian. Alternatively you can change the appropriate files post installation, that includes `dbus_policy.stub` and `dbus_service.stub` usually installed in `/usr/share/kauth`.
 
