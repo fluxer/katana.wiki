@@ -3,6 +3,12 @@ Katana and KDE are not 100% compatible and installing Katana on system with KDE 
 
 In case you face a build failure, please be patient. From time to time changes (not only to this project) introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues) but mind that sometimes it [lies elsewhere](https://github.com/fluxer/kdelibs/commit/06a5f5ff90d1b8a95e7f0e12208123d3a853ccd3), more often than you think.
 
+# Mirrors
+The project is currently mirrored at:
+* https://osdn.net/projects/kde
+* https://bitbucket.org/smil3y/workspace/projects/KATANA
+* https://github.com/fluxer/katana
+
 # Pre-build packages
 Packages for Debian 12 provided [here](https://github.com/fluxer/katana-debian), packages for FreeBSD 13.2 provided [here](https://github.com/fluxer/katana-freebsd). Contributions welcome.
 
