@@ -1,7 +1,7 @@
 # Warning
 Katana and KDE are not 100% compatible and installing Katana on system with KDE installed will most likely wreck havoc!
 
-In case you face a build failure, please be patient. From time to time changes (not only to this project) introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues) but mind that sometimes it [lies elsewhere](https://github.com/fluxer/kdelibs/commit/06a5f5ff90d1b8a95e7f0e12208123d3a853ccd3), more often than you think.
+In case you face a build failure, please be patient. From time to time changes (not only to this project) introduce regressions which we may take care of in a few days as this is not a small project and it takes a good amount of time and effort to maintain it. Feel free to [open an issue](https://github.com/fluxer/katana/issues) but mind that sometimes it [lies elsewhere](https://github.com/fluxer/kdelibs/commit/06a5f5ff90d1b8a95e7f0e12208123d3a853ccd3), more often than you think and [root deep](https://github.com/fluxer/strcmp).
 
 # Mirrors
 The project is currently hosted on multiple sites, when online services fail to deliver check the mirrors:
