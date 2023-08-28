@@ -25,7 +25,7 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 ## Build-time
 [CMake](https://cmake.org/) >= 3.0.2
 
-[Katie](https://github.com/fluxer/katie) >= 4.13.0
+[Katie](https://github.com/fluxer/katie) >= 4.14.0
 
 ## Runtime
 [X.Org](https://www.x.org/wiki/)
