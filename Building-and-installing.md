@@ -36,7 +36,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
  - xsetroot >= ???
  - xauth >= ???
  - setxkbmap >= ???
- - xmodmap >= ???
  - iceauth >= ???
  - xkill >= ???
 
