@@ -61,8 +61,6 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [DjVuLibre](http://djvu.sourceforge.net/) >= ???
 
-[iso-codes](https://salsa.debian.org/iso-codes-team/iso-codes) >= ???
-
 [FreeRDP](https://www.freerdp.com/) >= ???
 
 [lrzsz](https://ohse.de/uwe/software/lrzsz.html) >= ???
