@@ -79,6 +79,8 @@ CMake modules [shipped with kdelibs](https://github.com/fluxer/kdelibs/tree/mast
 
 [ntp](https://www.ntp.org/) >= ??? (alternatively [ntpsec](https://gitlab.com/NTPsec/ntpsec))
 
+[util-linux](https://en.wikipedia.org/wiki/Util-linux) >= ???
+
 ## Optional
 [MPV](https://mpv.io/) >= 0.23.0
 
