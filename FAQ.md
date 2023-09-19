@@ -12,7 +12,7 @@ But that rises another question - why not take advantage of Qt5 and contribute t
 First, you must understand how forking a big project works. There is a lot of rebranding involved and to keep this to the minimum the name "Katana" was chosen thus we do not have to change every reference to "KDE". As you already may have guessed it you can refer to Katana as <b>K</b>atana <b>D</b>esktop <b>E</b>nvironment.
 
 # So what exactly has changed?
-Good question. List of changes done so far can be found on [this](https://github.com/fluxer/katana/wiki/Changes) page.
+Good question. An incomplete list of changes done can be found on [this](https://github.com/fluxer/katana/wiki/Changes) page, it includes the changes done to certain point in time. After that the project has undergone many user-visible and under the hood changes. Overall - the project is not about being just KDE anymore, it is about going forward from where its development stopped.
 
 # Is it usable?
 Altought there may be some areas to improve, most bugs had their bubble gum kicked out and we continue to hunt the rest. [Report](https://github.com/fluxer/katana/issues) issues if you stumble upon one. Have in mind that any issue may not lay in Katana, it may be in [library](https://github.com/fluxer/strcmp), [application](https://github.com/fluxer/mode_t) or [compiler](https://github.com/fluxer/katie/commit/cdfd7dc3d618f15f54bf4e43aa64ea2feebb9bd7) it uses. In other words, it is mostly feature complete and there should be no major headaches. There are even features that only Katana can offer.
