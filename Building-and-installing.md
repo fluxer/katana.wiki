@@ -106,9 +106,7 @@ cd katana
 ./build.sh
 ```
 
-If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for patches being added to the release, they usually fix important issues. The patches may have offsets so make sure that your patch utility can handle such, Busybox's patch applet has bugs and its usage is discouraged.
-
-Also the latest source code is not hosted here. Repositories are synced once a few days usually, sometimes more often (e.g. during early development of new features).
+If you decide to build from a stable release not via the script make sure you check (on regular basis, or just watch the repository) for changes. Also the latest source code is not hosted here. Repositories are synced once a few days usually, sometimes more often (e.g. during early development of new features).
 
 # Host setup
 The open files limit on FreeBSD, NetBSD, OpenBSD and DragonFly BSD is known to be low thus you may have to increase it to a more reasonable value such as 4096. To increase  it temporary use the following command:
